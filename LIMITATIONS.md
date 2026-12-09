@@ -9,12 +9,17 @@ Last reviewed: 2026-12-09. [简体中文](LIMITATIONS.zh-CN.md)
   calls for 129 active validators per shard; behaviour at that size has not been demonstrated.
 - One shard is active. Cross-shard value transfer is not enabled.
 
-**Throughput**
+**Throughput** ([details](THROUGHPUT.md))
+- All figures are for one chain with one bucket. Several buckets and several chains have not been tested.
 - In the most recent load test on record (2026-11-23, production parameters), 30 tx/s was sustained and 60 tx/s failed after about
   five minutes. Fixes were merged; we have no record of a repeat load test since.
 - The 3,280 tx/s run of September 2026 used an earlier code version and 11 validator seats.
 - The current version has not yet had a dedicated throughput optimisation phase.
 - Post-quantum signatures are much larger than the current ones. Throughput with them has not been measured.
+
+**Stability**
+- Fault drills were last run in mid-November 2026, on v26. The current version has not been through them.
+- Memory of storage nodes still grows over time, see the [incident archive](INCIDENTS.md).
 
 **Post-quantum migration**
 - In progress. The first batch of code is merged but not in use: the running test bed still relies on classical signatures.

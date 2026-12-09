@@ -3,10 +3,14 @@
 > Self-published test records from a pre-launch project. No public network exists yet; measurements come from an internal test bed. Not an independent audit.
 
 - [Overview and latest numbers](https://reports.niumeta.com/)
+- [Incident archive: causes, fixes, repeat tests](https://reports.niumeta.com/INCIDENTS.html)
+- [Test-bed history: every run, halted chains included](https://reports.niumeta.com/TESTBED.html)
+- [Throughput: one chain, one bucket; what is and is not measured](https://reports.niumeta.com/THROUGHPUT.html)
+- [Fair questions: audit, source code, decentralisation](https://reports.niumeta.com/FAQ.html)
 - [Known limitations](https://reports.niumeta.com/LIMITATIONS.html)
 - [How to reproduce the public parts](https://reports.niumeta.com/reproduce/)
 - [Daily data format](https://reports.niumeta.com/data/)
 - [Failed load test, 2026-11-23](https://reports.niumeta.com/reports/2026/2026-11-23-load-60tps-failed.html)
 - [Six-hour load test, 2026-09-05](https://reports.niumeta.com/reports/2026/2026-09-05-soak-3280tps-6h.html)
 
-When quoting the 3,280 tx/s figure, also state its conditions (11 validator seats, September 2026 code) and the later failure at 60 tx/s with production parameters.
+When quoting the 3,280 tx/s figure, also state its conditions (one chain, one bucket, 11 validator seats, September 2026 code) and the later failure at 60 tx/s with production parameters. Do not multiply it by the number of planned chains or buckets.

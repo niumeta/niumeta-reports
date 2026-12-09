@@ -6,7 +6,16 @@ whose validator nodes run in AMD SEV-SNP confidential VMs.
 **Status: pre-launch.** There is no public network yet. Everything measured here ran on a small internal test bed operated
 by the project itself. The node source code is still private; the parts in [`reproduce/`](reproduce/README.md) are public now.
 
-[简体中文](README.zh-CN.md) · [Known limitations](LIMITATIONS.md)
+[简体中文](README.zh-CN.md)
+
+## Start here
+
+- [Incident archive](INCIDENTS.md): what broke, why, and whether the fix was tested again
+- [Test-bed history](TESTBED.md): every rebuild since 30 October 2026, including six halted chains
+- [Throughput](THROUGHPUT.md): what we measure, and why stability comes first
+- [Fair questions](FAQ.md): audit, source code, decentralisation, and what would prove us wrong
+- [Evidence](evidence/README.md): every block of every run, drill results, memory data, fingerprints of the raw files
+- [Known limitations](LIMITATIONS.md)
 
 ## Latest numbers
 
@@ -50,8 +59,7 @@ older results are listed separately and gates will fail, be rewritten or be reti
 | 2026-11-23 | [Load step at 60 tx/s with production parameters](reports/2026/2026-11-23-load-60tps-failed.md) | **Failed** |
 | 2026-09-05 | [3,280 tx/s for 6 hours, 11 validator seats](reports/2026/2026-09-05-soak-3280tps-6h.md) | Passed on the fourth attempt |
 
-The September figure is not the current capacity. The later test, with production parameters, is the more relevant one.
-The current version has not yet had a dedicated throughput optimisation phase; neither figure is a forecast.
+Both were measured on the smallest unit, one chain with one bucket. [Throughput](THROUGHPUT.md) explains what that means and what has not been measured.
 
 ## How this repository is kept honest
 
