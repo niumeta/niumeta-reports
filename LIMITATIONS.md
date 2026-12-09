@@ -18,6 +18,7 @@ Last reviewed: 2026-12-09. [简体中文](LIMITATIONS.zh-CN.md)
 - Post-quantum signatures are much larger than the current ones. Throughput with them has not been measured.
 
 **Stability**
+- The longest run, 148 hours, failed silently after about 104 hours. Since the fix no run has exceeded about 53 hours, see the [report](reports/2026/2026-11-23-six-day-run-silent-failure.md).
 - Fault drills were last run in mid-November 2026, on v26. The current version has not been through them.
 - Memory of storage nodes still grows over time, see the [incident archive](INCIDENTS.md).
 

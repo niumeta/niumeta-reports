@@ -58,6 +58,7 @@ older results are listed separately and gates will fail, be rewritten or be reti
 
 | Test date | Report | Outcome |
 |---|---|---|
+| 2026-11-23 | [Six days without a stop, but not without a failure](reports/2026/2026-11-23-six-day-run-silent-failure.md) | **Silent failure after about 104 hours** |
 | 2026-11-23 | [Load step at 60 tx/s with production parameters](reports/2026/2026-11-23-load-60tps-failed.md) | **Failed** |
 | 2026-09-05 | [3,280 tx/s for 6 hours, 11 validator seats](reports/2026/2026-09-05-soak-3280tps-6h.md) | Passed on the fourth attempt |
 

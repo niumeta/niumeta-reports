@@ -11,6 +11,7 @@ What went wrong on the internal test bed, why, and whether the fix was tested ag
 |---|---|---|
 | v18, 2026-11-10 | Memory of storage nodes keeps growing | [Analyses](rca/2026-11-10-v18-guardian-memory.md). Several causes fixed. In v37 the average still rose from 1,150 MB to 1,588 MB in 18 hours without external load, more slowly towards the end. [Data](evidence/storage-node-memory.csv) |
 | v31d, 2026-11-23 | Transfers stop after five minutes at 60 tx/s | Partly fixed, [not yet tested again under load](reports/2026/2026-11-23-load-60tps-failed.md) |
+| v31d, 2026-11-27 | After about four days the committee stopped rotating while blocks kept coming; no alert noticed | Cause fixed. Two storage problems from the same run remain, so runs stop at about 60 hours and the fix is untested past day four. [Report](reports/2026/2026-11-23-six-day-run-silent-failure.md) |
 | v24, 2026-11-14 | A validator that was down for 7 hours needs 21 minutes to catch up; our target is 5 | Faster catch-up merged; we have no record of a repeat test |
 
 ## Closed

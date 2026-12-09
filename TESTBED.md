@@ -55,6 +55,7 @@ The bed has 19 validator and 24 storage seats on machines operated by the projec
 - The runs since v31e look clean, but **they had no fault drills and no external load**. They show that the chain runs steadily when left alone. They do not show that it
   copes with stress better than before. That needs the drills and load tests to be repeated on the current version.
 - For a halted run, the table counts time up to the last block, not how long the chain then stood still.
+- **v31d, the longest run, failed silently after about 104 hours:** blocks kept coming but the committee stopped rotating. Its calm last two days are a symptom, not health. See the [report](reports/2026/2026-11-23-six-day-run-silent-failure.md).
 - "Replaced" means we stopped the run to install a new version and have no halt on record for it.
 - The first attempt at v15 never produced a block and is not in the table.
 
