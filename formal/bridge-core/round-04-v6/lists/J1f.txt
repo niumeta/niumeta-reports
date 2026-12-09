@@ -1,0 +1,7 @@
+# C.1 #1 with cooperative rotation and three shards (replaces the tail of the first J1 list); coopalive=FALSE: see README R4-2 (2)
+J1n_m_coopr_hon1_REMAIN ; check ; adv=s1:1 d1=m hon=1 cooprot=TRUE coopalive=FALSE wdrule=REMAIN inv=TypeOK,InvNoExit prop= stallmax=119
+J1_m_coopr_hon1 ; check ; adv=s1:1 d1=m hon=1 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+J1_ms3_m_hon1 ; check ; shards=3 adv=s1:1 d1=h,m hon=1 sym=s2,s3 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20
+J1n_ms3_m_hon1_REMAIN ; check ; shards=3 adv=s1:1 d1=h,m hon=1 sym=s2,s3 wdrule=REMAIN inv=TypeOK,InvNoExit prop= stallmax=119
+J1_ms3_m_coopr_hon1 ; check ; shards=3 adv=s1:1 d1=m hon=1 sym=s2,s3 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+J1_m_hon3 ; check ; adv=s1:1 d1=h,m hon=3 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=40

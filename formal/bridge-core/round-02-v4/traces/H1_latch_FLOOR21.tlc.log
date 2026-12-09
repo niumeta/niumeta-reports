@@ -1,0 +1,43 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 83 and seed 606817111826837263 with 6 workers on 96 cores with 1437MB heap and 1024MB offheap memory [pid: 2217851] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4Latch.tla
+Parsing file 〈模型目录〉/v4/runs/H1_latch_FLOOR21/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/H1_latch_FLOOR21/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v4/runs/H1_latch_FLOOR21/jtmp/Naturals.tla
+Parsing file 〈模型目录〉/v4/runs/H1_latch_FLOOR21/jtmp/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CoreV4Latch
+Starting... (2026-11-27 16:11:06)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:11:07.
+Error: Invariant InvNoReject is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ windowClosed = FALSE
+/\ Ne = 0
+/\ Ng = 24
+/\ rejected = FALSE
+/\ everMixedElig = FALSE
+/\ inc = [n |-> 24, mixed |-> FALSE]
+/\ head = [n |-> 24, g |-> TRUE]
+/\ gOnly = TRUE
+/\ belowAfterClose = FALSE
+
+State 2: <Epoch line 46, col 3 to line 68, col 80 of module CoreV4Latch>
+/\ windowClosed = FALSE
+/\ Ne = 1
+/\ Ng = 23
+/\ rejected = TRUE
+/\ everMixedElig = TRUE
+/\ inc = [n |-> 21, mixed |-> TRUE]
+/\ head = [n |-> 24, g |-> TRUE]
+/\ gOnly = FALSE
+/\ belowAfterClose = FALSE
+
+60 states generated, 28 distinct states found, 16 states left on queue.
+The depth of the complete state graph search is 4.
+Finished in 00s at (2026-11-27 16:11:07)
+exit=12 wall=1s

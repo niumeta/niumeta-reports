@@ -1,0 +1,12 @@
+R8_J7q_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+R8_J7q_m_hon2 ; check ; adv=s1:1 d1=h,m hon=2 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+R8_J7q_m_coop_hon1 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvLive10 prop= stallmax=119
+R8_J7_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=119
+R8_J7_m_coopr_hon1 ; check ; adv=s1:1 d1=m hon=1 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+M8x_J7q_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 honquick=TRUE mixend=TRUE inv=TypeOK,InvStall,InvNoExit,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+M8x_J7q_m_hon2 ; check ; adv=s1:1 d1=h,m hon=2 honquick=TRUE mixend=TRUE inv=TypeOK,InvStall,InvNoExit,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+M8x_J7q_m_coop_hon1 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=1 honquick=TRUE mixend=TRUE inv=TypeOK,InvStall,InvNoExit,InvLive10 prop= stallmax=119
+M8x_J7_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 mixend=TRUE inv=TypeOK,InvStall,InvNoExit,InvConfirm,InvConfirmP prop=ExitLatch stallmax=119
+M8x_J7_m_coopr_hon1 ; check ; adv=s1:1 d1=m hon=1 cooprot=TRUE coopalive=FALSE mixend=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+M8x_J7_hM_hon1 ; check ; adv=s1:1 d1=h,M hon=1 hontypes=h,m,M mixend=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+R8_J7_hM_hon1 ; check ; adv=s1:1 d1=h,M hon=1 hontypes=h,m,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

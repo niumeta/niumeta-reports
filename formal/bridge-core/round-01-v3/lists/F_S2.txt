@@ -1,0 +1,6 @@
+S06r_si_window_min_d1_recoverresets ; check ; simode=window adv=s1:1 d1=h,m recoverresets=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S07r_si_window_min_d1d2_recoverresets ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m recoverresets=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S06f_si_window_min_d1_noovw ; check ; simode=window adv=s1:1 d1=h,m obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S08_si_forever_window_recoverresets ; check ; simode=forever alive3si=window recoverresets=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S09_si_window_b3_recoverresets ; check ; simode=window budget=3 bribeto=m recoverresets=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S09t_si_window_b3_text ; check ; simode=window budget=3 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

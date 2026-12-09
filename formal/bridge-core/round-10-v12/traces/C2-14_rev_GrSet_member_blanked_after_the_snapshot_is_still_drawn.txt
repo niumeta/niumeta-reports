@@ -1,0 +1,7 @@
+# C2-14_rev_GrSet_member_blanked_after_the_snapshot_is_still_drawn  (run GS12n_stale; module CoreV12GrSet.tla)
+# reviewer mutation DrawMode stale
+# constants: replay of round-9 GS11_draw_base on CoreV12GrSet: DrawMode="stale" INV=TypeOK,InvNoBlankMember
+# 24 states generated, 24 distinct states found, 8 states left on queue.
+Error: Invariant InvNoBlankMember is violated.
+  1 Initial predicate  moved=FALSE  slen=<<>>  len=2  regW=<<0, 0, 0, 0>>  mem={}  r=0  blankW=<<0, 0, 0, 0>>  lostBase=FALSE  lateIn=FALSE 
+  2 Next               slen=<<2>>  mem={1, 2}  r=1  blankW=<<1, 0, 0, 0>>  lateIn=FALSE

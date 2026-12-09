@@ -1,0 +1,25 @@
+# C1-10_neg_fixed_proposal_record_one_voided_veto  (run D10n_10_fixedrec_veto1; module CoreV10D1Auth.tla)
+# negative control of C.1 #10: v9 rule (the proposal record is written; with the N7-4 check): ONE voided veto of another shard's D1 chain (72 h post-void delay) and the record is older than 25 d at the first possible execution; Working stayed at 129.
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 1 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "dead", "d2w", "xnew"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 98 WithExit = FALSE
+# 39094 states generated, 14814 distinct states found, 1730 states left on queue.
+Error: Invariant InvRecoverReachVeto is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  lva=-1  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  t0=-1  vt=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14  t0=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 RotateHonest       act0=[k 1, n 10, boot 1, snap 7]
+ 19 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[k 3, n 129, boot 0, snap 21]  now=21
+      ... 6 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 129, boot 0, snap 28]  now=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 2 step(s) in which only time passes (now -> 37)
+ 41 VetoRec            vt=37
+ 42 VoidVeto           lva=37  vt=-1
+      ... 4 step(s) in which only time passes (now -> 41)
+ 47 Tick               head=[k 6, n 129, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)

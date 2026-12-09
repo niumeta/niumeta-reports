@@ -1,0 +1,13 @@
+# R3-1 consequence (proxy): an m epoch whose attackers joined one honest stop holds a stop that nobody can void or withdraw
+# and that they renew alone = stop power of an M epoch; modelled as one m -> M upgrade (budget 1; h -> M would cost 2)
+P16_m_honstop_proxy ; check ; adv=s1:1 d1=h,m budget=1 bribeto=M inv=TypeOK,InvNoExit prop= track=1
+P16_m_only_noexit ; check ; adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvNoExit,InvConfirmP prop= stallmax=20
+# C.5 #20: I-18(c) "about 49, at most 55 days" when the matured state is PvLag days old at best (T_PEND 24 h)
+E20_A03_pvlag0 ; check ; adv=s1:1 d1=h,m,M pvlag=0 inv=TypeOK,InvStall prop=ExitLatch stallmax=54
+E20_A03_pvlag1 ; check ; adv=s1:1 d1=h,m,M pvlag=1 inv=TypeOK,InvStall prop=ExitLatch stallmax=54
+E20_A03_pvlag2 ; check ; adv=s1:1 d1=h,m,M pvlag=2 inv=TypeOK,InvStall prop=ExitLatch stallmax=54
+E20_bribe_M_b2_pvlag0 ; check ; budget=2 bribeto=M pvlag=0 inv=TypeOK,InvStall prop=ExitLatch stallmax=55
+E20_bribe_M_b2_pvlag2 ; check ; budget=2 bribeto=M pvlag=2 inv=TypeOK,InvStall prop=ExitLatch stallmax=55
+# observation: with the v5 confirm rule the 5 d window bound (F-4) is no longer the only guard
+C12o_M_lazy_confhi6 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=6 inv=TypeOK,InvConfirm,InvConfirmP prop=
+C12o_M_lazy_confhi6_v4 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=6 confblk=FALSE wdtail=FALSE selfwd=FALSE inv=TypeOK,InvConfirm prop=

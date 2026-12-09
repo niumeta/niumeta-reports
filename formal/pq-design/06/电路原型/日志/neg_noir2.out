@@ -1,0 +1,12 @@
+bs1 bad=none ACCEPTED
+bs1 bad=scalar rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs1/src/main.nr:1:95
+bs1 bad=sign rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs1/src/main.nr:1:95
+bs1 bad=mulhint rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs1/src/main.nr:1:95
+bs1 bad=ellig rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs1/src/main.nr:1:95
+bs1 bad=B rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs1/src/main.nr:1:95
+bs2 bad=none ACCEPTED
+bs2 bad=scalar rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs2/src/main.nr:1:16
+bs2 bad=sign rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs2/src/main.nr:1:16
+bs2 bad=mulhint rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs2/src/main.nr:1:16
+bs2 bad=ellig rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs2/src/main.nr:1:16
+bs2 bad=B rejected: error: Assertion failed: call to assert_max_bit_size @   ┌─ neg2/bs2/src/main.nr:1:16

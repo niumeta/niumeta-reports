@@ -1,0 +1,21 @@
+# N11-1b2_the_same_without_any_captured_domain  (run D13_2_gap_adv_e79; module CoreV13D1Auth.tla)
+# v13 text, honest D2, HeldSig adv,届长 {7, 9}: InvPiNotDisplaced violated
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 HeldSig = "adv" RegOut = 999 KeyDrop = FALSE SunH = 14 PEXP = 30 PiUrg = TRUE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 84 LagX = 0 WithExit = FALSE
+# 18212 states generated, 6881 distinct states found, 1339 states left on queue.
+Error: Invariant InvPiNotDisplaced is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, pgc FALSE ]  mh=[k 0, n 10, boot 1, snap 0]  slot=[ kind "none", ready 0, pgc FALSE ]  ps=[k 0, n 0, boot 0, snap 0]  pidis=0
+      ... 8 step(s) in which only time passes (now -> 8)
+ 10 Tick               head=[k 1, n 10, boot 1, snap 9]  now=9
+      ... 1 step(s) in which only time passes (now -> 10)
+ 12 Tick               fh=[k 1, n 10, boot 1, snap 9]  now=11  mh=[k 1, n 10, boot 1, snap 9]
+      ... 4 step(s) in which only time passes (now -> 15)
+ 17 Tick               head=[k 2, n 10, boot 0, snap 16]  now=16
+      ... 1 step(s) in which only time passes (now -> 17)
+ 19 Tick               fh=[k 2, n 10, boot 0, snap 16]  now=18  mh=[k 2, n 10, boot 0, snap 16]
+      ... 6 step(s) in which only time passes (now -> 24)
+ 26 Tick               head=[k 3, n 129, boot 0, snap 25]  w=129  now=25
+      ... 1 step(s) in which only time passes (now -> 26)
+ 28 Tick               fh=[k 3, n 129, boot 0, snap 25]  now=27  mh=[k 3, n 129, boot 0, snap 25]
+ 29 PreSign            ps=[k 3, n 129, boot 0, snap 25]
+ 30 Next               slot=[ kind "aged", ready 48, pgc FALSE ]
+ 31 SubmitHeld         rslot=[ kind "rec", ready 48, rec [k 3, n 129, boot 0, snap 25], pgc FALSE ]  slot=[ kind "none", ready 0, pgc FALSE ]  ps=[k 0, n 0, boot 0, snap 0]  pidis=1

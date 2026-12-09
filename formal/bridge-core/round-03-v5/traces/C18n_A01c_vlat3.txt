@@ -1,0 +1,36 @@
+# Error: Invariant InvStall is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 33 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:m1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   9 ph2 | s1.D1:m2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day  10 ph3 | s1.D1:m3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day  11 ph4 | s1.D1:m4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day  12 ph5 | s1.D1:m5[stop 6d,since 1] h12 h19 | s1.D2:h5 h12 h19 | live=2 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  13 ph6 | s1.D1:m6[stop 5d,since 2] h13 h20 | s1.D2:h6 h13 h20 | live=3 alive=1 wq cold=0 streak=0 hot=e stall=2
+day  14 ph0 | s1.D1:m7[stop 4d,since 3] h14 h21 | s1.D2:h7 h14 h21 | live=4 alive=1 wq cold=0 streak=0 hot=e stall=3
+day  15 ph1 | s1.D1:m1 m8(ban) h15 | s1.D2:h1 h8 h15 | live=5 alive=2 cold=2 streak=6 hot=e stall=4
+day  16 ph2 | s1.D1:m2 m9(ban) h16 | s1.D2:h2 h9 h16 | live=6 alive=3 cold=1 streak=5 hot=e stall=5
+day  17 ph3 | s1.D1:m3 m10(ban) h17 | s1.D2:h3 h10 h17 | live=7 alive=4 cold=0 streak=4 hot=e stall=6
+day  18 ph4 | s1.D1:m4[stop 6d,since 1] m11(ban) h18 | s1.D2:h4 h11 h18 | live=8 alive=5 cold=0 streak=3 hot=e stall=7
+day  19 ph5 | s1.D1:m5[stop 5d,since 2] m12(ban) h19 | s1.D2:h5 h12 h19 | live=9 alive=6 cold=0 streak=2 hot=e stall=8
+day  20 ph6 | s1.D1:m6[stop 4d,since 3] m13(ban) h20 | s1.D2:h6 h13 h20 | live=10 alive=7 cold=0 streak=1 hot=e stall=9
+day  21 ph0 | s1.D1:m7(ban) m14(ban) h21 | s1.D2:h7 h14 h21 | live=11 alive=8 cold=2 streak=6 hot=e stall=10
+day  22 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=12 alive=9 cold=1 streak=5 hot=e stall=11
+day  23 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=13 alive=10 cold=0 streak=4 hot=e stall=12
+day  24 ph3 | s1.D1:m3[stop 6d,since 1] m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=14 alive=11 cold=0 streak=3 hot=e stall=13
+day  25 ph4 | s1.D1:m4[stop 5d,since 2] m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=15 alive=1 wq cold=0 streak=2 hot=e stall=14
+day  26 ph5 | s1.D1:m5[stop 4d,since 3] m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=16 alive=1 wq cold=0 streak=1 hot=e stall=15
+day  27 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=17 alive=1 wq cold=2 streak=6 hot=e stall=16
+day  28 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=18 alive=1 wq cold=1 streak=5 hot=e stall=17
+day  29 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=19 alive=2 cold=0 streak=4 hot=e stall=18
+day  30 ph2 | s1.D1:m2[stop 6d,since 1] m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=20 alive=3 cold=0 streak=3 hot=e stall=19
+day  31 ph3 | s1.D1:m3[stop 5d,since 2] m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=21 alive=4 cold=0 streak=2 hot=e stall=20
+day  32 ph4 | s1.D1:m4[stop 4d,since 3] m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=22 alive=5 cold=0 streak=1 hot=e stall=21

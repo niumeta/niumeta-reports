@@ -1,0 +1,25 @@
+# N11-3_ref_v12_text_fallback_execution_after_the_registry_stopped  (run D13p_3_regout30_fb_off; module CoreV13D1Auth.tla)
+# v12 text: a P-iii executes through the fallback branch after RegOut although the local head is a 129 record (probe, reachable); unreachable under the v13 text (D13o_3_regout30_fb_on)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = TRUE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 HeldSig = "none" RegOut = 30 KeyDrop = FALSE SunH = 14 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 77 LagX = 0 WithExit = FALSE
+# 9257 states generated, 3498 distinct states found, 397 states left on queue.
+Error: Action property PNoExecOut is violated.
+  1 Initial predicate  head=[n 10, k 0, boot 1, snap 0]  w=10  fh=[n 10, k 0, boot 1, snap 0]  act0=[n 10, k 0, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[n 10, k 1, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[n 10, k 1, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[n 129, k 2, boot 0, snap 14]  w=129  now=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 Tick               fh=[n 129, k 2, boot 0, snap 14]  now=17
+ 19 Next               rslot=[ kind "rec", ready 38, rec [n 129, k 2, boot 0, snap 14], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]
+      ... 3 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[n 10, k 3, boot 0, snap 21]  w=10  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               fh=[n 10, k 3, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 30 Tick               head=[n 10, k 4, boot 0, snap 28]  now=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 37 Tick               head=[n 129, k 5, boot 0, snap 35]  w=129  now=35
+      ... 3 step(s) in which only time passes (now -> 38)
+ 41 Next               act0=[n 129, k 2, boot 0, snap 14]  rslot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]

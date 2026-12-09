@@ -1,0 +1,1 @@
+TMO=900 ./batch4.sh lists/G2c_k1n.txt 8 1500m

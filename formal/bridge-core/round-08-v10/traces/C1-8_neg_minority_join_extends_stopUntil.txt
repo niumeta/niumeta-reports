@@ -1,0 +1,10 @@
+# C1-8_neg_minority_join_extends_stopUntil  (run WS10n_ext_minority; module CoreV10WdSet2.tla)
+# negative control of C.1 #8: union threshold, but a STOP_JOIN call with fewer than T_stop signatures also extends stopUntil ('v10ext'): one seat keeps an instance alive (InvNoMinorityExtend).
+# constants: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 5 TTL = 5 GRACE = 2 SignLag = TRUE VoidW = 1 WdW = 1 R7 = TRUE R5 = "wait" Ban = TRUE Hold = 2 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE JoinRule = "v10ext" Leftover = TRUE ISSUE_W = 2 Late = {h3} MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 2 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE InSetJoin = FALSE HoldMode = "line" EmptyWd = "skip"
+# 2122 states generated, 722 distinct states found, 576 states left on queue.
+Error: Invariant InvNoMinorityExtend is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  now=0  stopSet={}  mext=FALSE  until=0 
+  2 HSignStopG         sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> -1)
+      ... 1 step(s) in which only time passes (now -> 1)
+  4 Next               seq=1  stopSet={h1, h2}  until=5 
+  5 Next               stopSet={h1, h2, a1}  mext=TRUE  until=6

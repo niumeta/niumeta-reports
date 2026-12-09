@@ -1,0 +1,8 @@
+# run T8p_colddep; params: M = 4 K = 3 NH = 2 SUN = 6 EX = 4 NSet = {3, 9, 20, 262} HaltOK = TRUE SkipBud = 99 CountMode = "kofm" SunsetMode = "both" Mut = {} MultiShard = FALSE FastChain = FALSE RunoffMode = "v8"
+0 et=0 nR=<<0, 262>> fR=<<0, 0>> tier=0 runoff=FALSE depv=FALSE coldDep=FALSE
+1 et=1 nR=<<0, 262>> fR=<<0, 0>> tier=0 runoff=FALSE depv=FALSE coldDep=FALSE
+2 et=2 nR=<<0, 262>> fR=<<0, 0>> tier=0 runoff=FALSE depv=FALSE coldDep=FALSE
+3 et=3 nR=<<262, 20>> fR=<<0, 0>> tier=0 runoff=FALSE depv=FALSE coldDep=FALSE
+4 et=4 nR=<<20, 20>> fR=<<0, 0>> tier=0 runoff=FALSE depv=FALSE coldDep=FALSE
+5 et=5 nR=<<20, 262>> fR=<<0, 0>> tier=1 runoff=FALSE depv=TRUE coldDep=FALSE
+6 et=6 nR=<<262, 262>> fR=<<0, 0>> tier=1 runoff=FALSE depv=TRUE coldDep=TRUE

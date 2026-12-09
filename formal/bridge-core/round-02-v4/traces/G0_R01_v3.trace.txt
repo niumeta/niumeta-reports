@@ -1,0 +1,60 @@
+# Error: Invariant InvNoExit is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 57 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=2 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day   9 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=3 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=2
+day  10 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=4 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=3
+day  11 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=5 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=4
+day  12 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=6 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=5
+day  13 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=7 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=6
+day  14 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=8 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=7
+day  15 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=9 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=8
+day  16 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=10 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=9
+day  17 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=11 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=10
+day  18 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=12 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=11
+day  19 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=13 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=12
+day  20 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=14 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=13
+day  21 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=15 alive=1 wq prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=14
+day  22 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=16 alive=2 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=15
+day  23 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=17 alive=3 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=16
+day  24 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=18 alive=4 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=17
+day  25 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=19 alive=5 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=18
+day  26 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=20 alive=6 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=19
+day  27 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=21 alive=7 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=20
+day  28 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=22 alive=8 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=21
+day  29 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=23 alive=9 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=22
+day  30 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=24 alive=10 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=23
+day  31 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=25 alive=11 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=24
+day  32 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=26 alive=12 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=25
+day  33 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=27 alive=13 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=26
+day  34 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=28 alive=14 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=27
+day  35 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=29 alive=15 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=28
+day  36 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=30 alive=16 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=29
+day  37 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=31 alive=17 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=30
+day  38 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=32 alive=18 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=31
+day  39 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=33 alive=19 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=32
+day  40 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=34 alive=20 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=33
+day  41 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=21 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=34
+day  42 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=22 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=35
+day  43 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=23 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=36
+day  44 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=24 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=37
+day  45 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=25 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=38
+day  46 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=26 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=39
+day  47 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=27 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=40
+day  48 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=28 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=41
+day  49 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=29 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=42
+day  50 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=30 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=43
+day  51 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=31 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=44
+day  52 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=32 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=45
+day  53 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=33 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=46
+day  54 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=34 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=47
+day  55 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | vo: s1.D1:m[stop 6d,since 1] | live=35 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=48
+day  56 ph0 | s1.D1:- - - | s1.D2:- - - | live=0 alive=0 cold=0 streak=0 hot=e stall=0 EXITED

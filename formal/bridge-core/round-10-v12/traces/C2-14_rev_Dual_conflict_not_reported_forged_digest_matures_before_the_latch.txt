@@ -1,0 +1,7 @@
+# C2-14_rev_Dual_conflict_not_reported_forged_digest_matures_before_the_latch  (run U12n_conflazy_advE; module CoreV12Dual.tla)
+# reviewer mutation ConfLazy
+# constants: replay of round-9 U11_dual_advE on CoreV12Dual: ConfLazy=TRUE INV=TypeOK,InvForgedNeedsGAbsent
+# 4118 states generated, 35 distinct states found, 17 states left on queue.
+Error: Invariant InvForgedNeedsGAbsent is violated.
+  1 Initial predicate  latched=FALSE  forged=FALSE  fake=FALSE  absBlockPre=FALSE  forgedG=FALSE  stopped=FALSE  repinned=FALSE  w=0  gWriteBad=FALSE  consumed=0  lrun=0  gSet=0  stopMoved=FALSE  forgedPost=FALSE  stall=0  eSet=0  since=0 
+  2 Next               forged=TRUE  fake=TRUE  forgedG=TRUE  w=1  consumed=1  gSet=1  eSet=1  since=0

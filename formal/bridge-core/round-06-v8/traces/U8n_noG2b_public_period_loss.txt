@@ -1,0 +1,26 @@
+# run U8n_noG2b_loss; params: TLOCK = 21 TMAX = 50 CAPU = 2 LiftCheck = TRUE G2b = FALSE RegLie = FALSE D1Cap = TRUE MultiOK = FALSE
+0 day=0 tvl=0  pend=-1 hotBad=FALSE newPend=0 lostNew=0
+1 day=0 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+2 day=1 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+3 day=2 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+4 day=3 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+5 day=4 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+6 day=5 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+7 day=6 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+8 day=7 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+9 day=8 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+10 day=9 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+11 day=10 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+12 day=11 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+13 day=12 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+14 day=13 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+15 day=14 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+16 day=15 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+17 day=16 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+18 day=17 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+19 day=18 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+20 day=19 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+21 day=20 tvl=0  pend=0 hotBad=FALSE newPend=0 lostNew=0
+22 day=20 tvl=1  pend=0 hotBad=FALSE newPend=1 lostNew=0
+23 day=21 tvl=1  pend=0 hotBad=FALSE newPend=1 lostNew=0
+24 day=21 tvl=1 pend=-1 hotBad=TRUE newPend=1 lostNew=1

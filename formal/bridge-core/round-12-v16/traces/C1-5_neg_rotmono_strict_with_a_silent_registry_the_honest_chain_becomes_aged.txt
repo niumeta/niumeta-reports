@@ -1,0 +1,42 @@
+# C1-5_neg_rotmono_strict_with_a_silent_registry_the_honest_chain_becomes_aged  (run V16n_5_strict_regout_noage; module CoreV16D1Auth.tla)
+# Mode rm_strict, registry silent from day 12: InvRmNoAge violated; with the non-strict rule the same configuration holds (V16_5_eq_ok_regout)
+# constants: RegBack = 9999 RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 HeldSig = "none" RegOut = 12 KeyDrop = FALSE SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" NBK = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V14 = {"nodisp2", "fbwait", "rotmono", "tseff"} V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final", "rm_strict"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = TRUE PSigX = FALSE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {9} RForge = "none" Coop = TRUE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 63 SPLAG = 1 LagX = 2 WithExit = FALSE
+# 13141701 states generated, 1700943 distinct states found, 318268 states left on queue.
+Error: Invariant InvRmNoAge is violated.
+  1 Initial predicate  head=[n 24, k 0, boot 1, snap 0]  hts=<<0, 0, 0>>  rmT=-1  rmAged=FALSE  act0=[n 24, k 0, boot 1, snap 0]  rmb=0  now=0  sp=0  backs={}
+      ... 1 step(s) in which only time passes (now -> 1)
+  3 Tick               now=2  sp=1
+  4 Tick               hts=<<1, 0, 0>>  now=3  sp=2
+  5 Tick               hts=<<2, 1, 0>>  now=4  sp=3
+  6 Tick               hts=<<3, 2, 1>>  now=5  sp=4
+  7 Tick               hts=<<4, 3, 2>>  now=6  sp=5
+  8 Tick               hts=<<5, 4, 3>>  now=7  sp=6
+  9 Tick               hts=<<7, 5, 4>>  now=8  sp=7
+ 10 Tick               head=[n 24, k 1, boot 1, snap 7]  hts=<<7, 7, 5>>  now=9  sp=8
+ 11 Next               act0=[n 24, k 1, boot 1, snap 7]
+ 12 Tick               hts=<<8, 7, 7>>  now=10  sp=9
+ 13 Tick               hts=<<9, 8, 7>>  now=11  sp=10
+ 14 Tick               hts=<<10, 9, 8>>  now=12
+ 15 Tick               hts=<<11, 10, 9>>  now=13
+ 16 Tick               hts=<<12, 11, 10>>  now=14
+ 17 Tick               hts=<<13, 12, 11>>  now=15
+ 18 Tick               hts=<<14, 13, 12>>  now=16
+ 19 Tick               hts=<<15, 14, 13>>  now=17  backs={<<17, 2>>}
+ 20 Tick               head=[n 24, k 2, boot 1, snap 16]  hts=<<16, 15, 14>>  now=18
+ 21 Tick               hts=<<17, 16, 15>>  rmT=18  rmb=1  now=19
+ 22 Tick               hts=<<18, 17, 16>>  rmb=2  now=20
+ 23 Tick               hts=<<19, 18, 17>>  rmb=3  now=21
+ 24 Tick               hts=<<20, 19, 18>>  rmb=4  now=22  backs={<<17, 2>>, <<22, 3>>}
+ 25 Tick               hts=<<21, 20, 19>>  rmb=5  now=23
+ 26 Tick               hts=<<24, 21, 20>>  rmb=6  now=24
+ 27 Tick               hts=<<24, 24, 21>>  rmb=7  now=25
+ 28 Tick               hts=<<24, 24, 24>>  rmb=8  now=26
+ 29 Tick               head=[n 24, k 3, boot 1, snap 26]  hts=<<26, 24, 24>>  rmb=9  now=27
+ 30 Tick               hts=<<26, 26, 24>>  rmb=10  now=28
+ 31 Tick               hts=<<28, 26, 26>>  rmb=11  now=29
+ 32 Tick               hts=<<28, 28, 26>>  rmb=12  now=30
+ 33 Tick               hts=<<30, 28, 28>>  rmb=13  now=31
+ 34 Tick               hts=<<30, 30, 28>>  rmb=14  now=32
+ 35 Tick               hts=<<32, 30, 30>>  rmb=15  now=33
+ 36 Tick               hts=<<32, 32, 30>>  rmb=16  now=34
+ 37 Tick               hts=<<33, 32, 32>>  rmAged=TRUE  rmb=0  now=35

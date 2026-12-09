@@ -1,0 +1,1 @@
+L01_live_min_d1 ; check ; adv=s1:1 d1=h,m inv=TypeOK prop=LiveService spec=FairSpec track=0

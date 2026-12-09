@@ -1,0 +1,16 @@
+# C1-5_neg_without_tseff_and_rotmono_second_branch_true_against_the_honest_chain  (run V16n_5_neither_dev; module CoreV16D1Auth.tla)
+# V14 without tseff and rotmono (= v13 text + nodisp2 + fbwait): InvNoFalseDev violated (N11-2 again; VIEW run)
+# constants: RegBack = 9999 RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" NBK = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V14 = {"nodisp2", "fbwait"} V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 1 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = TRUE PSigX = FALSE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 49 SPLAG = 1 LagX = 2 WithExit = FALSE
+# 12012 states generated, 2688 distinct states found, 1198 states left on queue.
+Error: Invariant InvNoFalseDev is violated.
+  1 Initial predicate  head=[n 24, k 0, boot 1, snap 0]  pcut=-1  hts=<<0, 0, 0>>  fx=0  act0=[n 24, k 0, boot 1, snap 0]  now=0  mh=[n 24, k 0, boot 1, snap 0]  mt=0  slot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]  kcut=-1
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               hts=<<1, 0, 0>>  now=3
+  5 Tick               hts=<<2, 1, 0>>  now=4
+  6 Tick               hts=<<3, 2, 1>>  now=5  mt=1
+  7 Tick               hts=<<4, 3, 2>>  now=6  mt=2
+  8 Tick               hts=<<5, 4, 3>>  now=7  mt=3
+  9 Tick               hts=<<8, 5, 4>>  now=8  mt=4
+ 10 Tick               head=[n 24, k 1, boot 1, snap 7]  pcut=9  hts=<<7, 8, 5>>  now=9  mt=5  kcut=1
+ 11 Tick               hts=<<9, 7, 8>>  now=10  mt=8
+ 12 Next               act0=[n 24, k 1, boot 1, snap 7]

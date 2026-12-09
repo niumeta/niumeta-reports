@@ -1,0 +1,13 @@
+# O8-1_late_seat_cannot_join_instance_continuing_below_threshold  (run WS10o_join_below_T4; module CoreV10WdSet2.tla)
+# observation (artificial T_stop = 4 with N = 7): an instance that continues below the threshold after withdrawals (case i') has stopSet = {h3, a1}; the late honest seat h4 holds STOP_JOIN(1) but |stopSet u {h4}| = 3 < T_stop: the v10 union condition rejects it (as v8 did).  With the real thresholds of N = 5 / 7 (T_stop 2 / 3) the state is not reachable (WS10o_join_below_n7 holds).
+# constants: Hon = {h1, h2, h3, h4} Adv = {a1, a2, a3} T_STOP = 4 MAJ = 4 TMAX = 4 TTL = 3 GRACE = 2 SignLag = FALSE VoidW = 0 WdW = 1 R7 = TRUE R5 = "wait" Ban = TRUE Hold = 0 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE JoinRule = "v10" Leftover = TRUE ISSUE_W = 1 Late = {h4} MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 99 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE InSetJoin = FALSE HoldMode = "line" EmptyWd = "skip"
+# 105993 states generated, 19614 distinct states found, 13609 states left on queue.
+Error: Invariant InvJoinReach10 is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> -1)  cond=TRUE  now=0  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> -1)  stopSet={}  banned={}  wdc=0  until=0 
+  2 HSignStopG         sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0 @@ h4 :> -1)  sTgt=(h1 :> 101 @@ h2 :> 101 @@ h3 :> 101 @@ h4 :> -1)
+  3 Tick               cond=FALSE  now=1
+  4 Next               seq=1  stopSet={h1, h2, h3, a1}  until=3 
+      ... 1 step(s) in which only time passes (now -> 1)
+  6 Tick               sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> -1)  cond=TRUE  now=2  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> -1)
+  7 HSignStop          sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> 2)  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1 @@ h4 :> 1)
+  8 SubmitWd           stopSet={h3, a1}  banned={h1, h2}  wdc=2  until=3

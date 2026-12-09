@@ -1,0 +1,12 @@
+# C2-10_pre-latch_captured_expert_witness_covers_a_forged_mint  (run H16n_prelatch_expcap; module CoreV16Hold.tla)
+# CoreV16Hold, Latch FALSE, ExpCap: outside the premise before the latch (the release predicate is the expert witness alone)
+# constants: StallOn = TRUE HMAX = 5 FDEB = 1 ExitOn = TRUE SwapOn = TRUE Latch = FALSE ExpCap = TRUE DLY = 1 ADef = FALSE OldReg = TRUE Mode = {} NF = 1 ND = 2 Rogue = TRUE NOM = 2 OPS = 1 GuaCap = FALSE
+# 8959 states generated, 5754 distinct states found, 4152 states left on queue.
+Error: Invariant InvForgedContained is violated.
+  1 Initial predicate  bal=[p1 0, p2 0]  recs={}  leak=0  cur="A"  minted=0  nseq=[A 0, B 0, X 0]  snap=[ bal [p1 0, p2 0], fg FALSE, H -1, held [p1 0, p2 0] ]  fdeb=0  h=0  swapH=-1  usedHeld=FALSE  fg0=0  newFact=FALSE  exited=FALSE  lagc=0  ent=[p1 0, p2 0]  ing=0  nforged=0  badUnlock=FALSE  cov=[ s [H 0, ic 0], A [H 0, ic 0], B [H 0, ic 0], X [H 0, ic 0] ]  stall=FALSE  trueCov=[H 0, ic 0]  unl=0  badUnlockB=FALSE  facts={}  ops=0 
+  2 Mint               bal=[p1 2, p2 0]  recs={[p "p1", nom 2, fg TRUE, id 1, hm 1]}  minted=1  fg0=1  nforged=1
+  3 Block              h=1  ing=1
+  4 Checkpoint         nseq=[A 1, B 0, X 0]  snap=[ bal [p1 2, p2 0], fg TRUE, H 1, held [p1 2, p2 0] ]  facts={[reg "A", H 1, ic 1, gen FALSE, born 1, pre TRUE]}
+  5 Block              h=2
+  6 Import             newFact=TRUE  cov=[ s [H 0, ic 0], A [H 1, ic 1], B [H 0, ic 0], X [H 0, ic 0] ]  facts={}
+  7 Block              recs={}  leak=2  h=3  newFact=FALSE  badUnlock=TRUE  unl=1  ops=0

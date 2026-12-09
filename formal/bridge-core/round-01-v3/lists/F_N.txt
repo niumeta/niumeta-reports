@@ -1,0 +1,14 @@
+N01_L21_free ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=101 stallmax=100 inv=TypeOK,InvStall prop=
+N01b_L21_free_noexit ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=12 stallmax=12 inv=TypeOK,InvNoExit prop=
+N02_L22_free ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m mut=FREE_UNTIL stallcap=101 stallmax=100 inv=TypeOK,InvStall prop=
+N02b_L22_free_noexit ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m mut=FREE_UNTIL stallcap=12 stallmax=12 inv=TypeOK,InvNoExit prop=
+N04_si_unbounded ; check ; simode=forever mut=SI_UNBOUNDED inv=TypeOK,InvStall prop=
+N05_si_norecw_min_d1 ; check ; simode=window adv=s1:1 d1=h,m mut=NO_RECOVER_W inv=TypeOK,InvNoExit prop=
+N06_si_nogate_min_d1 ; check ; simode=window adv=s1:1 d1=h,m mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06b_si_nogate_min_d1d2 ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06c_si_nogate_min_d1_vlat2 ; check ; simode=window adv=s1:1 d1=h,m vlat=2 mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06d_si_v3_min_d1_vlat2 ; check ; simode=window adv=s1:1 d1=h,m vlat=2 inv=TypeOK,InvNoExit prop=
+N07_lazy_M_confhi6 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=6 inv=TypeOK,InvConfirm prop=
+N07b_lazy_M_confhi6_nobackdate ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=6 backdate=FALSE inv=TypeOK,InvConfirm prop=
+N07c_lazy_M_confhi5 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=5 inv=TypeOK,InvConfirm prop=
+N08_M_ms2_free ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 mut=FREE_UNTIL stallcap=101 stallmax=100 inv=TypeOK,InvStall prop=

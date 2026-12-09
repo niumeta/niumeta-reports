@@ -1,0 +1,7 @@
+# C2-14_rev_Latch_one_recheck_signature_as_conflict_evidence  (run L12n_conf_one; module CoreV12Latch.tla)
+# reviewer mutation ConfMin one
+# constants: replay of round-9 L11_latch_base on CoreV12Latch: ExpelOn=FALSE RepinMay=FALSE AB=99 ConfMin="one" INV=TypeOK,InvConflictStopNeedsQuorum
+# 25 states generated, 21 distinct states found, 5 states left on queue.
+Error: Invariant InvConflictStopNeedsQuorum is violated.
+  1 Initial predicate  xp=0  latched=FALSE  lq=-1  advStop=FALSE  ad=0  forged=FALSE  nAtLatch=0  stopped=FALSE  forgedPostNoG=FALSE  w=0  qrun=0  pa=0  reuse=FALSE  nstop=0  forgedNoStop=FALSE  qmet=FALSE  hc=0  run=0  postBad=FALSE  leverBad=FALSE  blk=FALSE  absPre=FALSE  advStopSmall=FALSE 
+  2 Grow               ad=1  stopped=TRUE  w=1  leverBad=TRUE  advStopSmall=TRUE

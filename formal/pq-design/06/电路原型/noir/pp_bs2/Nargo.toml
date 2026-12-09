@@ -1,0 +1,9 @@
+[package]
+name = "pp_bs2"
+type = "bin"
+authors = [""]
+[dependencies]
+compare_age = { path = "../../../pk/noir-examples/noir-passport-monolithic/utils/compare/age" }
+data_check_expiry = { path = "../../../pk/noir-examples/noir-passport-monolithic/utils/data-check/expiry" }
+passport_validity_check = { path = "../../../pk/noir-examples/noir-passport-monolithic/utils/passport_validity_check" }
+lib25519 = { path = "../lib25519" }

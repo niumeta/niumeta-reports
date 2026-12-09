@@ -1,0 +1,37 @@
+# N12-3_under_nodisp2_nobody_proposes_the_P-i_and_the_recovery_bound_is_passed  (run D16_12_xhead_veto3_lat1_mono_ns; module CoreV16D1Auth.tla)
+# v16 text, replay of TLA-10 D12o_5_xhead_veto3_lat1_mono_ns (PiUrg FALSE): the chain is aged, the matured read is usable, the honest side signs no P-iii (nodisp2) and nobody proposes the P-i: InvRecoverReachVeto violated
+# constants: replay of v12/D12o_5_xhead_veto3_lat1_mono_ns on CoreV16D1Auth: V13=ALL V14=ALL
+# 10810149 states generated, 3548735 distinct states found, 302821 states left on queue.
+Error: Invariant InvRecoverReachVeto is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  wit=TRUE  rslot=[ kind "none", ready 0, pgc FALSE ]  mh=[k 0, n 10, boot 1, snap 0]  slot=[ kind "none", ready 0, pgc FALSE ]  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9  mh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 10, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[k 2, n 10, boot 0, snap 14]  now=16  mh=[k 2, n 10, boot 0, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 Tick               head=[k 3, n 10, boot 0, snap 21]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 24 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23  mh=[k 3, n 10, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 29 Tick               head=[k 4, n 129, boot 0, snap 28]  w=129  now=28  t0=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 31 Tick               fh=[k 4, n 129, boot 0, snap 28]  now=30  mh=[k 4, n 129, boot 0, snap 28]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 36 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 38 Tick               fh=[k 5, n 129, boot 0, snap 35]  now=37  mh=[k 5, n 129, boot 0, snap 35]
+      ... 4 step(s) in which only time passes (now -> 41)
+ 43 Tick               head=[k 6, n 129, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)
+ 45 Tick               fh=[k 6, n 129, boot 0, snap 42]  now=44  mh=[k 6, n 129, boot 0, snap 42]
+      ... 4 step(s) in which only time passes (now -> 48)
+ 50 Tick               head=[k 7, n 129, boot 0, snap 49]  now=49
+      ... 1 step(s) in which only time passes (now -> 50)
+ 52 Tick               fh=[k 7, n 129, boot 0, snap 49]  now=51  mh=[k 7, n 129, boot 0, snap 49]
+      ... 1 step(s) in which only time passes (now -> 52)
+ 54 Tick               now=53  wit=FALSE
+      ... 1 step(s) in which only time passes (now -> 54)

@@ -1,0 +1,10 @@
+# second priority: maturity fence D4-10(d) (C.2 #10) on the small registry model; 248-specific overstay runs dropped
+./ba.sh B10_unbond_lucky InvUnbond Lucky=1
+./ba.sh B10_unbond_halt InvUnbond,InvBalGate HaltMax=33
+./ba.sh B10n_nofence InvUnbond Lucky=1 Fence=0
+./ba.sh B10n_nofence_noacc InvUnbond Lucky=1 Fence=0 AccFence=0
+./ba.sh B10_normal_nodoom InvNoDoom,InvUnbond,InvNoExit TBud=6 TRun=3 PvMax=4
+./ba.sh B10_strict_doom InvNoDoom Lucky=1
+./ba.sh B10_skip_doom InvNoDoom Lucky=1 Strict=FALSE
+./ba.sh B10_skip_unbond InvUnbond,InvBAStall Lucky=1 Strict=FALSE StallMax=55
+for h in 26 27 28 29 30; do ./ba.sh B10_halt${h}_doom InvNoDoom,InvNoExit HaltMax=$h; done

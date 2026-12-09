@@ -1,0 +1,1 @@
+J1q_h_hon1 ; check ; hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20

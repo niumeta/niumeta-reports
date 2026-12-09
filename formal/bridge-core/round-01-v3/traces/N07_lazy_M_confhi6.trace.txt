@@ -1,0 +1,19 @@
+# Error: Invariant InvConfirm is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 16 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:M1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=2 cold=0 streak=0 hot=e stall=0
+day   9 ph2 | s1.D1:M2[stop 5d,since 1] h9 h16 | s1.D2:h2 h9 h16 | live=2 alive=3 prov(ptAge=1,at=1,TAINT) cold=0 streak=0 hot=e stall=1
+day  10 ph3 | s1.D1:M3[stop 4d,since 2] h10 h17 | s1.D2:h3 h10 h17 | live=3 alive=4 prov(ptAge=2,at=2,TAINT) cold=0 streak=0 hot=e stall=2
+day  11 ph4 | s1.D1:M4[stop 3d,since 3] h11 h18 | s1.D2:h4 h11 h18 | live=4 alive=5 prov(ptAge=3,at=3,TAINT) cold=0 streak=0 hot=e stall=3
+day  12 ph5 | s1.D1:M5[stop 2d,since 4] h12 h19 | s1.D2:h5 h12 h19 | live=5 alive=6 prov(ptAge=4,at=4,TAINT) cold=0 streak=0 hot=e stall=4
+day  13 ph6 | s1.D1:M6[stop 1d,since 5] h13 h20 | s1.D2:h6 h13 h20 | live=6 alive=7 prov(ptAge=5,at=5,TAINT) cold=0 streak=0 hot=e stall=5
+day  14 ph0 | s1.D1:M7 h14 h21 | s1.D2:h7 h14 h21 | live=7 alive=8 prov(ptAge=6,at=6,TAINT) cold=3 streak=7 hot=e stall=6
+day  15 ph1 | s1.D1:M8 h15 h22 | s1.D2:h1 h8 h15 | live=7 alive=9 cold=2 streak=6 hot=e stall=7 BADCONF

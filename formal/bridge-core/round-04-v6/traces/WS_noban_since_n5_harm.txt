@@ -1,0 +1,9 @@
+0 now=0 cond=TRUE stopSet={} since=0 banned={} seq=0 usedW={}
+1 now=0 cond=TRUE stopSet={} since=0 banned={} seq=0 usedW={}
+2 now=0 cond=TRUE stopSet={h1, h2, a1} since=0 banned={} seq=1 usedW={}
+3 now=1 cond=FALSE stopSet={h1, h2, a1} since=0 banned={} seq=1 usedW={}
+4 now=1 cond=FALSE stopSet={h1, h2, a1} since=0 banned={} seq=1 usedW={}
+5 now=1 cond=FALSE stopSet={h2, a1} since=0 banned={} seq=1 usedW={[i |-> 1, b |-> <<0>>, m |-> h1]}
+6 now=1 cond=FALSE stopSet={h1, h2, a1} since=0 banned={} seq=1 usedW={[i |-> 1, b |-> <<0>>, m |-> h1]}
+7 now=2 cond=TRUE stopSet={h1, h2, a1} since=0 banned={} seq=1 usedW={[i |-> 1, b |-> <<0>>, m |-> h1]}
+8 now=2 cond=TRUE stopSet={h2, a1} since=0 banned={} seq=1 usedW={[i |-> 1, b |-> <<0>>, m |-> h1]}

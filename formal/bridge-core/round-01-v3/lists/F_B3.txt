@@ -1,0 +1,2 @@
+B05n_ad3_M_b2_text_noexit ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvNoExit prop=
+B05m_ad3_M_b2_recap14_noexit ; check ; shards=3 budget=2 bribeto=M alive3recap=14 sym=s1,s2,s3 inv=TypeOK,InvNoExit prop=

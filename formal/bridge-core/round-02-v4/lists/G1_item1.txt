@@ -1,0 +1,29 @@
+# item 1: F-2 / F-4 fixes under the v4 rules + negative controls (v3 switch restored)
+G1_S05_si_window_none ; check ; simode=window inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_S06_si_window_min_d1 ; check ; simode=window adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_S06c_si_window_min_d1_coop ; check ; simode=window adv=s1:1 d1=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_S06n_si_window_min_d1_OVW ; check ; simode=window adv=s1:1 d1=h,m obsoverwrite=TRUE inv=TypeOK,InvNoExit prop=
+G1_S07_si_window_min_d1d2 ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_S07n_si_window_min_d1d2_OVW ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m obsoverwrite=TRUE inv=TypeOK,InvNoExit prop=
+G1_S09_si_window_b2 ; check ; simode=window budget=2 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_S09n_si_window_b2_OVW ; check ; simode=window budget=2 bribeto=m obsoverwrite=TRUE inv=TypeOK,InvNoExit prop=
+G1_S06v_si_window_min_d1_vlat2 ; check ; simode=window adv=s1:1 d1=h,m vlat=2 inv=TypeOK,InvNoExit prop=
+G1_N07_lazy_M_confhi5 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM inv=TypeOK,InvConfirm,InvStall prop=ExitLatch
+G1_N07n_lazy_M_confhi6 ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=6 inv=TypeOK,InvConfirm prop=
+G1_N07m_lazy_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m mut=LAZY_CONFIRM inv=TypeOK,InvConfirm,InvStall,InvNoExit prop=
+G1_N03_M_GRACE_IMMEDIATE ; check ; adv=s1:1 d1=h,M mut=GRACE_IMMEDIATE inv=TypeOK,InvConfirm prop=
+G1_R01_relay_noexit ; check ; relay=TRUE inv=TypeOK,InvNoExit,InvConfirm prop=
+G1_R01n_relay_noexit_OVW ; check ; relay=TRUE obsoverwrite=TRUE inv=TypeOK,InvNoExit prop=
+G1_R03_relay_stall ; check ; relay=TRUE inv=TypeOK,InvStall prop=
+G1_R05_relay_lazy ; check ; relay=TRUE mut=LAZY_CONFIRM inv=TypeOK,InvNoExit prop=
+G1_A00_none ; check ; inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_A01_min_d1 ; check ; adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_A02_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_A08b_min_d1d2_vlat2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m vlat=2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G1_N02_L22_free ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=101 stallmax=100 inv=TypeOK,InvStall prop=
+G1_N04_si_unbounded ; check ; simode=forever mut=SI_UNBOUNDED inv=TypeOK,InvStall prop=
+G1_N05_si_norecw_min_d1 ; check ; simode=window adv=s1:1 d1=h,m mut=NO_RECOVER_W inv=TypeOK,InvNoExit prop=
+G1_S01_si_forever ; check ; simode=forever inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G1_S01n_si_forever_gate ; check ; simode=forever alive3si=gate stallmax=100 inv=TypeOK,InvStall prop=
+G1_S03_si_forever_min_d1 ; check ; simode=forever adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G1_A07_nmdeath ; check ; nmdeath=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

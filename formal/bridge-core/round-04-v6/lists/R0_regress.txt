@@ -1,0 +1,4 @@
+# regression: CoreV6 with hon=0 must give the round-3 state counts (R1_A01c_m 124530/25459; P16_m_only_noexit 719/424; C12_M 4568857/1193114)
+R0_A01c_m ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+R0_m_only ; check ; adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvNoExit,InvConfirmP prop= stallmax=20
+R0_C12_M ; check ; adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54

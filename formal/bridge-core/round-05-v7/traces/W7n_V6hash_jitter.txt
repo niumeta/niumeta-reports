@@ -1,0 +1,6 @@
+# W7n_V6hash_n129_a64_spd4_fine: v6 binding (stopSetHash): one-seat joins / leaves restart the void collection (6 h steps)
+0 cond=FALSE fd=2 on=FALSE sa=0 hin=0 hbn=0 ain=0 abn=0 ve=0  tailRem=0 bl=0 late=FALSE
+1 cond=FALSE fd=2 on=TRUE sa=1 hin=0 hbn=0 ain=44 abn=0 ve=1  tailRem=0 bl=0 late=FALSE
+2 cond=FALSE fd=2 on=TRUE sa=2 hin=0 hbn=0 ain=45 abn=0 ve=1  tailRem=0 bl=0 late=FALSE
+3 cond=FALSE fd=2 on=TRUE sa=3 hin=0 hbn=0 ain=44 abn=1 ve=1  tailRem=0 bl=0 late=FALSE
+4 cond=FALSE fd=2 on=TRUE sa=4 hin=0 hbn=0 ain=45 abn=1 ve=1 tailRem=0 bl=1 late=FALSE

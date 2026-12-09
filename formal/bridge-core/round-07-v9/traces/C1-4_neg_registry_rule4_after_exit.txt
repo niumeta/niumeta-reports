@@ -1,0 +1,19 @@
+# C1-4_neg_registry_rule4_after_exit  (run D9n_rule4; module CoreV9D1Auth.tla)
+# C.1 #4 negative control: v8 registry rule 4 (no advance after Vault exit): recovery unreachable
+# constants: RegBug = FALSE REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = FALSE Mode = {"rule4"} AW = 26 ExitMay = TRUE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 231177 states generated, 127896 distinct states found, 22990 states left on queue.
+Error: Invariant InvRecoverReachP is violated.
+  1 Initial predicate  mh=[k 0, n 10, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  rslot=NONE  t0=-1  fh=[k 0, n 10, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  blkR=FALSE  grad=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+  2 Tick               now=1  exited=TRUE
+      ... 5 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  w=129  wendAt=14  t0=14  head=[k 2, n 129, boot 0, snap 14] 
+      ... 6 step(s) in which only time passes (now -> 20)
+ 22 Tick               now=21  w=10  head=[k 3, n 10, boot 0, snap 21] 
+      ... 6 step(s) in which only time passes (now -> 27)
+ 29 Tick               now=28  head=[k 4, n 10, boot 0, snap 28] 
+      ... 6 step(s) in which only time passes (now -> 34)
+ 36 Tick               now=35  head=[k 5, n 10, boot 0, snap 35] 
+      ... 4 step(s) in which only time passes (now -> 39)
+ 41 Tick               now=40  head=[k 5, n 10, boot 0, snap 35]

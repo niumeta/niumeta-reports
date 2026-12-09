@@ -1,0 +1,38 @@
+# C1-1c_neg_le_false_P-ii_against_the_honest_D2_chain_is_proposed_and_executes  (run D12x_1c_d2tgt_le_lag0_exec; module CoreV12D1Auth.tla)
+# CMP = le (v11 text), target = honest D2 chain (n = 24), captured D1 co-signs: the P-ii executes (gen += 1, act[1..2] gone)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 RegOut = 999 SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "le" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE OthCap = TRUE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 LagX = 0 WithExit = FALSE
+# 2440 states generated, 551 distinct states found, 47 states left on queue.
+Error: Invariant InvNoFalseExec is violated.
+  1 Initial predicate  head=[k 0, n 24, boot 1, snap 0]  fx=0  act0=[k 0, n 24, boot 1, snap 0]  now=0  mh=[k 0, n 24, boot 1, snap 0]  mt=0  slot=[ kind "none", ready 0, pgc FALSE ]
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               now=3  mt=1
+  5 Tick               now=4  mt=2
+  6 Tick               now=5  mt=3
+  7 Tick               now=6  mt=4
+  8 Tick               head=[k 1, n 24, boot 1, snap 7]  now=7  mt=5
+  9 Next               act0=[k 1, n 24, boot 1, snap 7]
+ 10 Tick               now=8  mt=6
+ 11 Tick               now=9  mt=7
+ 12 Next               fx=1  slot=[ kind "dev", ready 30, pgc FALSE ]
+ 13 Tick               now=10  mh=[k 1, n 24, boot 1, snap 7]  mt=8
+ 14 Tick               now=11  mt=9
+ 15 Tick               now=12  mt=10
+ 16 Tick               now=13  mt=11
+ 17 Tick               head=[k 2, n 24, boot 1, snap 14]  now=14  mt=12
+ 18 Tick               now=15  mt=13
+ 19 Tick               now=16  mh=[k 2, n 24, boot 1, snap 14]  mt=14
+ 20 Tick               now=17  mt=15
+ 21 Tick               now=18  mt=16
+ 22 Tick               now=19  mt=17
+ 23 Tick               now=20  mt=18
+ 24 Tick               head=[k 3, n 24, boot 1, snap 21]  now=21  mt=19
+ 25 Tick               now=22  mt=20
+ 26 Tick               now=23  mh=[k 3, n 24, boot 1, snap 21]  mt=21
+ 27 Tick               now=24  mt=22
+ 28 Tick               now=25  mt=23
+ 29 Tick               now=26  mt=24
+ 30 Tick               now=27  mt=25
+ 31 Tick               head=[k 4, n 24, boot 1, snap 28]  now=28  mt=26
+ 32 Tick               now=29  mt=27
+ 33 Tick               now=30  mh=[k 4, n 24, boot 1, snap 28]  mt=28
+ 34 Next               fx=2  act0=[k 4, n 24, boot 1, snap 28]  slot=[ kind "none", ready 0, pgc FALSE ]

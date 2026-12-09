@@ -7,6 +7,7 @@
 - [Test-bed history: every run, halted chains included](https://reports.niumeta.com/TESTBED.html)
 - [Throughput: one chain, one bucket; what is and is not measured](https://reports.niumeta.com/THROUGHPUT.html)
 - [Fair questions: audit, source code, decentralisation](https://reports.niumeta.com/FAQ.html)
+- [Formal models (TLA+): bridge rules over 14 rounds, post-quantum and supervision designs](https://reports.niumeta.com/formal/)
 - [Root-cause analyses: original internal investigations](https://reports.niumeta.com/rca/)
 - [Known limitations](https://reports.niumeta.com/LIMITATIONS.html)
 - [How to reproduce the public parts](https://reports.niumeta.com/reproduce/)

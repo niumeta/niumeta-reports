@@ -1,0 +1,15 @@
+# C2-12_neg_backstop_stops_payouts  (run Gr9n_bspay; module CoreV9Grad.tla)
+# C.2 #12 negative control: the backstop also stops payouts
+# constants: NSet = {3, 9, 262} GradMode = "run" ForgePV = FALSE M = 4 K = 3 G = 4 SUNE = 11 BACK = 9 NH = 2 GateMut = "bsPay" Elig = TRUE CrossMode = "v9" HaltOK = TRUE TMAX = 14
+# 339022 states generated, 21849 distinct states found, 14781 states left on queue.
+Error: Invariant InvBackstopDepositOnly is violated.
+  1 Initial predicate  gradAt=-1  nR=<<0, 0>>  bs=FALSE  lastBad=-1  rI=<<0, 0, 0, 0>>  fR=<<0, 0>>  et=0  bSeen=FALSE  ht=0  tier=0  run=0  grad=FALSE  gSeen=FALSE  payBad=FALSE
+  2 Next               et=1  ht=1
+  3 Next               et=2  ht=2
+  4 Next               et=3  ht=3
+  5 Next               et=4  ht=4
+  6 Next               et=5  ht=5  run=1
+  7 Next               nR=<<0, 262>>  rI=<<0, 0, 0, 2>>  et=6  ht=6  run=2
+  8 Next               nR=<<262, 262>>  rI=<<0, 0, 2, 2>>  et=7  ht=7  run=3
+  9 Next               lastBad=8  rI=<<0, 2, 2, 1>>  fR=<<0, 1>>  et=8  ht=8  tier=1  run=0
+ 10 Next               nR=<<262, 9>>  bs=TRUE  lastBad=9  rI=<<2, 2, 1, 0>>  fR=<<1, 0>>  et=9  bSeen=TRUE  ht=9  payBad=TRUE

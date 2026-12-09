@@ -1,0 +1,2 @@
+./vbatch4.sh lists/V_veto.txt 6 1500m
+L(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4Latch "$n" "$inv" LatchWindow "G0 = 24" "GMin = 20" "NeMax = 90" "Target = 257" "$@" >/dev/null; }; L H1_latch_v4 InvNoReject,InvFloor,InvHead,InvWindow "Mut = {}"; L H1_latch_ELIG_DEF InvNoReject 'Mut = {"ELIG_DEF"}'; L H1_latch_FLOOR21 InvNoReject 'Mut = {"FLOOR21"}'; L H1_latch_NO_LATCH InvFloor,InvHead 'Mut = {"NO_LATCH"}'

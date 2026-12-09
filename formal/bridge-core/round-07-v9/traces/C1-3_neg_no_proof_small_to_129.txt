@@ -1,0 +1,18 @@
+# C1-3_neg_no_proof_small_to_129  (run D9n_noproof; module CoreV9D1Auth.tla)
+# C.1 #3 negative control: without the proof requirement a small epoch without authority hands the chain to a 129 record by signature alone
+# constants: RegBug = FALSE REXEC = 25 SunE = 35 SunH = 28 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = TRUE Mode = {"noproof"} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 18061 states generated, 2998 distinct states found, 638 states left on queue.
+Error: Invariant InvNoPostEndSmallTo129 is violated.
+  1 Initial predicate  transEnd=FALSE  reen=FALSE  be=FALSE  smallDl=-1  now=0  w=10  wendAt=-1  rej=FALSE  badAuth=FALSE  gBoot=1  pure129=FALSE  grad=FALSE  noform=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  head=[k 2, n 10, boot 1, snap 14] 
+ 16 RotateHonest       act0=[k 2, n 10, boot 1, snap 14]
+      ... 6 step(s) in which only time passes (now -> 20)
+ 23 Tick               now=21  head=[k 3, n 10, boot 1, snap 21] 
+      ... 6 step(s) in which only time passes (now -> 27)
+ 30 Tick               now=28  wendAt=28  gBoot=0  head=[k 4, n 10, boot 0, snap 28] 
+      ... 6 step(s) in which only time passes (now -> 34)
+ 37 Tick               now=35  head=[k 5, n 10, boot 0, snap 35] 
+ 38 RotateForged       pure129=TRUE  act0=[k 5, n 129, f TRUE, boot 1, snap 35]  head=[k 5, n 10, boot 0, snap 35]

@@ -1,0 +1,33 @@
+# C1-5a_neg_start_point_never_moves_the_honest_chain_becomes_aged  (run V16n_5a_c13_noage; module CoreV16D1Auth.tla)
+# tseff + C13 rotmono (TLA-11 reading: the start point never moves), registry running, Coop: InvRmNoAge violated (VIEW run)
+# constants: RegBack = 9999 RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {"rotmono"} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" NBK = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V14 = {"nodisp2", "fbwait", "tseff"} V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 1 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = TRUE PSigX = FALSE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {9} RForge = "none" Coop = TRUE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 63 SPLAG = 1 LagX = 2 WithExit = FALSE
+# 201393 states generated, 31657 distinct states found, 3331 states left on queue.
+Error: Invariant InvRmNoAge is violated.
+  1 Initial predicate  head=[n 24, k 0, boot 1, snap 0]  pcut=-1  hts=<<0, 0, 0>>  rmT=-1  rmAged=FALSE  act0=[n 24, k 0, boot 1, snap 0]  rmb=0  now=0  mh=[n 24, k 0, boot 1, snap 0]  slot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]  sp=0  backs={}  kcut=-1
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               hts=<<1, 0, 0>>  now=3
+  5 Tick               hts=<<2, 1, 0>>  now=4
+  6 Tick               hts=<<3, 2, 1>>  now=5
+  7 Tick               hts=<<4, 3, 2>>  now=6
+  8 Tick               hts=<<6, 4, 3>>  now=7
+  9 Tick               hts=<<8, 6, 4>>  now=8
+ 10 Tick               head=[n 24, k 1, boot 1, snap 8]  pcut=9  hts=<<8, 8, 6>>  now=9  kcut=1
+ 11 Tick               hts=<<10, 8, 8>>  rmT=9  rmb=1  now=10
+ 12 Tick               hts=<<11, 10, 8>>  rmb=2  now=11  mh=[n 24, k 1, boot 1, snap 8]
+ 13 Tick               hts=<<11, 11, 10>>  rmb=3  now=12
+ 14 Tick               hts=<<12, 11, 11>>  rmb=4  now=13
+ 15 Tick               hts=<<14, 12, 11>>  rmb=5  now=14
+ 16 Tick               hts=<<14, 14, 12>>  rmb=6  now=15
+ 17 Tick               hts=<<14, 14, 14>>  rmb=7  now=16
+ 18 Tick               hts=<<16, 14, 14>>  rmb=8  now=17
+ 19 Tick               head=[n 24, k 2, boot 1, snap 16]  hts=<<16, 16, 14>>  rmb=9  now=18
+ 20 Tick               hts=<<18, 16, 16>>  rmb=10  now=19
+ 21 Tick               hts=<<18, 18, 16>>  rmb=11  now=20  mh=[n 24, k 2, boot 1, snap 16]
+ 22 Tick               hts=<<19, 18, 18>>  rmb=12  now=21
+ 23 Tick               hts=<<20, 19, 18>>  rmb=13  now=22
+ 24 Tick               hts=<<22, 20, 19>>  rmb=14  now=23
+ 25 Tick               hts=<<24, 22, 20>>  rmb=15  now=24
+ 26 Tick               hts=<<24, 24, 22>>  rmb=16  now=25
+ 27 Tick               hts=<<24, 24, 24>>  rmb=17  now=26
+ 28 Tick               head=[n 24, k 3, boot 1, snap 25]  hts=<<25, 24, 24>>  rmb=18  now=27
+ 29 Tick               hts=<<26, 25, 24>>  rmAged=TRUE  rmb=0  now=28

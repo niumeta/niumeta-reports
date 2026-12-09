@@ -1,0 +1,26 @@
+# W7_V7_n129_a44_h1_vl6_cl_prestart: 'attacker starts first' under v7 (1 h steps, VL = 6 h): the attacker's own stop eats 6 h of the honest grace budget
+0 cond=FALSE cl=0 fd=2 on=FALSE sa=0 hin=0 ain=0 abn=0 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+1 cond=FALSE cl=0 fd=2 on=TRUE sa=1 hin=0 ain=44 abn=0 ve=1  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+2 cond=FALSE cl=0 fd=2 on=TRUE sa=2 hin=0 ain=44 abn=0 ve=2  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+3 cond=FALSE cl=0 fd=2 on=TRUE sa=3 hin=0 ain=44 abn=0 ve=3  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+4 cond=FALSE cl=0 fd=2 on=TRUE sa=4 hin=0 ain=44 abn=0 ve=4  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+5 cond=FALSE cl=0 fd=2 on=TRUE sa=5 hin=0 ain=44 abn=0 ve=5  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+6 cond=FALSE cl=0 fd=2 on=TRUE sa=6 hin=0 ain=44 abn=0 ve=6  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+7 cond=TRUE cl=1 fd=0 on=TRUE sa=7 hin=44 ain=44 abn=0 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+8 cond=TRUE cl=2 fd=0 on=TRUE sa=8 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+9 cond=TRUE cl=3 fd=0 on=TRUE sa=9 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+10 cond=TRUE cl=4 fd=0 on=TRUE sa=10 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+11 cond=TRUE cl=5 fd=0 on=TRUE sa=11 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+12 cond=TRUE cl=6 fd=0 on=TRUE sa=12 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+13 cond=TRUE cl=7 fd=0 on=TRUE sa=13 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+14 cond=TRUE cl=8 fd=0 on=TRUE sa=14 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+15 cond=TRUE cl=9 fd=0 on=TRUE sa=15 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+16 cond=TRUE cl=10 fd=0 on=TRUE sa=16 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+17 cond=TRUE cl=11 fd=0 on=TRUE sa=17 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+18 cond=TRUE cl=12 fd=0 on=TRUE sa=18 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+19 cond=TRUE cl=13 fd=0 on=TRUE sa=19 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+20 cond=TRUE cl=14 fd=0 on=TRUE sa=20 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+21 cond=TRUE cl=15 fd=0 on=TRUE sa=21 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+22 cond=TRUE cl=16 fd=0 on=TRUE sa=22 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+23 cond=TRUE cl=17 fd=0 on=TRUE sa=23 hin=44 ain=0 abn=44 ve=0  tailRem=0 bl=0 late=FALSE lateCL=FALSE
+24 cond=FALSE cl=0 fd=1 on=TRUE sa=24 hin=44 ain=0 abn=44 ve=1 tailRem=0 bl=1 late=TRUE lateCL=FALSE

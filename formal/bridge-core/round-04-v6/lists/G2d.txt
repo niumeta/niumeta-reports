@@ -1,0 +1,4 @@
+# C.4 #23: second negative control (96 h / S = 48 h) and the closures without the paper reduction d1=m; run on the small lane
+G2n_M01c_rr_vlat2 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE vlat=2 inv=TypeOK,InvStall,InvLive10 prop= stallmax=20
+G2_M01c_hm_rr ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+G2_A02c_hm_rr ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20

@@ -1,0 +1,23 @@
+# C1-1_neg_v9_rotate_rule_small_epoch_forges_records  (run D10n_1_v9rotate_witok; module CoreV10D1Auth.tla)
+# negative control of C.1 #1: the v9 rotate rule (proof only for 'no authority -> 129') with every other v10 rule on: the captured small epoch keeps signing forged small records; recovery of the 129 roster does not happen within t0 + 25 d although Working stayed at 129.
+# constants: RegBug = FALSE T0Stay = TRUE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 112 WithExit = FALSE
+# 56059 states generated, 20672 distinct states found, 2151 states left on queue.
+Error: Invariant InvRecoverReach is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 RotateHonest       act0=[k 1, n 10, boot 1, snap 7]
+      ... 5 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14  t0=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 RotateForged       act0=[k 2, n 10, f 1, boot 1, snap 14]
+      ... 5 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[k 3, n 129, boot 0, snap 21]  now=21
+      ... 2 step(s) in which only time passes (now -> 23)
+ 27 ProposeRec         rslot=[ kind "rec", ready 44, rec [k 3, n 129, boot 0, snap 21] ]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 32 Tick               head=[k 4, n 129, boot 0, snap 28]  now=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 39 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 5 step(s) in which only time passes (now -> 40)

@@ -1,0 +1,10 @@
+# O9-5b_one_forged_bit_fixes_gradHSeen  (run Gr11o_ghs_poison; module CoreV11Grad.tla)
+# CrossMode = v11, ForgePV: an entry with a forged graduation bit (W_g = 0) is installed at window 3; the shard really graduates at window 4 (grad_height 4 # gradHSeen 0): check (iii) can never hold again
+# constants: NSet = {3, 9, 262} GradMode = "run" ForgePV = TRUE TrackBad = FALSE M = 4 K = 3 G = 4 SUNE = 11 BACK = 9 NH = 2 GateMut = "none" Elig = TRUE CrossMode = "v11" HaltOK = TRUE TMAX = 14
+# 945990 states generated, 20132 distinct states found, 18215 states left on queue.
+Error: Invariant PPoison is violated.
+  1 Initial predicate  lz=-1  gradAt=-1  ghs=-1  rI=<<0, 0, 0, 0>>  et=0  pgb=-1  ht=0  tier=0  run=0  grad=FALSE
+  2 Next               et=1  ht=1  run=1
+  3 Next               et=2  ht=2  run=2
+  4 Next               ghs=0  rI=<<0, 0, 0, 2>>  et=3  ht=3  run=3
+  5 Next               gradAt=4  et=4  ht=4  run=4  grad=TRUE

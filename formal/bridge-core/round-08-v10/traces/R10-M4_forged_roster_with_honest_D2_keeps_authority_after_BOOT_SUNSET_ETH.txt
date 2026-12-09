@@ -1,0 +1,16 @@
+# R10-M4_forged_roster_with_honest_D2_keeps_authority_after_BOOT_SUNSET_ETH  (run D10x_R10M4_honest_d2_hardcap; module CoreV10D1Auth.tla)
+# v10 text, D2 honest and its window closed, D2-12 (12.4 #53) NOT enforced: the honest D2 co-signs the checkpoint of the block in which a captured small Working committed a forged 129 roster.  rotate with matured proof writes it; it signs approve at / after BOOT_SUNSET_ETH (InvAuthHardCap); P-ii cannot prove a deviation (it IS the committed record).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "any" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 70 WithExit = FALSE
+# 483 states generated, 186 distinct states found, 48 states left on queue.
+Error: Invariant InvAuthHardCap is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  lateForged=FALSE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               now=9  mh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, f 2, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               now=16  mh=[k 2, n 129, f 2, boot 0, snap 14]
+ 18 RotateHonest       act0=[k 2, n 129, f 2, boot 0, snap 14]
+ 19 Approve            lateForged=TRUE

@@ -1,0 +1,7 @@
+0 now=0 cond=TRUE stopSet={} since=0 until=0  banned={} seq=0 vSig={}
+1 now=0 cond=TRUE stopSet={} since=0 until=0  banned={} seq=0 vSig={}
+2 now=0 cond=TRUE stopSet={h1, h2} since=0 until=3  banned={} seq=1 vSig={}
+3 now=1 cond=FALSE stopSet={h1, h2} since=0 until=3  banned={} seq=1 vSig={}
+4 now=1 cond=FALSE stopSet={h1, h2} since=0 until=3  banned={} seq=1 vSig={[i |-> 1, b |-> <<{h1, h2}>>, m |-> h3, at |-> 1]}
+5 now=2 cond=TRUE stopSet={h1, h2} since=0 until=3  banned={} seq=1 vSig={[i |-> 1, b |-> <<{h1, h2}>>, m |-> h3, at |-> 1]}
+6 now=2 cond=TRUE stopSet={} since=0 until=0 banned={h1, h2} seq=1 vSig={[i |-> 1, b |-> <<{h1, h2}>>, m |-> h3, at |-> 1]}

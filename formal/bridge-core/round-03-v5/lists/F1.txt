@@ -1,0 +1,4 @@
+# ForceQueue arithmetic lemma (contract unchanged in v5): rerun of round 2 (../v4/CoreV4FQ.tla) plus one negative control
+WORKERS=2 ./gen5.sh CoreV4FQ F1_fq_g100 InvEmpty,InvBound,TrackB "" "PerBlock = 8" "CapBase = 16" "CapMax = 4096" "GMax = 100" "Outage = FALSE" "OutTicks = 0" "BMax = 100000"
+WORKERS=2 ./gen5.sh CoreV4FQ F1_fq_g256 InvEmpty,InvBound,TrackB "" "PerBlock = 8" "CapBase = 16" "CapMax = 4096" "GMax = 256" "Outage = FALSE" "OutTicks = 0" "BMax = 100000"
+WORKERS=2 ./gen5.sh CoreV4FQ F1n_fq_g100_per40 InvEmpty,TrackB "" "PerBlock = 40" "CapBase = 16" "CapMax = 4096" "GMax = 100" "Outage = FALSE" "OutTicks = 0" "BMax = 100000"

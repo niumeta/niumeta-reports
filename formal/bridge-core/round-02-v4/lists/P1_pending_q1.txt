@@ -1,0 +1,3 @@
+# round-1 pending configurations, re-run under the v4 rules (mk4.py defaults); serial queue 1
+P_M02_ms2_min_all ; check ; shards=2 adv=s1:1,s1:2,s2:1,s2:2 d1=h,m d2=h,m sym=s1,s2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=
+P_A05_maj_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m,M d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

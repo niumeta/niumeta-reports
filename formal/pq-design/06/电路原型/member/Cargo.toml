@@ -1,0 +1,14 @@
+[package]
+name = "member"
+version = "0.1.0"
+edition = "2021"
+[workspace]
+[dependencies]
+curve25519-dalek = { version = "4.1.3", features = ["digest", "rand_core"] }
+ark-ed-on-bn254 = "0.5"
+ark-ec = "0.5"
+ark-ff = { version = "0.5", features = ["asm"] }
+ark-serialize = "0.5"
+ark-std = "0.5"
+[profile.release]
+lto = "thin"

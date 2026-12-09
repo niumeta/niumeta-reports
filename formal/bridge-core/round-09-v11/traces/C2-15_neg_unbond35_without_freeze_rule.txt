@@ -1,0 +1,45 @@
+# C2-15_neg_unbond35_without_freeze_rule  (run GB11n_unbond35_nofreeze; module CoreV11GrBond.tla)
+# UNB = 35, no freeze-on-acceptance: stake unlocked inside the respond window
+# constants: XMAX = 3 HaltMay = TRUE MaxHalt = 10 UNB = 35 SigTTL = TRUE TP = 1 HonM = FALSE TTLD = 30 EVH = 33 Freeze = FALSE OMAX = 1 RESP = 8 TMAX = 70 ExOrder = "first"
+# 9580131 states generated, 5536999 distinct states found, 459817 states left on queue.
+Error: Invariant InvUnbondG is violated.
+  1 Initial predicate  sOB=-1  oB=-1  unlocked=FALSE  oT=-1  bh=0  now=0  frozen=FALSE  exo="none"  ev=-1  sO=-1  tailBad=FALSE  sa=-1  slashed=FALSE  ht=0  honSlash=FALSE  evLate=FALSE  matBad=FALSE  xB=-1  halt=0  xT=-1 
+  2 Enter              oB=0  oT=0
+  3 ExitReq            xB=0  xT=0 
+  4 Next               bh=1  now=1  ht=1
+  5 Next               bh=2  now=2  ht=2
+  6 Next               bh=3  now=3  ht=3
+  7 Next               bh=4  now=4  ht=4
+  8 Next               bh=5  now=5  ht=5
+  9 Next               bh=6  now=6  ht=6
+ 10 Next               bh=7  now=7  ht=7
+ 11 Next               bh=8  now=8  ht=8
+ 12 Next               bh=9  now=9  ht=9
+ 13 Next               bh=10  now=10  ht=10
+ 14 Next               bh=11  now=11  ht=11
+ 15 Next               bh=12  now=12  ht=12
+ 16 Next               bh=13  now=13  ht=13
+ 17 Next               bh=14  now=14  ht=14
+ 18 Next               bh=15  now=15  ht=15
+ 19 Next               bh=16  now=16  ht=16
+ 20 Next               bh=17  now=17  ht=17
+ 21 Next               bh=18  now=18  ht=18
+ 22 Next               bh=19  now=19  ht=19
+ 23 Next               bh=20  now=20  ht=20
+ 24 Next               bh=21  now=21  ht=21
+ 25 Next               bh=22  now=22  ht=22
+ 26 Next               bh=23  now=23  ht=23
+ 27 Next               bh=24  now=24  ht=24
+ 28 Next               bh=25  now=25  ht=25
+ 29 Next               bh=26  now=26  ht=26
+ 30 Next               bh=27  now=27  ht=27
+ 31 Next               bh=28  now=28  ht=28
+ 32 Next               bh=29  now=29  ht=29
+ 33 Next               bh=30  now=30  ht=30
+ 34 Sign               sOB=0  sO=0  sa=30
+ 35 Next               bh=31  now=31  ht=31
+ 36 Next               bh=32  now=32  ht=32
+ 37 Evidence           ev=32
+ 38 Next               bh=33  now=33  ht=33
+ 39 Next               bh=34  now=34  ht=34
+ 40 Next               unlocked=TRUE  bh=35  now=35  tailBad=TRUE  ht=35  xT=0

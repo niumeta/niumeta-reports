@@ -1,0 +1,8 @@
+# K-1 quantification: how many QUICK honest stops (withdrawn inside STOP_GRACE when left alone) does an m minority need to reach the exit line under PARTIAL?
+J1q_m_coop_hon1 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_m_coop_hon2 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=2 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_m_coop_hon3 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=3 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_m_coop_hon4 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=4 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_m_coop_hon5 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=5 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_m_coop_hon5_nowd ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=5 honquick=TRUE selfwd=FALSE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119
+J1q_h_hon5 ; check ; hon=5 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold prop= stallmax=119

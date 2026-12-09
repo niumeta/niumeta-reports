@@ -1,0 +1,4 @@
+# C.1 #6: M-epoch combination and two shards + honest stop under v7 (capped: bounded unless finished)
+J7_m_coopr_hon1 ; check ; adv=s1:1 d1=m hon=1 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+J7_M01c_rr_hon1 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE hon=1 inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20
+J7q_M01c_rr_hon1 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE hon=1 honquick=TRUE inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20

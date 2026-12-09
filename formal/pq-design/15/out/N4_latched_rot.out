@@ -1,0 +1,716 @@
+TLC2 Version 2026.05.18.174321 (rev: 8ba1027)
+Running breadth-first search Model-Checking with fp 105 and seed 2332955636981765324 with 4 workers on 96 cores with 7282MB heap and 64MB offheap memory [pid: 356312] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file 〈仓库模型目录〉/15/MC.tla
+Parsing file 〈仓库模型目录〉/15/GuardianDispersal.tla
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Naturals.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Sequences.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLC.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module GuardianDispersal
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MC
+Linting of module GuardianDispersal
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MC
+Starting... (2026-12-08 01:18:54)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 01:18:54.
+Progress(22) at 2026-12-08 01:18:57: 612,208 states generated (612,208 s/min), 77,393 distinct states found (77,393 ds/min), 13,097 states left on queue.
+Error: Invariant NoLoss is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 2: <Ingest("h1",1) line 49, col 5 to line 52, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 3: <Ingest("h2",1) line 49, col 5 to line 52, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 4: <Stamp("b1",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1"}>>
+
+State 5: <Stamp("h1",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1"}>>
+
+State 6: <Stamp("h2",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 7: <Rotate line 111, col 5 to line 114, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 8: <Seal(1) line 62, col 5 to line 67, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 9: <Fetch("p6",1,1) line 70, col 5 to line 73, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 10: <Fetch("p2",1,2) line 70, col 5 to line 73, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 11: <Fetch("p4",1,4) line 70, col 5 to line 73, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 12: <Receipt("p6",1,1) line 76, col 5 to line 83, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 13: <Receipt("p2",1,2) line 76, col 5 to line 83, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 14: <Receipt("p4",1,4) line 76, col 5 to line 83, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 15: <Receipt("b2",1,5) line 76, col 5 to line 83, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 16: <Advance(1) line 86, col 5 to line 89, col 64 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = FALSE
+/\ disp = 1
+/\ ep = 2
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 17: <DropFull("h1",1) line 92, col 5 to line 99, col 55 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 2
+/\ full = [ h1 |-> {},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 18: <Rotate line 111, col 5 to line 114, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 3
+/\ full = [ h1 |-> {},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 19: <DropFull("h2",1) line 92, col 5 to line 99, col 55 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "p2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 3
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 20: <Receipt("b2",1,2) line 76, col 5 to line 83, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "b2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {<<1, 2>>},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 3
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 21: <DropStrip("p2",1,2) line 102, col 5 to line 107, col 55 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "b2">>, <<1, 4, "p4">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {<<1, 4>>},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 3
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+State 22: <Crash("p4") line 118, col 5 to line 124, col 64 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {<<1, 1, "p6">>, <<1, 2, "b2">>, <<1, 5, "b2">>}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {<<1, 1>>} ]
+/\ sealed = {1}
+/\ dropped = TRUE
+/\ disp = 1
+/\ ep = 3
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 1
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+628773 states generated, 79676 distinct states found, 13414 states left on queue.
+The depth of the complete state graph search is 22.
+Finished in 03s at (2026-12-08 01:18:57)
+Trace exploration spec path: ./MC_TTrace_1796653133.tla

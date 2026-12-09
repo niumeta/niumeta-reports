@@ -1,0 +1,6 @@
+# F-5 supply rate when attacker members of an m head co-sign its rotation (adversary option missing in the round-1 model)
+G5_A01c_min_d1_coop ; check ; adv=s1:1 d1=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G5_A01q_min_d1_rate ; check ; adv=s1:1 d1=h,m rateweeks=10 inv=TypeOK,InvRate prop= track=0
+G5_A01r_min_d1_coop_rate ; check ; adv=s1:1 d1=h,m cooprot=TRUE rateweeks=10 inv=TypeOK,InvRate prop= track=0
+G5_A02c_min_d1d2_coop ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G5_M01c_ms2_min_d1_coop ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

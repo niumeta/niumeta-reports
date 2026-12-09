@@ -1,0 +1,46 @@
+# N8-1_R10-H1b_forged_k_leads_matured_head_P-ii_cannot_be_proposed  (run D10x_R10H1b_isolated_e9_devb45; module CoreV10D1Auth.tla)
+# v10 text (no dead rule in this run; D2 window open, so P-iii does not interfere; real epochs last 9 d, CRV_EPOCH_MIN is 7 d).  The captured 129 epoch signs forged records at the 7-day pace: the forged epoch number stays ahead of the head record of the matured state, currentReg.crvRecord(c, act[0].k) has nothing to open, P-ii cannot be proposed (slot stays NONE) or comes too late; InvDevReach with a 45 d bound (2 d maturity + 21 d lock would be 24 d) fails.  (With 7-day real epochs the same configuration holds: D10_4_dev_e7_isolated*.)
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 45 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "xsel", "d2w", "pii"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = TRUE FN = {129} D2On = TRUE ELEN = {9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 98 WithExit = FALSE
+# 42052609 states generated, 5562431 distinct states found, 368200 states left on queue.
+Error: Invariant InvDevReach is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  devT0=-1  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  slot=NONE
+      ... 8 step(s) in which only time passes (now -> 8)
+ 10 Tick               head=[k 1, n 129, boot 1, snap 9]  now=9
+      ... 1 step(s) in which only time passes (now -> 10)
+ 12 Tick               now=11  mh=[k 1, n 129, boot 1, snap 9]
+      ... 6 step(s) in which only time passes (now -> 17)
+ 19 Tick               head=[k 2, n 10, boot 0, snap 18]  now=18
+      ... 1 step(s) in which only time passes (now -> 19)
+ 21 Tick               now=20  mh=[k 2, n 10, boot 0, snap 18]
+      ... 5 step(s) in which only time passes (now -> 25)
+ 27 RotateHonest       act0=[k 1, n 129, boot 1, snap 9]
+      ... 1 step(s) in which only time passes (now -> 26)
+ 29 Tick               head=[k 3, n 10, boot 0, snap 27]  now=27
+      ... 1 step(s) in which only time passes (now -> 28)
+ 31 Tick               now=29  mh=[k 3, n 10, boot 0, snap 27]
+      ... 1 step(s) in which only time passes (now -> 30)
+ 33 RotateForged       devT0=30  act0=[k 4, n 129, f 1, boot 1, snap 30]
+      ... 5 step(s) in which only time passes (now -> 35)
+ 39 Tick               head=[k 4, n 129, boot 0, snap 36]  now=36
+      ... 1 step(s) in which only time passes (now -> 37)
+ 41 Tick               now=38  mh=[k 4, n 129, boot 0, snap 36]
+ 42 RotateForged       act0=[k 5, n 129, f 1, boot 1, snap 37]
+      ... 6 step(s) in which only time passes (now -> 44)
+ 49 Tick               head=[k 5, n 10, boot 0, snap 45]  now=45
+      ... 1 step(s) in which only time passes (now -> 46)
+ 51 Tick               now=47  mh=[k 5, n 10, boot 0, snap 45]
+ 52 RotateForged       act0=[k 6, n 129, f 1, boot 1, snap 44]
+      ... 6 step(s) in which only time passes (now -> 53)
+ 59 Tick               head=[k 6, n 10, boot 0, snap 54]  now=54
+      ... 1 step(s) in which only time passes (now -> 55)
+ 61 Tick               now=56  mh=[k 6, n 10, boot 0, snap 54]
+ 62 ProposeDev         slot=[ kind "dev", ready 77, a0 [k 6, n 129, f 1, boot 1, snap 44] ]
+      ... 6 step(s) in which only time passes (now -> 62)
+ 69 Tick               head=[k 7, n 10, boot 0, snap 63]  now=63
+      ... 1 step(s) in which only time passes (now -> 64)
+ 71 Tick               now=65  mh=[k 7, n 10, boot 0, snap 63]
+      ... 6 step(s) in which only time passes (now -> 71)
+ 78 Tick               head=[k 8, n 10, boot 0, snap 72]  now=72
+      ... 1 step(s) in which only time passes (now -> 73)
+ 80 Tick               now=74  mh=[k 8, n 10, boot 0, snap 72]
+      ... 2 step(s) in which only time passes (now -> 76)

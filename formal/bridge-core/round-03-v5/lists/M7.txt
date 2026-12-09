@@ -1,0 +1,3 @@
+# C.3 #18 negative control, cheap form: void latency 72 h / 48 h on one chain with weekly m epochs (cooperating rotation)
+C18n_A01c_vlat3 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE vlat=3 inv=TypeOK,InvStall,InvNoExit prop= stallmax=20
+C18n_A01c_vlat2 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE vlat=2 inv=TypeOK,InvStall,InvNoExit prop= stallmax=20

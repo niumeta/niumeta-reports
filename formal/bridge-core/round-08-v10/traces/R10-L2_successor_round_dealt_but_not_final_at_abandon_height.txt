@@ -1,0 +1,13 @@
+# R10-L2_successor_round_dealt_but_not_final_at_abandon_height  (run Pn10x_R10L2_dealt_not_final; module CoreV10Pin.tla)
+# beacon v2.8 text: successor = first key round finalised after the abandon height.  Round 2's dealing closed at window 5, final at 8; the pin is abandoned at window 7; a party with >= t' shares of round 2 (beyond the baseline) could compute the successor value from window 5 on: it chooses between two known values (InvRerollUnknown).
+# constants: FIN2 = 8 DEAL2 = 5 WithholdUse = "weight" DUE = 1 LostM = {} EXITMAX = 5 ShelveMode = "v28" AdvMaj2 = TRUE SHELVE = 7 NM = 4 AdvM = {1, 2, 3} ExitMode = "v27" TMAX = 12
+# 213641 states generated, 2761 distinct states found, 1076 states left on queue.
+Error: Invariant InvRerollUnknown is violated.
+  1 Initial predicate  val=0  now=0  sh={}  succ=0  st="pending"  knewSucc=FALSE  waited=0  stake=<<1, 1, 1, 1>>  exitReq={}  wh={}  exitDone={} 
+  2 Tick               now=1  sh={4}  waited=1  wh={1, 2, 3}
+  3 Tick               now=2  waited=2
+  4 Tick               now=3  waited=3
+  5 Tick               now=4  waited=4
+  6 Tick               now=5  waited=5
+  7 Tick               now=6  waited=6
+  8 Tick               now=7  succ=2  st="abandoned"  knewSucc=TRUE  exitDone={}

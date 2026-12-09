@@ -1,0 +1,12 @@
+# item 4: resume() self-withdraw (L-4): what an M-level epoch can do; v4 vs "selfwd=FALSE" (v3 rule, all else v4)
+G4_A03_maj_d1 ; check ; adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54
+G4_A03w_maj_d1_nowd ; check ; adv=s1:1 d1=h,m,M selfwd=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54
+G4_W3_B04_ad1_mM_b2 ; check ; budget=2 bribeto=m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G4_W3w_B04_ad1_mM_b2_nowd ; check ; budget=2 bribeto=m,M selfwd=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G4_W2_M_WD_NOBAN ; check ; adv=s1:1 d1=h,M mut=WD_NOBAN inv=TypeOK,InvStall prop=
+G4_W6_M_coop_noexit_wk ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE rateweeks=10 stallmax=1 inv=TypeOK,InvRate prop= track=0
+G4_W5_M_nocoop_duty ; check ; adv=s1:1 d1=h,M reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+G4_W4_M_coop_duty ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+G4_W4w_M_coop_duty_nowd ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE selfwd=FALSE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+G4_W1_M_coop ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G4_W1w_M_coop_nowd ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE selfwd=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

@@ -1,0 +1,2 @@
+# C.4 #20 - #23 (v6 rules = v7 rules for these: hon=0, no merged stop, so V7Same is not exercised)
+G2_M01c_hm_rr ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20

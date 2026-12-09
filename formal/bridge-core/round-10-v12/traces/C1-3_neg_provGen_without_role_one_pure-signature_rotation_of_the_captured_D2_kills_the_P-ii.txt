@@ -1,0 +1,16 @@
+# C1-3_neg_provGen_without_role_one_pure-signature_rotation_of_the_captured_D2_kills_the_P-ii  (run D12n_3a_d2_nopgenrole_advclear; module CoreV12D1Auth.tla)
+# pgenrole off (v11 function table literal)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 29 StopOn = FALSE REXEC = 25 SunE = 999 RegOut = 999 SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {"d2_final"} AW = 26 ExitMay = FALSE OthCap = FALSE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 LagX = 0 WithExit = FALSE
+# 1833 states generated, 197 distinct states found, 35 states left on queue.
+Error: Invariant InvNoAdvClear is violated.
+  1 Initial predicate  head=[f 0, n 24, k 0, boot 1, snap 0]  advClr=FALSE  act0=[f 0, n 24, k 0, boot 1, snap 0]  now=0  mh=[f 0, n 24, k 0, boot 1, snap 0]  slot=[ kind "none", pgc FALSE, ready 0, rec [f 0, n 0, k 0, boot 0, snap 0], a0 [f 0, n 0, k 0, boot 0, snap 0] ]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[f 0, n 24, k 1, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               now=9  mh=[f 0, n 24, k 1, boot 1, snap 7]
+      ... 3 step(s) in which only time passes (now -> 12)
+ 14 Next               act0=[f 1, n 24, k 1, boot 1, snap 7]
+ 15 Next               slot=[ kind "dev", pgc FALSE, ready 33, rec [f 0, n 0, k 0, boot 0, snap 0], a0 [f 0, n 0, k 0, boot 0, snap 0] ]
+      ... 1 step(s) in which only time passes (now -> 13)
+ 17 Tick               head=[f 0, n 24, k 2, boot 1, snap 14]  now=14
+ 18 Next               advClr=TRUE  act0=[f 0, n 24, k 2, boot 1, snap 14]  slot=[ kind "dev", pgc TRUE, ready 33, rec [f 0, n 0, k 0, boot 0, snap 0], a0 [f 0, n 0, k 0, boot 0, snap 0] ]

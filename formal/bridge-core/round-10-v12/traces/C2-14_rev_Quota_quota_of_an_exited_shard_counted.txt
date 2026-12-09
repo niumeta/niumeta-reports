@@ -1,0 +1,13 @@
+# C2-14_rev_Quota_quota_of_an_exited_shard_counted  (run Q12n_sum_exited; module CoreV12Quota.tla)
+# reviewer mutation SumMode exited
+# constants: replay of round-9 Q11c_two_exit on CoreV12Quota: SumMode="exited" INV=TypeOK,InvCapBound
+# 1473366 states generated, 261609 distinct states found, 198725 states left on queue.
+Error: Invariant InvCapBound is violated.
+  1 Initial predicate  bal=0  nR=<<<<0>>, <<0>>>>  lifted=FALSE  bs=FALSE  c=<<0, 0>>  capBad=FALSE  liftCnt=0  rI=<<<<0, 0>>, <<0, 0>>>>  fR=<<<<0>>, <<0>>>>  et=0  ex=<<FALSE, FALSE>>  actAt=<<0, -1>>  bSeen=<<FALSE, FALSE>>  cap=5  coldNew=FALSE  late=<<FALSE, FALSE>>  openAt=<<-1, -1>>  act=<<TRUE, FALSE>>  shardOver=FALSE  ht=0  tightBad=FALSE  tier=<<0, 0>>  run=<<0, 0>>  grad=<<FALSE, FALSE>>  earlyNew=FALSE  elig=<<TRUE, TRUE>>  firstEnd=FALSE  g2Bad=FALSE  gSeen=<<FALSE, FALSE>> 
+  2 Next               et=1  ht=1
+  3 Activate2          actAt=<<0, 1>>  act=<<TRUE, TRUE>>
+  4 Next               nR=<<<<10>>, <<10>>>>  rI=<<<<0, 1>>, <<0, 1>>>>  fR=<<<<1>>, <<1>>>>  et=2  ht=2
+  5 Next               rI=<<<<1, 1>>, <<1, 1>>>>  et=3  openAt=<<3, 3>>  ht=3  tier=<<1, 1>>
+  6 Deposit            bal=1  c=<<1, 0>>
+  7 Exit               ex=<<TRUE, FALSE>>
+  8 Deposit            bal=2  c=<<1, 1>>  capBad=TRUE  gSeen=<<FALSE, FALSE>>

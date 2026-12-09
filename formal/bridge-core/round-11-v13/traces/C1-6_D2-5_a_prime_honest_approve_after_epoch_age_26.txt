@@ -1,0 +1,16 @@
+# C1-6_D2-5_a_prime_honest_approve_after_epoch_age_26  (run D13p_6_a51_on; module CoreV13D1Auth.tla)
+# D2-5 (a') on: the probe ProbeNoHonApxLate is violated = a honest in-window small epoch approves after epoch age 26 d (registry silent)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 35 HeldSig = "none" RegOut = 10 KeyDrop = TRUE SunH = 35 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 70 LagX = 0 WithExit = FALSE
+# 1400 states generated, 370 distinct states found, 46 states left on queue.
+Error: Invariant ProbeNoHonApxLate is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  apxLate=FALSE  now=0  mh=[k 0, n 10, boot 1, snap 0]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               now=9  mh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 10, boot 1, snap 14]  now=14
+      ... 6 step(s) in which only time passes (now -> 20)
+ 22 Tick               head=[k 3, n 10, boot 1, snap 21]  now=21
+      ... 6 step(s) in which only time passes (now -> 27)
+ 29 Next               apxLate=TRUE

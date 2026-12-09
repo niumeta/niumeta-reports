@@ -1,0 +1,8 @@
+# run WS8n_strict_noleft_tol (Error: Invariant InvTolerant is violated.); params: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 4 TTL = 3 GRACE = 2 SignLag = FALSE VoidW = 0 WdW = 1 Ban = TRUE Hold = 0 WdMaj = TRUE BindVoid = "seq" Tol = FALSE Leftover = FALSE ISSUE_W = 1 MaxInst = 2 BindWd = "seq" CountInv = FALSE CondFalseMax = 99 Atomic = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE EmptyWd = "revert"
+0 now=0 cond=TRUE stopSet={} until=0  banned={} seq=0 sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1) wSig={} vSig={}
+1 now=0 cond=TRUE stopSet={} until=0  banned={} seq=0 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={} vSig={}
+2 now=1 cond=FALSE stopSet={} until=0  banned={} seq=0 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={} vSig={}
+3 now=1 cond=FALSE stopSet={h1, h2} until=3  banned={} seq=1 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={} vSig={}
+4 now=1 cond=FALSE stopSet={h1, h2} until=3  banned={} seq=1 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1] } vSig={}
+5 now=1 cond=FALSE stopSet={h1, h2} until=3  banned={} seq=1 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1] } vSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h3, i |-> 1] }
+6 now=1 cond=FALSE stopSet={h1, h2, h3, a1} until=3 banned={} seq=1 sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0) wSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1] } vSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h3, i |-> 1] }

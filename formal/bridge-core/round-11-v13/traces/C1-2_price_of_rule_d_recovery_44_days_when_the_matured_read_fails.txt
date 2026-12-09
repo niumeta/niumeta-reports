@@ -1,0 +1,50 @@
+# C1-2_price_of_rule_d_recovery_44_days_when_the_matured_read_fails  (run D13n_2_a13_text_43; module CoreV13D1Auth.tla)
+# v13 text: recovery later than t0 + 43 d (PB43 violated; 44 d is the measured maximum)
+# constants: replay of v12/D12c_a13_text_nodisp_track on CoreV13D1Auth: NoDispPi=FALSE V13=ALL INV=TypeOK,PB43
+# 7645670 states generated, 4078833 distinct states found, 392452 states left on queue.
+Error: Invariant PB43 is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  wit=TRUE  rslot=[ kind "none", ready 0, pgc FALSE ]  mh=[k 0, n 10, boot 1, snap 0]  slot=[ kind "none", ready 0, pgc FALSE ]  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9  mh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 10, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[k 2, n 10, boot 0, snap 14]  now=16  mh=[k 2, n 10, boot 0, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 Tick               head=[k 3, n 10, boot 0, snap 21]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 24 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23  mh=[k 3, n 10, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 29 Tick               head=[k 4, n 129, boot 0, snap 28]  w=129  now=28  t0=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 31 Tick               fh=[k 4, n 129, boot 0, snap 28]  now=30  mh=[k 4, n 129, boot 0, snap 28]
+ 32 Next               slot=[ kind "aged", ready 51, pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 37 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 39 Tick               fh=[k 5, n 129, boot 0, snap 35]  now=37  mh=[k 5, n 129, boot 0, snap 35]
+      ... 4 step(s) in which only time passes (now -> 41)
+ 44 Tick               head=[k 6, n 129, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)
+ 46 Tick               fh=[k 6, n 129, boot 0, snap 42]  now=44  mh=[k 6, n 129, boot 0, snap 42]
+      ... 1 step(s) in which only time passes (now -> 45)
+ 48 Tick               now=46  wit=FALSE
+      ... 2 step(s) in which only time passes (now -> 48)
+ 51 Tick               head=[k 7, n 129, boot 0, snap 49]  now=49
+      ... 1 step(s) in which only time passes (now -> 50)
+ 53 Tick               fh=[k 7, n 129, boot 0, snap 49]  now=51
+ 54 Next               rslot=[ kind "rec", ready 72, rec [k 7, n 129, boot 0, snap 49], pgc FALSE ]  slot=[ kind "none", ready 0, pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 55)
+ 59 Tick               head=[k 8, n 129, boot 0, snap 56]  now=56
+      ... 1 step(s) in which only time passes (now -> 57)
+ 61 Tick               fh=[k 8, n 129, boot 0, snap 56]  now=58
+      ... 4 step(s) in which only time passes (now -> 62)
+ 66 Tick               head=[k 9, n 129, boot 0, snap 63]  now=63
+      ... 1 step(s) in which only time passes (now -> 64)
+ 68 Tick               fh=[k 9, n 129, boot 0, snap 63]  now=65
+      ... 4 step(s) in which only time passes (now -> 69)
+ 73 Tick               head=[k 10, n 129, boot 0, snap 70]  now=70
+      ... 1 step(s) in which only time passes (now -> 71)
+ 75 Tick               fh=[k 10, n 129, boot 0, snap 70]  now=72

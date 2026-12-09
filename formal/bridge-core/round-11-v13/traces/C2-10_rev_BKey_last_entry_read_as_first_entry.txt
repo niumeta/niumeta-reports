@@ -1,0 +1,73 @@
+# C2-10_rev_BKey_last_entry_read_as_first_entry  (run B13vn_first_nosel_off; module CoreV12BKeyR.tla)
+# reviewer mutation LiMode first (CoreV12BKeyR), NoSelect FALSE
+# constants: replay of v12/B12_late_nosel_off on CoreV12BKeyR: LiMode="first"
+# 674232 states generated, 655619 distinct states found, 16169 states left on queue.
+Error: Invariant InvI79 is violated.
+  1 Initial predicate  xr=(s1 :> -1 @@ s2 :> -1 @@ s3 :> -1 @@ s4 :> -1 @@ s5 :> -1)  li=(s1 :> 0 @@ s2 :> 0 @@ s3 :> 0 @@ s4 :> 0 @@ s5 :> 0)  cut=FALSE  liveAt=0  ageSig=-1  rotAdv=FALSE  e0=0  now=0  pend=-1  ros={s1, s2, s3, s4, s5}  aliveAt=0  exitAtExec=FALSE  s0=0  hsw=-1  sold={}  he=0  hros={s1, s2, s3, s4, s5}  hotAdv=FALSE  wk=0  hexec=FALSE 
+  2 Tick               liveAt=1  now=1
+  3 Tick               liveAt=2  now=2
+  4 Tick               liveAt=3  now=3
+  5 Tick               liveAt=4  now=4
+  6 Tick               liveAt=5  now=5
+  7 Tick               liveAt=6  now=6
+  8 Tick               liveAt=7  now=7  aliveAt=13  he=7
+  9 Tick               liveAt=8  now=8
+ 10 Tick               liveAt=9  e0=7  now=9  s0=7
+ 11 Tick               liveAt=10  now=10
+ 12 Tick               liveAt=11  now=11
+ 13 Tick               liveAt=12  now=12
+ 14 Tick               liveAt=13  now=13
+ 15 ExitReq            xr=(s1 :> 13 @@ s2 :> -1 @@ s3 :> -1 @@ s4 :> -1 @@ s5 :> -1)
+ 16 Tick               liveAt=14  now=14  aliveAt=20  he=14
+ 17 Tick               liveAt=15  now=15
+ 18 Tick               liveAt=16  e0=14  now=16  s0=14
+ 19 Tick               liveAt=17  now=17
+ 20 Tick               liveAt=18  now=18
+ 21 Tick               liveAt=19  now=19
+ 22 Tick               liveAt=20  now=20
+ 23 Tick               liveAt=21  now=21  aliveAt=27  he=21
+ 24 Tick               liveAt=22  now=22
+ 25 Tick               liveAt=23  e0=21  now=23  s0=21
+ 26 Tick               liveAt=24  now=24
+ 27 Tick               liveAt=25  now=25
+ 28 Tick               liveAt=26  now=26
+ 29 Tick               liveAt=27  now=27
+ 30 Tick               liveAt=28  now=28  aliveAt=34  he=28
+ 31 Tick               liveAt=29  now=29
+ 32 Tick               liveAt=30  e0=28  now=30  s0=28
+ 33 Tick               liveAt=31  now=31
+ 34 Tick               liveAt=32  now=32
+ 35 Tick               liveAt=33  now=33
+ 36 Tick               liveAt=34  now=34
+ 37 Tick               liveAt=35  now=35  aliveAt=41  he=35
+ 38 Tick               liveAt=36  now=36
+ 39 Tick               liveAt=37  e0=35  now=37  s0=35
+ 40 Tick               liveAt=38  now=38
+ 41 Tick               liveAt=39  now=39
+ 42 Tick               liveAt=40  now=40
+ 43 Tick               liveAt=41  now=41
+ 44 Tick               liveAt=42  now=42  aliveAt=48  he=42
+ 45 Tick               liveAt=43  now=43
+ 46 Tick               liveAt=44  e0=42  now=44  s0=42
+ 47 Tick               liveAt=45  now=45
+ 48 Tick               liveAt=46  now=46
+ 49 Tick               liveAt=47  now=47
+ 50 Tick               liveAt=48  now=48
+ 51 Tick               liveAt=49  now=49  aliveAt=55  he=49
+ 52 Tick               liveAt=50  now=50
+ 53 Tick               liveAt=51  e0=49  now=51  s0=49
+ 54 Tick               liveAt=52  now=52
+ 55 Tick               liveAt=53  now=53
+ 56 Tick               liveAt=54  now=54
+ 57 Tick               liveAt=55  now=55
+ 58 Tick               liveAt=56  now=56  aliveAt=62  he=56
+ 59 Tick               liveAt=57  now=57
+ 60 Tick               liveAt=58  e0=56  now=58  s0=56
+ 61 Tick               liveAt=59  now=59
+ 62 Tick               liveAt=60  now=60
+ 63 Tick               liveAt=61  now=61
+ 64 Tick               liveAt=62  now=62
+ 65 Tick               liveAt=63  now=63  aliveAt=69  he=63
+ 66 Tick               liveAt=64  now=64
+ 67 Tick               liveAt=65  e0=63  now=65  s0=63
+ 68 Tick               liveAt=66  now=66  hexec=FALSE

@@ -1,0 +1,290 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 103 and seed -2400380899795236308 with 6 workers on 96 cores with 1437MB heap and 1024MB offheap memory [pid: 2221336] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4L.tla
+Parsing file 〈模型目录〉/v4/runs/L1_item14_anchor_min5/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/L1_item14_anchor_min5/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v4/runs/L1_item14_anchor_min5/jtmp/TLC.tla
+Parsing file 〈模型目录〉/v4/runs/L1_item14_anchor_min5/jtmp/Naturals.tla
+Parsing file 〈模型目录〉/v4/runs/L1_item14_anchor_min5/jtmp/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module CoreV4L
+Starting... (2026-11-27 16:12:04)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:12:05.
+Error: Invariant InvL is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ run = 14
+/\ bad = FALSE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 2: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 3: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 4: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 5: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 6: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 7: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 8: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 9: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 10: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 1
+/\ bad = FALSE
+/\ real = << TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 11: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 12: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 1
+/\ bad = FALSE
+/\ real = << TRUE,
+   FALSE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 13: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 0
+/\ bad = FALSE
+/\ real = << FALSE,
+   TRUE,
+   FALSE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE >>
+/\ late = FALSE
+
+State 14: <Step line 40, col 7 to line 45, col 87 of module CoreV4L>
+/\ run = 1
+/\ bad = TRUE
+/\ real = << TRUE,
+   FALSE,
+   TRUE,
+   FALSE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE >>
+/\ late = FALSE
+
+979 states generated, 978 distinct states found, 484 states left on queue.
+The depth of the complete state graph search is 15.
+The average outdegree of the complete state graph is 2 (minimum is 1, the maximum 2 and the 95th percentile is 2).
+Finished in 00s at (2026-11-27 16:12:05)
+exit=12 wall=1s

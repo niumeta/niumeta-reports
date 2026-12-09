@@ -1,0 +1,1 @@
+`InvFlipNotBlockedByLaterBad`、`InvGradNeedsRun`、`InvNoClockGrad`、`InvDepositPostGrad`、`InvNoRestart`、`InvBackstopDepositOnly`、`InvNoColdForNewShard`、`InvGradMonotone`——新片（无信任窗）14 窗 `Gr11b_newshard` **9 155 312，穷尽**；有信任窗的 14 窗配置 `Gr11b_base` 900 s 未跑完（1 031 万，无违例，**有界**），12 窗的 `Gr11c_base_t12`（2 834 949）、`Gr11c_newshard_t12`（2 290 754）**穷尽成立**。

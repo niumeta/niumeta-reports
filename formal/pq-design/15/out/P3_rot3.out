@@ -1,0 +1,36 @@
+TLC2 Version 2026.05.18.174321 (rev: 8ba1027)
+Running breadth-first search Model-Checking with fp 114 and seed -4427641686927835299 with 4 workers on 96 cores with 7282MB heap and 64MB offheap memory [pid: 353910] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file 〈仓库模型目录〉/15/MC.tla
+Parsing file 〈仓库模型目录〉/15/GuardianDispersal.tla
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Naturals.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Sequences.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLC.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module GuardianDispersal
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MC
+Linting of module GuardianDispersal
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MC
+Starting... (2026-12-08 01:18:32)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 01:18:32.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 3.0E-10
+  based on the actual fingerprints:  val = 5.2E-12
+205885 states generated, 31344 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 27.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 7 and the 95th percentile is 3).
+Finished in 02s at (2026-12-08 01:18:34)

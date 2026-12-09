@@ -1,0 +1,11 @@
+A05_maj_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m,M d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A10_MH_halt ; check ; adv=s1:1 d1=h,M canhalt=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+N03_MH_halt_GRACE_IMMEDIATE ; check ; adv=s1:1 d1=h,M canhalt=TRUE mut=GRACE_IMMEDIATE inv=TypeOK,InvStall prop=
+N08L_MH_halt_lazy_confhi6 ; check ; adv=s1:1 d1=h,M canhalt=TRUE mut=LAZY_CONFIRM confhi=6 inv=TypeOK,InvStall prop=
+N08Lb_MH_halt_lazy_confhi5 ; check ; adv=s1:1 d1=h,M canhalt=TRUE mut=LAZY_CONFIRM confhi=5 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A11_cap_A_halt ; check ; adv=s1:1 d1=A canhalt=TRUE hardhead=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+N03b_cap_A_halt_GRACE_IMMEDIATE ; check ; adv=s1:1 d1=A canhalt=TRUE hardhead=TRUE mut=GRACE_IMMEDIATE inv=TypeOK,InvStall prop=
+B05_ad3_M_b4_text ; check ; shards=3 budget=4 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B05_ad3_M_b4_recap14 ; check ; shards=3 budget=4 bribeto=M alive3recap=14 sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+L02_live_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK prop=LiveService spec=FairSpec track=0
+L03_live_L21_free ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=40 stallmax=40 inv=TypeOK prop=LiveService spec=FairSpec track=0

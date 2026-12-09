@@ -1,0 +1,12 @@
+bs1 R1CS 340558 constraints, 599012 witnesses w1 size = 292744, w2 size = 306268
+bs2 R1CS 336138 constraints, 597373 witnesses w1 size = 290576, w2 size = 306797
+bs3bjj R1CS 15469 constraints, 16232 witnesses w1 size = 7623, w2 size = 8609
+passport R1CS 771988 constraints, 1311553 witnesses w1 size = 657138, w2 size = 654415
+pp_bs1 R1CS 1083269 constraints, 1859994 witnesses w1 size = 935469, w2 size = 924525
+pp_bs2 R1CS 1086070 constraints, 1880040 witnesses w1 size = 945499, w2 size = 934541
+pp_bs3bjj R1CS 787159 constraints, 1327165 witnesses w1 size = 664975, w2 size = 662190
+pp_2bs1 R1CS 1399535 constraints, 2386160 witnesses w1 size = 1198540, w2 size = 1187620
+p2k R1CS 275908 constraints, 496640 witnesses w1 size = 233092, w2 size = 263548
+p2k_bs1 R1CS 604242 constraints, 1065658 witnesses w1 size = 538978, w2 size = 526680
+p2k_bs2 R1CS 604994 constraints, 1079559 witnesses w1 size = 540279, w2 size = 539280
+p2k_bs3bjj R1CS 291079 constraints, 512252 witnesses w1 size = 248513, w2 size = 263739

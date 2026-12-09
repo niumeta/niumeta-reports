@@ -1,0 +1,29 @@
+# C1-4_neg_v9_order_test_forged_number_ahead  (run D10n_4_v9order_e79_isolated; module CoreV10D1Auth.tla)
+# negative control of C.1 #4: v9 order test k* >= act[0].k, real epochs of 7 or 9 d: the forged epoch number is ahead of the matured head, a ripe P-ii with a fresh matured record cannot execute (xblk).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "disp", "xsel", "d2w", "pii"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = TRUE FN = {129} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 11459243 states generated, 2055309 distinct states found, 566676 states left on queue.
+Error: Invariant InvReanchorNotBlockedByK is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  xblk=FALSE  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  slot=NONE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 129, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               now=9  mh=[k 1, n 129, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 10, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 RotateHonest       act0=[k 1, n 129, boot 1, snap 7]
+ 18 RotateForged       act0=[k 2, n 129, f 1, boot 1, snap 14]
+ 19 Tick               now=16  mh=[k 2, n 10, boot 0, snap 14]
+ 20 ProposeDev         slot=[ kind "dev", ready 37, a0 [k 2, n 129, f 1, boot 1, snap 14] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 25 Tick               head=[k 3, n 10, boot 0, snap 21]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 27 Tick               now=23  mh=[k 3, n 10, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 32 Tick               head=[k 4, n 10, boot 0, snap 28]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 34 Tick               now=30  mh=[k 4, n 10, boot 0, snap 28]
+      ... 6 step(s) in which only time passes (now -> 36)
+ 41 Tick               head=[k 5, n 10, boot 0, snap 37]  now=37
+ 42 RotateHonest       act0=[k 5, n 10, boot 0, snap 37]
+ 43 Tick               xblk=TRUE  now=38

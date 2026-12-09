@@ -1,0 +1,17 @@
+QuantumLatches ok | 预期 ok | No error has been found | 19692 distinct states found
+QuantumLatches nodate | 预期 ok | No error has been found | 28978 distinct states found
+QuantumLatches wait3 | 预期 ok | No error has been found | 19692 distinct states found
+QuantumLatches off0_ra | 预期 NoRetroA | Invariant NoRetroA is violated | 1708 distinct states found
+QuantumLatches off0_la | 预期 NoLateA | Invariant NoLateA is violated | 75 distinct states found
+QuantumLatches off2_la | 预期 NoLateA | Invariant NoLateA is violated | 736 distinct states found
+QuantumLatches both | 预期 NoExposure | Invariant NoExposure is violated | 448 distinct states found
+QuantumLatches onlyA | 预期 NoExposure | Invariant NoExposure is violated | 593 distinct states found
+QuantumLatches noPr | 预期 NoExposure | Invariant NoExposure is violated | 994 distinct states found
+QuantumLatches grace | 预期 NoExposure | Invariant NoExposure is violated | 616 distinct states found
+QuantumLatches slowcert | 预期 NoExposure | Invariant NoExposure is violated | 953 distinct states found
+QuantumLatches equal | 预期 NoFalseCanary | Invariant NoFalseCanary is violated | 110 distinct states found
+QuantumLatches nohash | 预期 Payable | Invariant Payable is violated | 57 distinct states found
+QuantumLatches nolock | 预期 EvidenceLocks | Invariant EvidenceLocks is violated | 36 distinct states found
+QuantumLatches free | 预期 NoFalseCanary | Invariant NoFalseCanary is violated | 28 distinct states found
+QuantumLatches late | 预期 DateMeansX | Invariant DateMeansX is violated | 900 distinct states found
+QuantumLatches rewrite | 预期 Monotone | Action property Monotone is violated | 391 distinct states found

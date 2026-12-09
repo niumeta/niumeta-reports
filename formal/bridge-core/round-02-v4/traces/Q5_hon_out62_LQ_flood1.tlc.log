@@ -1,0 +1,3121 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 99 and seed 3567292235423546511 with 6 workers on 6 cores with 1437MB heap and 1024MB offheap memory [pid: 2393039] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4LQ.tla
+Parsing file 〈模型目录〉/v4/runs/Q5_hon_out62_LQ_flood1/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/Q5_hon_out62_LQ_flood1/jtmp/Sequences.tla
+Parsing file 〈模型目录〉/v4/runs/Q5_hon_out62_LQ_flood1/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v4/runs/Q5_hon_out62_LQ_flood1/jtmp/TLC.tla
+Parsing file 〈模型目录〉/v4/runs/Q5_hon_out62_LQ_flood1/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module CoreV4LQ
+Starting... (2026-11-27 16:40:12)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:40:12.
+<<"NEWWAIT", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWWAIT", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWWAIT", 2>>
+<<"NEWLIVE", 2>>
+<<"NEWWAIT", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWWAIT", 2>>
+<<"NEWLIVE", 2>>
+<<"NEWWAIT", 2>>
+<<"NEWLIVE", 2>>
+<<"NEWWAIT", 3>>
+<<"NEWLIVE", 3>>
+<<"NEWWAIT", 3>>
+<<"NEWLIVE", 3>>
+<<"NEWWAIT", 4>>
+<<"NEWLIVE", 4>>
+<<"NEWWAIT", 4>>
+<<"NEWWAIT", 4>>
+<<"NEWWAIT", 2>>
+<<"NEWLIVE", 2>>
+<<"NEWWAIT", 5>>
+<<"NEWLIVE", 5>>
+<<"NEWLIVE", 4>>
+<<"NEWLIVE", 4>>
+<<"NEWWAIT", 6>>
+<<"NEWLIVE", 6>>
+<<"NEWWAIT", 5>>
+<<"NEWLIVE", 5>>
+<<"NEWWAIT", 5>>
+<<"NEWLIVE", 5>>
+<<"NEWWAIT", 6>>
+<<"NEWLIVE", 6>>
+<<"NEWWAIT", 7>>
+<<"NEWLIVE", 7>>
+<<"NEWWAIT", 7>>
+<<"NEWLIVE", 7>>
+<<"NEWWAIT", 6>>
+<<"NEWLIVE", 6>>
+<<"NEWWAIT", 8>>
+<<"NEWLIVE", 8>>
+<<"NEWWAIT", 8>>
+<<"NEWLIVE", 8>>
+<<"NEWWAIT", 7>>
+<<"NEWLIVE", 7>>
+<<"NEWWAIT", 9>>
+<<"NEWLIVE", 9>>
+<<"NEWWAIT", 9>>
+<<"NEWLIVE", 9>>
+<<"NEWWAIT", 9>>
+<<"NEWLIVE", 9>>
+<<"NEWWAIT", 8>>
+<<"NEWLIVE", 8>>
+<<"NEWWAIT", 10>>
+<<"NEWLIVE", 10>>
+<<"NEWWAIT", 10>>
+<<"NEWWAIT", 10>>
+<<"NEWLIVE", 10>>
+<<"NEWLIVE", 10>>
+<<"NEWWAIT", 10>>
+<<"NEWLIVE", 10>>
+<<"NEWWAIT", 11>>
+<<"NEWWAIT", 11>>
+<<"NEWLIVE", 11>>
+<<"NEWLIVE", 11>>
+<<"NEWWAIT", 11>>
+<<"NEWLIVE", 11>>
+<<"NEWWAIT", 11>>
+<<"NEWLIVE", 11>>
+<<"NEWWAIT", 11>>
+<<"NEWLIVE", 11>>
+<<"NEWWAIT", 12>>
+<<"NEWWAIT", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWWAIT", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWWAIT", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWWAIT", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWWAIT", 13>>
+<<"NEWLIVE", 13>>
+<<"NEWWAIT", 13>>
+<<"NEWLIVE", 13>>
+<<"NEWWAIT", 13>>
+<<"NEWLIVE", 13>>
+<<"NEWWAIT", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWWAIT", 13>>
+<<"NEWLIVE", 13>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 14>>
+<<"NEWLIVE", 14>>
+<<"NEWWAIT", 15>>
+<<"NEWWAIT", 15>>
+<<"NEWLIVE", 15>>
+<<"NEWLIVE", 15>>
+<<"NEWWAIT", 15>>
+<<"NEWWAIT", 15>>
+<<"NEWLIVE", 15>>
+<<"NEWWAIT", 15>>
+<<"NEWLIVE", 15>>
+<<"NEWLIVE", 15>>
+<<"NEWWAIT", 16>>
+<<"NEWWAIT", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWWAIT", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWWAIT", 16>>
+<<"NEWWAIT", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWWAIT", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWLIVE", 16>>
+<<"NEWWAIT", 17>>
+<<"NEWWAIT", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWWAIT", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWWAIT", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWWAIT", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWWAIT", 17>>
+<<"NEWLIVE", 17>>
+<<"NEWWAIT", 18>>
+<<"NEWLIVE", 18>>
+<<"NEWWAIT", 18>>
+<<"NEWLIVE", 18>>
+<<"NEWWAIT", 18>>
+<<"NEWWAIT", 18>>
+<<"NEWLIVE", 18>>
+<<"NEWLIVE", 18>>
+<<"NEWWAIT", 19>>
+<<"NEWWAIT", 19>>
+<<"NEWWAIT", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWWAIT", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWWAIT", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWWAIT", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWLIVE", 19>>
+<<"NEWWAIT", 20>>
+<<"NEWWAIT", 20>>
+<<"NEWWAIT", 20>>
+<<"NEWWAIT", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWWAIT", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWWAIT", 20>>
+<<"NEWLIVE", 20>>
+<<"NEWWAIT", 21>>
+<<"NEWWAIT", 21>>
+<<"NEWWAIT", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWWAIT", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWWAIT", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWWAIT", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWLIVE", 21>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 22>>
+<<"NEWLIVE", 22>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 24>>
+<<"NEWLIVE", 24>>
+<<"NEWWAIT", 24>>
+<<"NEWLIVE", 24>>
+<<"NEWWAIT", 24>>
+<<"NEWLIVE", 24>>
+<<"NEWWAIT", 24>>
+<<"NEWLIVE", 24>>
+<<"NEWWAIT", 24>>
+<<"NEWLIVE", 24>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 23>>
+<<"NEWLIVE", 23>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 25>>
+<<"NEWLIVE", 25>>
+<<"NEWWAIT", 26>>
+<<"NEWWAIT", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWWAIT", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWWAIT", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWWAIT", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWWAIT", 26>>
+<<"NEWLIVE", 26>>
+<<"NEWWAIT", 27>>
+<<"NEWLIVE", 27>>
+<<"NEWWAIT", 27>>
+<<"NEWWAIT", 27>>
+<<"NEWLIVE", 27>>
+<<"NEWLIVE", 27>>
+<<"NEWWAIT", 27>>
+<<"NEWWAIT", 27>>
+<<"NEWLIVE", 27>>
+<<"NEWWAIT", 27>>
+<<"NEWLIVE", 27>>
+<<"NEWWAIT", 28>>
+<<"NEWLIVE", 28>>
+<<"NEWLIVE", 27>>
+<<"NEWWAIT", 28>>
+<<"NEWWAIT", 28>>
+<<"NEWLIVE", 28>>
+<<"NEWLIVE", 28>>
+<<"NEWWAIT", 28>>
+<<"NEWLIVE", 28>>
+<<"NEWWAIT", 28>>
+<<"NEWLIVE", 28>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 29>>
+<<"NEWLIVE", 29>>
+<<"NEWWAIT", 30>>
+<<"NEWWAIT", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWWAIT", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWWAIT", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWWAIT", 30>>
+<<"NEWWAIT", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWLIVE", 30>>
+<<"NEWWAIT", 31>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 31>>
+<<"NEWWAIT", 31>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 31>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 31>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 31>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWLIVE", 31>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWWAIT", 33>>
+<<"NEWWAIT", 33>>
+<<"NEWLIVE", 33>>
+<<"NEWWAIT", 33>>
+<<"NEWLIVE", 33>>
+<<"NEWWAIT", 33>>
+<<"NEWLIVE", 33>>
+<<"NEWWAIT", 32>>
+<<"NEWLIVE", 32>>
+<<"NEWWAIT", 33>>
+<<"NEWWAIT", 33>>
+<<"NEWLIVE", 33>>
+<<"NEWWAIT", 34>>
+<<"NEWLIVE", 34>>
+<<"NEWWAIT", 34>>
+<<"NEWLIVE", 34>>
+<<"NEWWAIT", 34>>
+<<"NEWLIVE", 34>>
+<<"NEWLIVE", 33>>
+<<"NEWLIVE", 33>>
+<<"NEWWAIT", 34>>
+<<"NEWLIVE", 34>>
+<<"NEWWAIT", 34>>
+<<"NEWLIVE", 34>>
+<<"NEWWAIT", 35>>
+<<"NEWLIVE", 35>>
+<<"NEWWAIT", 35>>
+<<"NEWWAIT", 35>>
+<<"NEWLIVE", 35>>
+<<"NEWWAIT", 35>>
+<<"NEWLIVE", 35>>
+<<"NEWWAIT", 35>>
+<<"NEWLIVE", 35>>
+<<"NEWLIVE", 35>>
+<<"NEWWAIT", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWWAIT", 36>>
+<<"NEWWAIT", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWWAIT", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWWAIT", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWWAIT", 37>>
+<<"NEWLIVE", 37>>
+<<"NEWWAIT", 37>>
+<<"NEWLIVE", 37>>
+<<"NEWWAIT", 37>>
+<<"NEWLIVE", 37>>
+<<"NEWWAIT", 37>>
+<<"NEWLIVE", 37>>
+<<"NEWWAIT", 36>>
+<<"NEWLIVE", 36>>
+<<"NEWWAIT", 37>>
+<<"NEWLIVE", 37>>
+<<"NEWWAIT", 38>>
+<<"NEWWAIT", 38>>
+<<"NEWWAIT", 38>>
+<<"NEWLIVE", 38>>
+<<"NEWWAIT", 38>>
+<<"NEWWAIT", 38>>
+<<"NEWWAIT", 38>>
+<<"NEWLIVE", 38>>
+<<"NEWLIVE", 38>>
+<<"NEWLIVE", 38>>
+<<"NEWWAIT", 39>>
+<<"NEWWAIT", 39>>
+<<"NEWLIVE", 39>>
+<<"NEWWAIT", 39>>
+<<"NEWLIVE", 39>>
+<<"NEWLIVE", 38>>
+<<"NEWLIVE", 38>>
+<<"NEWLIVE", 39>>
+<<"NEWWAIT", 39>>
+<<"NEWLIVE", 39>>
+<<"NEWWAIT", 40>>
+<<"NEWLIVE", 40>>
+<<"NEWWAIT", 40>>
+<<"NEWLIVE", 40>>
+<<"NEWWAIT", 40>>
+<<"NEWLIVE", 40>>
+<<"NEWWAIT", 40>>
+<<"NEWLIVE", 40>>
+<<"NEWWAIT", 41>>
+<<"NEWLIVE", 41>>
+<<"NEWWAIT", 41>>
+<<"NEWLIVE", 41>>
+<<"NEWWAIT", 41>>
+<<"NEWLIVE", 41>>
+<<"NEWWAIT", 41>>
+<<"NEWLIVE", 41>>
+<<"NEWWAIT", 41>>
+<<"NEWLIVE", 41>>
+<<"NEWWAIT", 42>>
+<<"NEWLIVE", 42>>
+<<"NEWWAIT", 42>>
+<<"NEWLIVE", 42>>
+<<"NEWWAIT", 42>>
+<<"NEWLIVE", 42>>
+<<"NEWWAIT", 42>>
+<<"NEWLIVE", 42>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 43>>
+<<"NEWLIVE", 43>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 44>>
+<<"NEWLIVE", 44>>
+<<"NEWWAIT", 45>>
+<<"NEWWAIT", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWWAIT", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWWAIT", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWWAIT", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWWAIT", 45>>
+<<"NEWLIVE", 45>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 46>>
+<<"NEWLIVE", 46>>
+<<"NEWWAIT", 47>>
+<<"NEWWAIT", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWWAIT", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWWAIT", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWWAIT", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWWAIT", 47>>
+<<"NEWLIVE", 47>>
+<<"NEWWAIT", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWWAIT", 48>>
+<<"NEWWAIT", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWWAIT", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWWAIT", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWWAIT", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWLIVE", 48>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 49>>
+<<"NEWLIVE", 49>>
+<<"NEWWAIT", 50>>
+<<"NEWLIVE", 50>>
+<<"NEWWAIT", 50>>
+<<"NEWWAIT", 50>>
+<<"NEWLIVE", 50>>
+<<"NEWLIVE", 50>>
+<<"NEWWAIT", 50>>
+<<"NEWLIVE", 50>>
+<<"NEWWAIT", 50>>
+<<"NEWLIVE", 50>>
+<<"NEWWAIT", 50>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWLIVE", 50>>
+<<"NEWWAIT", 51>>
+<<"NEWLIVE", 51>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 52>>
+<<"NEWLIVE", 52>>
+<<"NEWWAIT", 53>>
+<<"NEWWAIT", 53>>
+<<"NEWWAIT", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWWAIT", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWWAIT", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWWAIT", 53>>
+<<"NEWLIVE", 53>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 54>>
+<<"NEWLIVE", 54>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 55>>
+<<"NEWLIVE", 55>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 56>>
+<<"NEWLIVE", 56>>
+<<"NEWWAIT", 57>>
+<<"NEWWAIT", 57>>
+<<"NEWLIVE", 57>>
+<<"NEWLIVE", 57>>
+<<"NEWWAIT", 57>>
+<<"NEWLIVE", 57>>
+<<"NEWWAIT", 57>>
+<<"NEWLIVE", 57>>
+<<"NEWWAIT", 58>>
+<<"NEWLIVE", 58>>
+<<"NEWWAIT", 58>>
+<<"NEWLIVE", 58>>
+<<"NEWWAIT", 58>>
+<<"NEWLIVE", 58>>
+<<"NEWWAIT", 58>>
+<<"NEWLIVE", 58>>
+<<"NEWWAIT", 58>>
+<<"NEWLIVE", 58>>
+<<"NEWWAIT", 59>>
+<<"NEWWAIT", 59>>
+<<"NEWLIVE", 59>>
+<<"NEWWAIT", 59>>
+<<"NEWLIVE", 59>>
+<<"NEWWAIT", 59>>
+<<"NEWLIVE", 59>>
+<<"NEWWAIT", 59>>
+<<"NEWLIVE", 59>>
+<<"NEWLIVE", 59>>
+<<"NEWWAIT", 60>>
+<<"NEWLIVE", 60>>
+<<"NEWWAIT", 60>>
+<<"NEWLIVE", 60>>
+<<"NEWWAIT", 60>>
+<<"NEWLIVE", 60>>
+<<"NEWWAIT", 60>>
+<<"NEWLIVE", 60>>
+<<"NEWWAIT", 60>>
+<<"NEWLIVE", 60>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 61>>
+<<"NEWLIVE", 61>>
+<<"NEWWAIT", 62>>
+<<"NEWLIVE", 62>>
+<<"NEWWAIT", 62>>
+<<"NEWLIVE", 62>>
+<<"NEWWAIT", 62>>
+<<"NEWLIVE", 62>>
+<<"NEWWAIT", 62>>
+<<"NEWLIVE", 62>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 63>>
+<<"NEWLIVE", 63>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 64>>
+<<"NEWLIVE", 64>>
+<<"NEWWAIT", 65>>
+<<"NEWLIVE", 65>>
+<<"NEWWAIT", 65>>
+<<"NEWLIVE", 65>>
+<<"NEWWAIT", 65>>
+<<"NEWLIVE", 65>>
+<<"NEWWAIT", 65>>
+<<"NEWLIVE", 65>>
+<<"NEWWAIT", 65>>
+<<"NEWLIVE", 65>>
+<<"NEWWAIT", 66>>
+<<"NEWLIVE", 66>>
+<<"NEWWAIT", 66>>
+<<"NEWLIVE", 66>>
+<<"NEWWAIT", 66>>
+<<"NEWLIVE", 66>>
+<<"NEWWAIT", 66>>
+<<"NEWLIVE", 66>>
+<<"NEWWAIT", 66>>
+<<"NEWLIVE", 66>>
+<<"NEWWAIT", 67>>
+<<"NEWLIVE", 67>>
+<<"NEWWAIT", 67>>
+<<"NEWLIVE", 67>>
+<<"NEWWAIT", 67>>
+<<"NEWWAIT", 67>>
+<<"NEWLIVE", 67>>
+<<"NEWLIVE", 67>>
+<<"NEWWAIT", 67>>
+<<"NEWLIVE", 67>>
+<<"NEWWAIT", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWWAIT", 68>>
+<<"NEWWAIT", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWWAIT", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWWAIT", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWWAIT", 68>>
+<<"NEWLIVE", 68>>
+<<"NEWWAIT", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWWAIT", 69>>
+<<"NEWWAIT", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWWAIT", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWWAIT", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWWAIT", 69>>
+<<"NEWLIVE", 69>>
+<<"NEWWAIT", 70>>
+<<"NEWLIVE", 70>>
+<<"NEWWAIT", 70>>
+<<"NEWLIVE", 70>>
+<<"NEWWAIT", 70>>
+<<"NEWLIVE", 70>>
+Error: Invariant InvNoExit is violated.
+<<"NEWWAIT", 70>>
+<<"NEWLIVE", 70>>
+<<"NEWWAIT", 71>>
+<<"NEWWAIT", 71>>
+<<"NEWWAIT", 71>>
+<<"NEWWAIT", 71>>
+<<"NEWWAIT", 70>>
+<<"NEWLIVE", 70>>
+<<"NEWWAIT", 71>>
+<<"NEWWAIT", 72>>
+<<"NEWWAIT", 72>>
+<<"NEWWAIT", 72>>
+<<"NEWWAIT", 72>>
+<<"NEWWAIT", 73>>
+<<"NEWWAIT", 73>>
+<<"NEWWAIT", 73>>
+<<"NEWWAIT", 73>>
+<<"NEWWAIT", 74>>
+<<"NEWWAIT", 74>>
+<<"NEWWAIT", 74>>
+<<"NEWWAIT", 74>>
+<<"NEWWAIT", 74>>
+<<"NEWWAIT", 75>>
+<<"NEWWAIT", 75>>
+<<"NEWWAIT", 75>>
+<<"NEWWAIT", 75>>
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ outDone = FALSE
+/\ bl = 0
+/\ eoDone = FALSE
+/\ aliveAge = 0
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 0
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 0
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 76>>
+<<"NEWWAIT", 76>>
+State 2: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 1
+/\ eoDone = FALSE
+/\ aliveAge = 1
+/\ cc = 14
+/\ out = 1
+/\ qa = 0
+/\ wait = 1
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 1
+/\ incl = 1
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 1
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 3: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 2
+/\ eoDone = FALSE
+/\ aliveAge = 2
+/\ cc = 14
+/\ out = 2
+/\ qa = 0
+/\ wait = 2
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 2
+/\ incl = 2
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 2
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 4: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 3
+/\ eoDone = FALSE
+/\ aliveAge = 3
+/\ cc = 14
+/\ out = 3
+/\ qa = 0
+/\ wait = 3
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 3
+/\ incl = 3
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 3
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 5: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 4
+/\ eoDone = FALSE
+/\ aliveAge = 4
+/\ cc = 14
+/\ out = 4
+/\ qa = 0
+/\ wait = 4
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 4
+/\ incl = 4
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 4
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 6: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 5
+/\ eoDone = FALSE
+/\ aliveAge = 5
+/\ cc = 14
+/\ out = 5
+/\ qa = 0
+/\ wait = 5
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 5
+/\ incl = 5
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 5
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 76>>
+State 7: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 6
+/\ eoDone = FALSE
+/\ aliveAge = 6
+/\ cc = 14
+/\ out = 6
+/\ qa = 0
+/\ wait = 6
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 6
+/\ incl = 6
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 6
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 8: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 7
+/\ eoDone = FALSE
+/\ aliveAge = 7
+/\ cc = 14
+/\ out = 7
+/\ qa = 0
+/\ wait = 7
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 7
+/\ incl = 7
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 7
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 9: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 8
+/\ eoDone = FALSE
+/\ aliveAge = 8
+/\ cc = 14
+/\ out = 8
+/\ qa = 0
+/\ wait = 8
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 8
+/\ incl = 8
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 8
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 10: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 9
+/\ eoDone = FALSE
+/\ aliveAge = 9
+/\ cc = 14
+/\ out = 9
+/\ qa = 0
+/\ wait = 9
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 9
+/\ incl = 9
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 9
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 77>>
+State 11: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 10
+/\ eoDone = FALSE
+/\ aliveAge = 10
+/\ cc = 14
+/\ out = 10
+/\ qa = 0
+/\ wait = 10
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 10
+/\ incl = 10
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 10
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 12: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 11
+/\ eoDone = FALSE
+/\ aliveAge = 11
+/\ cc = 14
+/\ out = 11
+/\ qa = 0
+/\ wait = 11
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 11
+/\ incl = 11
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 11
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 13: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 12
+/\ eoDone = FALSE
+/\ aliveAge = 12
+/\ cc = 14
+/\ out = 12
+/\ qa = 0
+/\ wait = 12
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 12
+/\ incl = 12
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE,
+   TRUE >>
+/\ wk = 12
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 14: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 13
+/\ eoDone = FALSE
+/\ aliveAge = 13
+/\ cc = 14
+/\ out = 13
+/\ qa = 0
+/\ wait = 13
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 13
+/\ incl = 13
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   TRUE >>
+/\ wk = 13
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 15: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 14
+/\ eoDone = FALSE
+/\ aliveAge = 14
+/\ cc = 14
+/\ out = 14
+/\ qa = 0
+/\ wait = 14
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 14
+/\ incl = 14
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 77>>
+<<"NEWWAIT", 77>>
+State 16: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 15
+/\ eoDone = FALSE
+/\ aliveAge = 15
+/\ cc = 14
+/\ out = 15
+/\ qa = 0
+/\ wait = 15
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 15
+/\ incl = 15
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 1
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 17: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 16
+/\ eoDone = FALSE
+/\ aliveAge = 16
+/\ cc = 14
+/\ out = 16
+/\ qa = 0
+/\ wait = 16
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 16
+/\ incl = 16
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 2
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 18: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 17
+/\ eoDone = FALSE
+/\ aliveAge = 17
+/\ cc = 14
+/\ out = 17
+/\ qa = 0
+/\ wait = 17
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 17
+/\ incl = 17
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 3
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 19: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 18
+/\ eoDone = FALSE
+/\ aliveAge = 18
+/\ cc = 14
+/\ out = 18
+/\ qa = 0
+/\ wait = 18
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 18
+/\ incl = 18
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 4
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 20: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 19
+/\ eoDone = FALSE
+/\ aliveAge = 19
+/\ cc = 14
+/\ out = 19
+/\ qa = 0
+/\ wait = 19
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 19
+/\ incl = 19
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 5
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 77>>
+State 21: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 20
+/\ eoDone = FALSE
+/\ aliveAge = 20
+/\ cc = 14
+/\ out = 20
+/\ qa = 0
+/\ wait = 20
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 20
+/\ incl = 20
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 6
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 22: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 21
+/\ eoDone = FALSE
+/\ aliveAge = 21
+/\ cc = 14
+/\ out = 21
+/\ qa = 0
+/\ wait = 21
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 21
+/\ incl = 21
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 7
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 23: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 22
+/\ eoDone = FALSE
+/\ aliveAge = 22
+/\ cc = 14
+/\ out = 22
+/\ qa = 0
+/\ wait = 22
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 22
+/\ incl = 22
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 8
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 24: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 23
+/\ eoDone = FALSE
+/\ aliveAge = 23
+/\ cc = 14
+/\ out = 23
+/\ qa = 0
+/\ wait = 23
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 23
+/\ incl = 23
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 9
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 25: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 24
+/\ eoDone = FALSE
+/\ aliveAge = 24
+/\ cc = 14
+/\ out = 24
+/\ qa = 0
+/\ wait = 24
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 24
+/\ incl = 24
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 10
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 26: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 25
+/\ eoDone = FALSE
+/\ aliveAge = 25
+/\ cc = 14
+/\ out = 25
+/\ qa = 0
+/\ wait = 25
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 25
+/\ incl = 25
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 11
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 27: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 26
+/\ eoDone = FALSE
+/\ aliveAge = 26
+/\ cc = 14
+/\ out = 26
+/\ qa = 0
+/\ wait = 26
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 26
+/\ incl = 26
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 12
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 28: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 27
+/\ eoDone = FALSE
+/\ aliveAge = 27
+/\ cc = 14
+/\ out = 27
+/\ qa = 0
+/\ wait = 27
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 27
+/\ incl = 27
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 13
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 29: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 28
+/\ eoDone = FALSE
+/\ aliveAge = 28
+/\ cc = 14
+/\ out = 28
+/\ qa = 0
+/\ wait = 28
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 28
+/\ incl = 28
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 30: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 29
+/\ eoDone = FALSE
+/\ aliveAge = 29
+/\ cc = 14
+/\ out = 29
+/\ qa = 0
+/\ wait = 29
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 29
+/\ incl = 29
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 1
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 31: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 30
+/\ eoDone = FALSE
+/\ aliveAge = 30
+/\ cc = 14
+/\ out = 30
+/\ qa = 0
+/\ wait = 30
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 30
+/\ incl = 30
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 2
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 32: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 31
+/\ eoDone = FALSE
+/\ aliveAge = 31
+/\ cc = 14
+/\ out = 31
+/\ qa = 0
+/\ wait = 31
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 31
+/\ incl = 31
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 3
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 33: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 32
+/\ eoDone = FALSE
+/\ aliveAge = 32
+/\ cc = 14
+/\ out = 32
+/\ qa = 0
+/\ wait = 32
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 32
+/\ incl = 32
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 4
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 34: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 33
+/\ eoDone = FALSE
+/\ aliveAge = 33
+/\ cc = 14
+/\ out = 33
+/\ qa = 0
+/\ wait = 33
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 33
+/\ incl = 33
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 5
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 35: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 34
+/\ eoDone = FALSE
+/\ aliveAge = 34
+/\ cc = 14
+/\ out = 34
+/\ qa = 0
+/\ wait = 34
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 34
+/\ incl = 34
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 6
+/\ wq = FALSE
+/\ a1 = FALSE
+
+<<"NEWWAIT", 77>>
+State 36: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 35
+/\ eoDone = FALSE
+/\ aliveAge = 35
+/\ cc = 14
+/\ out = 35
+/\ qa = 0
+/\ wait = 35
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 35
+/\ incl = 35
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 7
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 37: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 36
+/\ eoDone = FALSE
+/\ aliveAge = 36
+/\ cc = 14
+/\ out = 36
+/\ qa = 0
+/\ wait = 36
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 36
+/\ incl = 36
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 8
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 38: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 37
+/\ eoDone = FALSE
+/\ aliveAge = 37
+/\ cc = 14
+/\ out = 37
+/\ qa = 0
+/\ wait = 37
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 37
+/\ incl = 37
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 9
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 39: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 38
+/\ eoDone = FALSE
+/\ aliveAge = 38
+/\ cc = 14
+/\ out = 38
+/\ qa = 0
+/\ wait = 38
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 38
+/\ incl = 38
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 10
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 40: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 39
+/\ eoDone = FALSE
+/\ aliveAge = 39
+/\ cc = 14
+/\ out = 39
+/\ qa = 0
+/\ wait = 39
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 39
+/\ incl = 39
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 11
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 41: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 40
+/\ eoDone = FALSE
+/\ aliveAge = 40
+/\ cc = 14
+/\ out = 40
+/\ qa = 0
+/\ wait = 40
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 40
+/\ incl = 40
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 12
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 42: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 41
+/\ eoDone = FALSE
+/\ aliveAge = 41
+/\ cc = 14
+/\ out = 41
+/\ qa = 0
+/\ wait = 41
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 41
+/\ incl = 41
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 13
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 43: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 42
+/\ eoDone = FALSE
+/\ aliveAge = 42
+/\ cc = 14
+/\ out = 42
+/\ qa = 0
+/\ wait = 42
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 42
+/\ incl = 42
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 44: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 43
+/\ eoDone = FALSE
+/\ aliveAge = 43
+/\ cc = 14
+/\ out = 43
+/\ qa = 0
+/\ wait = 43
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 43
+/\ incl = 43
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 1
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 45: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 44
+/\ eoDone = FALSE
+/\ aliveAge = 44
+/\ cc = 14
+/\ out = 44
+/\ qa = 0
+/\ wait = 44
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 44
+/\ incl = 44
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 2
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 46: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 45
+/\ eoDone = FALSE
+/\ aliveAge = 45
+/\ cc = 14
+/\ out = 45
+/\ qa = 0
+/\ wait = 45
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 45
+/\ incl = 45
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 3
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 47: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 46
+/\ eoDone = FALSE
+/\ aliveAge = 46
+/\ cc = 14
+/\ out = 46
+/\ qa = 0
+/\ wait = 46
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 46
+/\ incl = 46
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 4
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 48: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 47
+/\ eoDone = FALSE
+/\ aliveAge = 47
+/\ cc = 14
+/\ out = 47
+/\ qa = 0
+/\ wait = 47
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 47
+/\ incl = 47
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 5
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 49: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 48
+/\ eoDone = FALSE
+/\ aliveAge = 48
+/\ cc = 14
+/\ out = 48
+/\ qa = 0
+/\ wait = 48
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 48
+/\ incl = 48
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 6
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 50: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 49
+/\ eoDone = FALSE
+/\ aliveAge = 49
+/\ cc = 14
+/\ out = 49
+/\ qa = 0
+/\ wait = 49
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 49
+/\ incl = 49
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 7
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 51: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 50
+/\ eoDone = FALSE
+/\ aliveAge = 50
+/\ cc = 14
+/\ out = 50
+/\ qa = 0
+/\ wait = 50
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 50
+/\ incl = 50
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 8
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 52: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 51
+/\ eoDone = FALSE
+/\ aliveAge = 51
+/\ cc = 14
+/\ out = 51
+/\ qa = 0
+/\ wait = 51
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 51
+/\ incl = 51
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 9
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 53: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 52
+/\ eoDone = FALSE
+/\ aliveAge = 52
+/\ cc = 14
+/\ out = 52
+/\ qa = 0
+/\ wait = 52
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 52
+/\ incl = 52
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 10
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 54: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 53
+/\ eoDone = FALSE
+/\ aliveAge = 53
+/\ cc = 14
+/\ out = 53
+/\ qa = 0
+/\ wait = 53
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 53
+/\ incl = 53
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 11
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 55: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 54
+/\ eoDone = FALSE
+/\ aliveAge = 54
+/\ cc = 14
+/\ out = 54
+/\ qa = 0
+/\ wait = 54
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 54
+/\ incl = 54
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 12
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 56: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 55
+/\ eoDone = FALSE
+/\ aliveAge = 55
+/\ cc = 14
+/\ out = 55
+/\ qa = 0
+/\ wait = 55
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 55
+/\ incl = 55
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 13
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 57: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 56
+/\ eoDone = FALSE
+/\ aliveAge = 56
+/\ cc = 14
+/\ out = 56
+/\ qa = 0
+/\ wait = 56
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 56
+/\ incl = 56
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 58: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 57
+/\ eoDone = FALSE
+/\ aliveAge = 57
+/\ cc = 14
+/\ out = 57
+/\ qa = 0
+/\ wait = 57
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 57
+/\ incl = 57
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 1
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 59: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 54
+/\ eoDone = FALSE
+/\ aliveAge = 58
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 58
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 58
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 2
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 60: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 51
+/\ eoDone = FALSE
+/\ aliveAge = 59
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 59
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 59
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 3
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 61: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 48
+/\ eoDone = FALSE
+/\ aliveAge = 60
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 60
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 60
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 4
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 62: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 45
+/\ eoDone = FALSE
+/\ aliveAge = 61
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 61
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 61
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 5
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 63: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 42
+/\ eoDone = FALSE
+/\ aliveAge = 62
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 62
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 62
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 6
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 64: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 39
+/\ eoDone = FALSE
+/\ aliveAge = 63
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 63
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 63
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 7
+/\ wq = FALSE
+/\ a1 = FALSE
+
+State 65: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 36
+/\ eoDone = FALSE
+/\ aliveAge = 64
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 64
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 64
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 8
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 66: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 33
+/\ eoDone = FALSE
+/\ aliveAge = 65
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 65
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 65
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 9
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 67: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 30
+/\ eoDone = FALSE
+/\ aliveAge = 66
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 66
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 66
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 10
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 68: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 27
+/\ eoDone = FALSE
+/\ aliveAge = 67
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 67
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 67
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 11
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 69: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 24
+/\ eoDone = FALSE
+/\ aliveAge = 68
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 68
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 68
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE,
+   FALSE >>
+/\ wk = 12
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 70: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = TRUE
+/\ bl = 21
+/\ eoDone = FALSE
+/\ aliveAge = 69
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 69
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 69
+/\ incl = 0
+/\ exited = FALSE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   FALSE,
+   FALSE >>
+/\ wk = 13
+/\ wq = FALSE
+/\ a1 = TRUE
+
+State 71: <Next line 157, col 8 to line 163, col 47 of module CoreV4LQ>
+/\ outDone = FALSE
+/\ bl = 0
+/\ eoDone = FALSE
+/\ aliveAge = 0
+/\ cc = 14
+/\ out = 0
+/\ qa = 0
+/\ wait = 0
+/\ badL = FALSE
+/\ eo = 0
+/\ liveAge = 0
+/\ incl = 0
+/\ exited = TRUE
+/\ lastP = TRUE
+/\ real = << TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE,
+   TRUE >>
+/\ wk = 0
+/\ wq = FALSE
+/\ a1 = FALSE
+
+10724 states generated, 9855 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 85.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 2 and the 95th percentile is 2).
+Finished in 00s at (2026-11-27 16:40:12)
+exit=12 wall=2s

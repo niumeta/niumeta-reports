@@ -1,0 +1,3 @@
+0 pay=FALSE 
+1 deg=TRUE pay=FALSE 
+2 dep=TRUE depBit=TRUE ready=TRUE

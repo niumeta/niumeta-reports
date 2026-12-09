@@ -1,0 +1,8 @@
+0 now=0 cond=TRUE stopSet={} since=0 until=0  banned={} seq=0
+1 now=0 cond=TRUE stopSet={} since=0 until=0  banned={} seq=0
+2 now=1 cond=FALSE stopSet={} since=0 until=0  banned={} seq=0
+3 now=1 cond=FALSE stopSet={a1, a2} since=1 until=4  banned={} seq=1
+4 now=1 cond=FALSE stopSet={a1, a2} since=1 until=4  banned={} seq=1
+5 now=1 cond=FALSE stopSet={} since=1 until=0  banned={a1, a2} seq=1
+6 now=1 cond=FALSE stopSet={h1, h2} since=1 until=3  banned={a1, a2} seq=2
+7 now=1 cond=FALSE stopSet={} since=1 until=0 banned={h1, h2, a1, a2} seq=2

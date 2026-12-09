@@ -1,0 +1,82 @@
+TLC2 Version 2026.05.18.174321 (rev: 8ba1027)
+Running breadth-first search Model-Checking with fp 28 and seed -3814199121877510523 with 4 workers on 96 cores with 7282MB heap and 64MB offheap memory [pid: 1682305] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file 〈仓库模型目录〉/15/pre/MCpre.tla
+Parsing file 〈仓库模型目录〉/15/pre/PrefixCover.tla
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Naturals.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Sequences.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLC.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module PrefixCover
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCpre
+Linting of module PrefixCover
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MCpre
+Starting... (2026-12-08 04:47:44)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 04:47:44.
+Error: Invariant Booked is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {}, b2 |-> {}, b3 |-> {}]
+/\ stamps = <<{}, {}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 2: <Send("b1",2) line 26, col 15 to line 28, col 61 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {}, b3 |-> {}]
+/\ stamps = <<{}, {}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 3: <Send("b2",2) line 26, col 15 to line 28, col 61 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {2}, b3 |-> {}]
+/\ stamps = <<{}, {}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 4: <Stamp("bz",2) line 38, col 16 to line 44, col 60 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {2}, b3 |-> {}]
+/\ stamps = <<{}, {"bz"}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 5: <Stamp("b2",2) line 38, col 16 to line 44, col 60 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {2}, b3 |-> {}]
+/\ stamps = <<{}, {"bz", "b2"}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 6: <Stamp("b1",2) line 38, col 16 to line 44, col 60 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {2}, b3 |-> {}]
+/\ stamps = <<{}, {"bz", "b1", "b2"}>>
+/\ wm = 0
+/\ expertHas = 1..2
+
+State 7: <Commit(2) line 45, col 14 to line 46, col 62 of module PrefixCover>
+/\ crashes = 0
+/\ held = [a3 |-> {}, a4 |-> {}, a1 |-> {}, a2 |-> {}, b1 |-> {2}, b2 |-> {2}, b3 |-> {}]
+/\ stamps = <<{}, {"bz", "b1", "b2"}>>
+/\ wm = 2
+/\ expertHas = 1..2
+
+137235 states generated, 13145 distinct states found, 6859 states left on queue.
+The depth of the complete state graph search is 9.
+Finished in 00s at (2026-12-08 04:47:44)
+Trace exploration spec path: ./MCpre_TTrace_1796665663.tla

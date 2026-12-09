@@ -1,0 +1,29 @@
+# C1-3_neg_without_rule_ii_prime_fallback_signed_past_a_newer_committed_129_head  (run D13n_3_fb_off_ns; module CoreV13D1Auth.tla)
+# v13 text without fbfinal, non-strict header time: InvFbNotPastHead violated (R12-L3)
+# constants: replay of v12/D12_5_xhead_fallback on CoreV13D1Auth: V13={"nodisp", "tsmono", "c14", "a51"} TS="nonstrict" CMP="lt" INV=TypeOK,InvFbNotPastHead
+# 11347 states generated, 4500 distinct states found, 668 states left on queue.
+Error: Invariant InvFbNotPastHead is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, pgc FALSE ]  fbOld=FALSE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 2 step(s) in which only time passes (now -> 11)
+ 13 Next               act0=[k 1, n 10, boot 1, snap 7]
+      ... 2 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 19 Next               rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 26 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 10, boot 0, snap 28]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 33 Tick               fh=[k 4, n 10, boot 0, snap 28]  now=30
+      ... 4 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[k 5, n 129, boot 0, snap 35]  w=129  now=35
+      ... 2 step(s) in which only time passes (now -> 37)
+ 41 Next               act0=[k 2, n 129, boot 0, snap 14]  rslot=[ kind "none", ready 0, pgc FALSE ]  fbOld=TRUE

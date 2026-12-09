@@ -1,0 +1,1 @@
+G4_W4w_M_coop_duty ; check ;  adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0

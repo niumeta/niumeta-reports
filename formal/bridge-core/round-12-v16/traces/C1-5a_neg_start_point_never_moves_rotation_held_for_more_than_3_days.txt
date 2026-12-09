@@ -1,0 +1,19 @@
+# C1-5a_neg_start_point_never_moves_rotation_held_for_more_than_3_days  (run V16n_5a_c13_prm3; module CoreV16D1Auth.tla)
+# the same: PRm3 violated
+# constants: RegBack = 9999 RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {"rotmono"} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" NBK = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V14 = {"nodisp2", "fbwait", "tseff"} V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 1 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = TRUE PSigX = FALSE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {9} RForge = "none" Coop = TRUE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 63 SPLAG = 1 LagX = 2 WithExit = FALSE
+# 7548 states generated, 1482 distinct states found, 452 states left on queue.
+Error: Invariant PRm3 is violated.
+  1 Initial predicate  head=[n 24, k 0, boot 1, snap 0]  pcut=-1  hts=<<0, 0, 0>>  rmT=-1  act0=[n 24, k 0, boot 1, snap 0]  rmb=0  now=0  mh=[n 24, k 0, boot 1, snap 0]  sp=0  backs={}  kcut=-1
+  2 Tick               hts=<<1, 0, 0>>  now=1
+  3 Tick               hts=<<1, 1, 0>>  now=2
+  4 Tick               hts=<<1, 1, 1>>  now=3
+  5 Tick               hts=<<2, 1, 1>>  now=4
+  6 Tick               hts=<<3, 2, 1>>  now=5
+  7 Tick               hts=<<4, 3, 2>>  now=6
+  8 Tick               hts=<<5, 4, 3>>  now=7
+  9 Tick               hts=<<8, 5, 4>>  now=8
+ 10 Tick               head=[n 24, k 1, boot 1, snap 8]  pcut=9  hts=<<8, 8, 5>>  now=9  kcut=1
+ 11 Tick               hts=<<8, 8, 8>>  rmT=9  rmb=1  now=10
+ 12 Tick               hts=<<9, 8, 8>>  rmb=2  now=11  mh=[n 24, k 1, boot 1, snap 8]
+ 13 Tick               hts=<<10, 9, 8>>  rmb=3  now=12
+ 14 Tick               hts=<<11, 10, 9>>  rmb=4  now=13

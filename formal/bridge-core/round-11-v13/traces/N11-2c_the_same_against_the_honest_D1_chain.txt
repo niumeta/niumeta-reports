@@ -1,0 +1,26 @@
+# N11-2c_the_same_against_the_honest_D1_chain  (run D13x_6_d1tgt_ts_on_dev; module CoreV13D1Auth.tla)
+# tsmono on, target = honest D1 chain (129 epoch, pure-signature rotation), captured D2: InvNoFalseDev violated
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 7 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 7 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 1 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = TRUE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {9} RForge = "none" Coop = FALSE D2Cap = TRUE RPROP = 3 D2NoX = FALSE TMAX = 42 LagX = 2 WithExit = FALSE
+# 139413 states generated, 43232 distinct states found, 12753 states left on queue.
+Error: Invariant InvNoFalseDev is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  pcut=-1  hts=<<0, 0, 0>>  w=10  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  mt=0  slot=[ kind "none", ready 0, pgc FALSE ]  kcut=-1
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               hts=<<1, 0, 0>>  now=3
+  5 Tick               hts=<<2, 1, 0>>  now=4
+  6 Tick               hts=<<3, 2, 1>>  now=5  mt=1
+  7 Tick               hts=<<4, 3, 2>>  now=6  mt=2
+  8 Tick               hts=<<5, 4, 3>>  now=7  mt=3
+  9 Tick               hts=<<6, 5, 4>>  now=8  mt=4
+ 10 Tick               head=[k 1, n 129, boot 0, snap 7]  hts=<<7, 6, 5>>  w=129  now=9  mt=5
+ 11 Tick               hts=<<8, 7, 6>>  now=10  mt=6
+ 12 Tick               hts=<<9, 8, 7>>  now=11  mh=[k 1, n 129, boot 0, snap 7]  mt=7
+ 13 Tick               hts=<<10, 9, 8>>  now=12  mt=8
+ 14 Tick               hts=<<11, 10, 9>>  now=13  mt=9
+ 15 Tick               hts=<<12, 11, 10>>  now=14  mt=10
+ 16 Tick               hts=<<13, 12, 11>>  now=15  mt=11
+ 17 Tick               hts=<<14, 13, 12>>  now=16  mt=12
+ 18 Tick               hts=<<17, 14, 13>>  now=17  mt=13
+ 19 Tick               head=[k 2, n 10, boot 0, snap 16]  pcut=18  hts=<<16, 17, 14>>  w=10  now=18  mt=14  kcut=2
+ 20 Next               act0=[k 1, n 129, boot 0, snap 7]
+ 21 Next               act0=[k 2, n 10, boot 0, snap 16]
+ 22 Tick               hts=<<17, 16, 17>>  now=19  mt=17

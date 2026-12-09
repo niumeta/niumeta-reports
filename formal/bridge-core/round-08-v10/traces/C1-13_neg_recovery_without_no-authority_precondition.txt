@@ -1,0 +1,20 @@
+# C1-13_neg_recovery_without_no-authority_precondition  (run D10n_13_rec_displace_inwindow; module CoreV10D1Auth.tla)
+# negative control of C.1 #13: P-iii without the precondition 'no authority or aged': inside a long trust window a small act[0] WITH authority is displaced (InvRecoverNoDisplace).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 70 SunH = 70 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"rec_displace"} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 11747 states generated, 1961 distinct states found, 311 states left on queue.
+Error: Invariant InvRecoverNoDisplace is violated.
+  1 Initial predicate  displaced=FALSE  head=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 129, boot 1, snap 7]  now=7
+      ... 2 step(s) in which only time passes (now -> 9)
+ 11 ProposeRec         rslot=[ kind "rec", ready 30, rec [k 1, n 129, boot 1, snap 7] ]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[k 2, n 129, boot 1, snap 14]  now=14
+      ... 6 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 10, boot 1, snap 21]  now=21
+      ... 5 step(s) in which only time passes (now -> 26)
+ 29 RotateHonest       act0=[k 3, n 10, boot 1, snap 21]
+      ... 1 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 129, boot 1, snap 28]  now=28
+      ... 2 step(s) in which only time passes (now -> 30)
+ 34 ExecRec            displaced=TRUE  act0=[k 4, n 129, boot 1, snap 28]  rslot=NONE

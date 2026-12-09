@@ -1,0 +1,1 @@
+P8_twoseg | Model checking completed. No error has been found. | 108161057 states generated, 9165076 distinct states found, 0 states left on queue.

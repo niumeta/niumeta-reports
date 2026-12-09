@@ -1,0 +1,70 @@
+# C1-2_neg_without_rule_d_the_P-iii_displaces_the_P-i_N10-1_again  (run D13n_2_gap_nodisp_off; module CoreV13D1Auth.tla)
+# v13 text without nodisp: InvBrakeGapBounded violated (36 d measured)
+# constants: replay of v12/D12_4a_gap on CoreV13D1Auth: V13={"fbfinal", "tsmono", "c14", "a51"}
+# 1520593 states generated, 485835 distinct states found, 22999 states left on queue.
+Error: Invariant InvBrakeGapBounded is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  bgap=0  rslot=[ kind "none", ready 0, pgc FALSE ]  bgapH=0  slot=[ kind "none", ready 0, pgc FALSE ]  pidis=0
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  now=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=17
+ 19 Next               rslot=[ kind "rec", ready 38, rec [k 2, n 129, boot 0, snap 14], pgc FALSE ]
+      ... 3 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23
+      ... 3 step(s) in which only time passes (now -> 26)
+ 29 Next               act0=[k 3, n 10, boot 0, snap 21]
+      ... 1 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 10, boot 0, snap 28]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 33 Tick               fh=[k 4, n 10, boot 0, snap 28]  now=30
+      ... 4 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[k 5, n 10, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 40 Tick               fh=[k 5, n 10, boot 0, snap 35]  now=37
+      ... 4 step(s) in which only time passes (now -> 41)
+ 45 Tick               head=[k 6, n 10, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)
+ 47 Tick               fh=[k 6, n 10, boot 0, snap 42]  now=44
+      ... 4 step(s) in which only time passes (now -> 48)
+ 52 Tick               head=[k 7, n 10, boot 0, snap 49]  now=49
+      ... 1 step(s) in which only time passes (now -> 50)
+ 54 Tick               fh=[k 7, n 10, boot 0, snap 49]  now=51
+      ... 4 step(s) in which only time passes (now -> 55)
+ 59 Tick               head=[k 8, n 10, boot 0, snap 56]  now=56
+      ... 1 step(s) in which only time passes (now -> 57)
+ 61 Tick               fh=[k 8, n 10, boot 0, snap 56]  now=58
+      ... 4 step(s) in which only time passes (now -> 62)
+ 66 Tick               head=[k 9, n 10, boot 0, snap 63]  now=63
+      ... 1 step(s) in which only time passes (now -> 64)
+ 68 Tick               fh=[k 9, n 10, boot 0, snap 63]  now=65
+      ... 4 step(s) in which only time passes (now -> 69)
+ 73 Next               rslot=[ kind "none", ready 0, pgc FALSE ]  slot=[ kind "aged", ready 90, pgc FALSE ]
+ 74 Tick               head=[k 10, n 129, boot 0, snap 70]  w=129  now=70
+      ... 1 step(s) in which only time passes (now -> 71)
+ 76 Tick               fh=[k 10, n 129, boot 0, snap 70]  now=72
+ 77 Next               rslot=[ kind "rec", ready 93, rec [k 10, n 129, boot 0, snap 70], pgc FALSE ]  slot=[ kind "none", ready 0, pgc FALSE ]  pidis=1
+ 78 Tick               now=73  bgap=1  bgapH=1
+ 79 Tick               now=74  bgap=2  bgapH=2
+ 80 Tick               now=75  bgap=3  bgapH=3
+ 81 Tick               now=76  bgap=4  bgapH=4
+ 82 Tick               head=[k 11, n 10, boot 0, snap 77]  w=10  now=77  bgap=5  bgapH=5
+ 83 Tick               now=78  bgap=6  bgapH=6
+ 84 Tick               fh=[k 11, n 10, boot 0, snap 77]  now=79  bgap=7  bgapH=7
+ 85 Tick               now=80  bgap=8  bgapH=8
+ 86 Tick               now=81  bgap=9  bgapH=9
+ 87 Tick               now=82  bgap=10  bgapH=10
+ 88 Tick               now=83  bgap=11  bgapH=11
+ 89 Tick               head=[k 12, n 10, boot 0, snap 84]  now=84  bgap=12  bgapH=12
+ 90 Tick               now=85  bgap=13  bgapH=13
+ 91 Tick               fh=[k 12, n 10, boot 0, snap 84]  now=86  bgap=14  bgapH=14
+ 92 Tick               now=87  bgap=15  bgapH=15
+ 93 Tick               now=88  bgap=16  bgapH=16
+ 94 Tick               now=89  bgap=17  bgapH=17
+ 95 Tick               now=90  bgap=18  bgapH=18
+ 96 Tick               head=[k 13, n 10, boot 0, snap 91]  now=91  bgap=19  bgapH=19

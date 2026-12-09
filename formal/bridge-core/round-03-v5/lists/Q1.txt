@@ -1,0 +1,23 @@
+# regression against round 2 (Delay 0, no fence): state counts must match Q5_hon_out56_LQ_flood1 (9439 / 8653), Q2_Q_D1 (6698450 / 1116409)
+./lq.sh Q0_reg_out56_flood1 InvNoExit Delay=0 FenceN=0 Flood=1 OutMax=56
+WORKERS=6 ./lq.sh Q0_reg_Q2_D1 InvServe Delay=0 FenceN=0 GateL=FALSE Adv="\"D1\"" Flood=1
+# C.5 #21 long halt of an honest chain: longest outage (12 h steps) that neither exits nor leaves the fence
+for d in 0 2; do for f in 0 1; do for o in 44 45 46 48 49 50 52 56 57 58 59 60 61 62 63 64; do
+./lq.sh Q5_out${o}_fl${f}_d${d}_nofence InvNoExit Delay=$d FenceN=0 Flood=$f OutMax=$o
+done; done; done
+for d in 0 2; do for f in 0 1; do for o in 40 42 43 44 45 46 47 48 49 50; do
+./lq.sh Q5_out${o}_fl${f}_d${d}_fence InvNoExit,InvNoDoom Delay=$d FenceN=56 Flood=$f OutMax=$o
+done; done; done
+# C.5 #23 Ethereum finality provers all down, chain alive
+for f in 0 1; do for o in 84 85 86 87 88 89 108 109 110 111 112 113; do
+./lq.sh Q6_eth${o}_fl${f}_d2_nofence InvNoExit Delay=2 FenceN=0 Flood=$f EthOutMax=$o
+done; done
+for f in 0 1; do for o in 52 54 56 58 60 62 64 66 68 69 70 71 72; do
+./lq.sh Q6_eth${o}_fl${f}_d2_fence InvNoDoom Delay=2 FenceN=56 Flood=$f EthOutMax=$o
+done; done
+# C.5 #22 forced request: worst-case age when it enters a matured state (captured D1 / captured D2)
+WORKERS=6 ./lq.sh Q2_D1_d2_nofence InvServe Delay=2 FenceN=0 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2_D1_d2_fence InvServe Delay=2 FenceN=56 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2_D1_d4_fence InvServe Delay=4 FenceN=56 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q3_D2_d2_fence InvServe Delay=2 FenceN=56 GateL=FALSE Adv="\"D2\"" Flood=1
+WORKERS=6 ./lq.sh Q3_D2_d2_nofence InvServe Delay=2 FenceN=0 GateL=FALSE Adv="\"D2\"" Flood=1

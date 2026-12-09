@@ -1,0 +1,6 @@
+[package]
+name = "bjjp"
+type = "bin"
+authors = [""]
+[dependencies]
+bjjlib = { path = "../bjjlib" }

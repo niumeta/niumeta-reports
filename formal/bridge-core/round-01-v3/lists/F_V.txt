@@ -1,0 +1,25 @@
+V1_live_b0 ; nc=1 scen=live withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V1_live_b0_CANCEL_ANY ; nc=1 scen=live mut=CANCEL_ANY inv=InvV1
+V1_live_b9 ; nc=1 scen=live budget=9 inv=InvV1,InvV3,InvV4,InvNoExpiry
+V1_live_b9_H1b ; nc=1 scen=live budget=9 mut=NO_ISSUE_LIMIT,NO_LAPSE,VOID_BONDED inv=InvV1
+V1_live_b9_NO_VOID_DELAY ; nc=1 scen=live budget=9 mut=NO_VOID_DELAY inv=InvV3
+V1_live_b1_SEPARATE_BAN ; nc=1 scen=live budget=1 mut=SEPARATE_BAN withstop=TRUE inv=InvV4
+V1_live_b2_withstop ; nc=1 scen=live budget=2 withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V1_safe14 ; nc=1 scen=safe honage=14 inv=InvV2,InvV3
+V1_safe27 ; nc=1 scen=safe honage=27 inv=InvV2,InvV3
+V1_safe27_v2text ; nc=1 scen=safe honage=27 mut=NO_AGE,NO_LAPSE inv=InvV2
+V1_safe28 ; nc=1 scen=safe honage=28 inv=InvV2
+V1_safe28_v2text ; nc=1 scen=safe honage=28 mut=NO_ISSUE_LIMIT,NO_AGE,NO_LAPSE inv=InvV2
+V2_live_b0 ; nc=2 scen=live withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V2_live_b0_CANCEL_ANY ; nc=2 scen=live mut=CANCEL_ANY inv=InvV1
+V2_live_b4 ; nc=2 scen=live budget=4 inv=InvV1,InvV3,InvV4
+V2_live_b4_expiry ; nc=2 scen=live budget=4 inv=InvNoExpiry
+V2_live_b6 ; nc=2 scen=live budget=6 inv=InvV1,InvV3,InvV4
+V2_live_b6_expiry ; nc=2 scen=live budget=6 inv=InvNoExpiry
+V2_live_b9_expiry ; nc=2 scen=live budget=9 inv=InvNoExpiry
+V2_live_b6_H1b ; nc=2 scen=live budget=6 mut=NO_ISSUE_LIMIT,NO_LAPSE,VOID_BONDED inv=InvV1
+V2_live_b4_NO_VOID_DELAY ; nc=2 scen=live budget=4 mut=NO_VOID_DELAY inv=InvV3
+V2_live_b1_SEPARATE_BAN ; nc=2 scen=live budget=1 mut=SEPARATE_BAN withstop=TRUE inv=InvV4
+V2_safe27 ; nc=2 scen=safe honage=27 inv=InvV2,InvV3
+V2_safe28 ; nc=2 scen=safe honage=28 inv=InvV2
+V3_live_b9_expiry ; nc=3 scen=live budget=9 inv=InvNoExpiry

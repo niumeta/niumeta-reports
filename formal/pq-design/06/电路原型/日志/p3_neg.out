@@ -1,0 +1,26 @@
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+honest accepted=true
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=u      accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=uni    accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=r      accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=digit  accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=cell   accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=b0     accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(4) })
+bad=sha    accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(4) })
+bad=W      accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(0) })
+bad=sign   accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(2) })
+bad=B      accepted=false
+  verify: Lookup(TerminalSumNonZero)
+bad=uni_c  accepted=false
+  verify: Verification(OodEvaluationMismatch { index: Some(3) })
+bad=sign_c accepted=false

@@ -1,0 +1,142 @@
+ristretto KoalaBear^4 lb=2 q=108: proven 93.2 bits, binding "low-degree-test"
+ristretto KoalaBear^4 lb=3 q=72: proven 87.2 bits, binding "batch-combination"
+ristretto KoalaBear^4 lb=2 q=128: proven 98.0 bits, binding "logup-fingerprint"
+ecgfp5 Goldilocks^2 lb=2 q=108: proven 96.5 bits, binding "batch-combination"
+ecgfp5 Goldilocks^2 lb=3 q=72: proven 94.5 bits, binding "batch-combination"
+ecgfp5 Goldilocks^2 lb=2 q=128: proven 105.4 bits, binding "batch-combination"
+## ristretto vec0.txt lb=2 q=108 th=1
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=38.0（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=1 lb=2 q=108 setup_ms=31.0 prove_ms_min/med/max=652.1/717.8/1011.7 verify_ms=39.72 proof_bytes=1418437 ok=true
+TIMEV wall=8.88 rss_kb=98780
+## ristretto vec0.txt lb=2 q=108 th=4
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=37.0（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=4 lb=2 q=108 setup_ms=13.5 prove_ms_min/med/max=192.1/241.7/290.0 verify_ms=41.93 proof_bytes=1415813 ok=true
+TIMEV wall=3.20 rss_kb=131280
+## ristretto vec0.txt lb=2 q=108 th=8
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=40.2（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=8 lb=2 q=108 setup_ms=11.2 prove_ms_min/med/max=122.5/136.7/164.5 verify_ms=41.72 proof_bytes=1419589 ok=true
+TIMEV wall=2.08 rss_kb=146884
+## ecgfp5 lb=2 q=108 th=1
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=1 lb=2 q=108 setup_ms=99.2 prove_ms_min/med/max=798.3/1043.2/2718.6 verify_ms=15.07 proof_bytes=568911 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=17.18 rss_kb=62608
+## ecgfp5 lb=2 q=108 th=4
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=4 lb=2 q=108 setup_ms=27.9 prove_ms_min/med/max=194.5/296.0/387.1 verify_ms=16.16 proof_bytes=571023 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=4.37 rss_kb=79504
+## ecgfp5 lb=2 q=108 th=8
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=8 lb=2 q=108 setup_ms=17.9 prove_ms_min/med/max=118.4/144.9/254.2 verify_ms=16.24 proof_bytes=572495 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=2.84 rss_kb=109904
+## ristretto vec0.txt lb=3 q=72 th=1
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=40.8（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=1 lb=3 q=72 setup_ms=61.4 prove_ms_min/med/max=1064.8/1224.2/1840.1 verify_ms=30.45 proof_bytes=996482 ok=true
+TIMEV wall=14.38 rss_kb=182968
+## ristretto vec0.txt lb=3 q=72 th=4
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=39.1（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=4 lb=3 q=72 setup_ms=20.2 prove_ms_min/med/max=303.9/336.0/392.6 verify_ms=30.56 proof_bytes=990594 ok=true
+TIMEV wall=4.15 rss_kb=234552
+## ristretto vec0.txt lb=3 q=72 th=8
+segments(cumulative rows)=[("map", 38), ("decode", 55), ("two scalar mults", 1680)] cells=1694
+trace_ms=40.0（含 BigUint 参考算术，未优化）
+  table vm       rows= 2048 main_cols= 384 pre_cols= 34 main_cells=786432
+  table cell     rows= 2048 main_cols=  37 pre_cols=  5 main_cells=75776
+  table fix      rows=  256 main_cols=  33 pre_cols= 39 main_cells=8448
+  table aux      rows=  256 main_cols=  99 pre_cols= 12 main_cells=25344
+  table sha512   rows=  256 main_cols= 776 pre_cols= 67 main_cells=198656
+  table byte     rows=  256 main_cols=   1 pre_cols=  1 main_cells=256
+  main cells total=1094912
+RESULT threads=8 lb=3 q=72 setup_ms=16.0 prove_ms_min/med/max=185.3/198.7/252.2 verify_ms=30.61 proof_bytes=988130 ok=true
+TIMEV wall=2.71 rss_kb=232836
+## ecgfp5 lb=3 q=72 th=1
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=1 lb=3 q=72 setup_ms=197.0 prove_ms_min/med/max=1251.9/1511.8/1927.6 verify_ms=11.19 proof_bytes=405752 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=21.28 rss_kb=113804
+## ecgfp5 lb=3 q=72 th=4
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=4 lb=3 q=72 setup_ms=56.9 prove_ms_min/med/max=345.6/434.5/696.1 verify_ms=11.91 proof_bytes=408536 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=6.65 rss_kb=142016
+## ecgfp5 lb=3 q=72 th=8
+segments(cumulative rows)=[("setup", 8), ("two scalar mults", 1862)] cells=1929
+  table vm       rows= 2048 main_cols=  36 pre_cols= 34 main_cells=73728
+  table cell     rows= 2048 main_cols=  14 pre_cols=  5 main_cells=28672
+  table fix      rows=  256 main_cols=   6 pre_cols= 12 main_cells=1536
+  main cells total=103936
+RESULT threads=8 lb=3 q=72 setup_ms=32.6 prove_ms_min/med/max=213.0/260.4/361.2 verify_ms=11.93 proof_bytes=406488 ok=true
+bad=cell accepted=false
+bad=digit accepted=false
+TIMEV wall=4.32 rss_kb=196372
+ristretto255 462 mults ms med=16.61 min=15.37 max=16.77
+babyjubjub(arkworks, 非常数时间) 462 mults ms med=42.64 min=42.08 max=45.43
+ 03:55:26 up 3 days,  7:53,  7 users,  load average: 3.27, 3.48, 3.64
+ALLDONE

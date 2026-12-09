@@ -1,0 +1,23 @@
+# R9-H2a_forged_129_record_keeps_authority_after_graduation  (run D9x_H2a_forged129_grad; module CoreV9D1Auth.tla)
+# R9-H2 (a): the forged 129 record still has authority more than 26 d after graduation
+# constants: RegBug = FALSE REXEC = 25 SunE = 84 SunH = 84 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 97558209 states generated, 12404550 distinct states found, 2513069 states left on queue.
+Error: Invariant PG is violated.
+  1 Initial predicate  mh=[f FALSE, n 10, k 0, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  lateForged=FALSE  rslot=NONE  t0=-1  fh=[f FALSE, n 10, k 0, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  ovhF=0  blkR=FALSE  grad=FALSE  act0=[f FALSE, n 10, k 0, boot 1, snap 0]  head=[f FALSE, n 10, k 0, boot 1, snap 0] 
+  2 Tick               now=1  wendAt=1  grad=TRUE
+      ... 5 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[f FALSE, n 10, k 1, boot 0, snap 7] 
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               mh=[f FALSE, n 10, k 1, boot 0, snap 7]  now=9  fh=[f FALSE, n 10, k 1, boot 0, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  head=[f FALSE, n 10, k 2, boot 0, snap 14] 
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               mh=[f FALSE, n 10, k 2, boot 0, snap 14]  now=16  fh=[f FALSE, n 10, k 2, boot 0, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 Tick               now=21  head=[f FALSE, n 10, k 3, boot 0, snap 21] 
+      ... 1 step(s) in which only time passes (now -> 22)
+ 24 Tick               mh=[f FALSE, n 10, k 3, boot 0, snap 21]  now=23  fh=[f FALSE, n 10, k 3, boot 0, snap 21]
+      ... 2 step(s) in which only time passes (now -> 25)
+ 27 RotateForged       act0=[f TRUE, n 129, k 3, boot 1, snap 21]
+      ... 2 step(s) in which only time passes (now -> 27)
+ 30 Tick               now=28  head=[f FALSE, n 10, k 4, boot 0, snap 28]

@@ -1,0 +1,7 @@
+# C5_feature_253_off_a_back_block_is_finalised_after_a_cold_restart  (run A16n_old_back; module CoreV16Abst.tla)
+# CoreV16Abst, F253 FALSE
+# constants: N = 9 T = 7 BYZ = 2 F253 = FALSE FMIN = 1 FMAX = 3 Src = TRUE RMAX = 30 KLACK = {0, 1, 2, 3, 4, 5, 6, 7}
+# 144 states generated, 144 distinct states found, 128 states left on queue.
+Error: Invariant InvNoBackFinal is violated.
+  1 Initial predicate  fl=(2 :> -1 @@ 3 :> -1 @@ 4 :> -1 @@ 5 :> -1 @@ 6 :> -1 @@ 7 :> -1 @@ 8 :> -1)  empties=0  r=0  has={8}  fin="none" 
+  2 Round              r=1  fin="back"

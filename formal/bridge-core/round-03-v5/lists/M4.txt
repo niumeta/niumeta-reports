@@ -1,0 +1,4 @@
+# C.5 #20: the 55-day case of round 2 (G2_B05_ad3_M_b2: three shards, adaptive corruption of one M epoch) under v5 rules and PvLag
+E20_B05_ad3_M_b2_pvlag0 ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 pvlag=0 inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+E20_B05_ad3_M_b2_pvlag1 ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 pvlag=1 inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+E20_B05_ad3_M_b2_pvlag2 ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 pvlag=2 inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

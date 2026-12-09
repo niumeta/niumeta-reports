@@ -1,0 +1,5 @@
+# K-1 quantification (replaces J1d): coopalive=FALSE (m heads never sign alive: the exit-favourable setting; by the 'noalive' argument a liveAge maximum < 35 here means no exit under any alive co-signing)
+J1qr_m_hon2 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE hon=2 honquick=TRUE inv=TypeOK,InvNoExit,InvHold prop= stallmax=119
+J1qr_m_hon3 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE hon=3 honquick=TRUE inv=TypeOK,InvNoExit,InvHold prop= stallmax=119
+J1qx_m_hon4 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE backdate=FALSE hon=4 honquick=TRUE inv=TypeOK,InvNoExit prop= stallmax=119
+J1qx_m_hon4_nowd ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE backdate=FALSE hon=4 honquick=TRUE selfwd=FALSE inv=TypeOK,InvNoExit prop= stallmax=119

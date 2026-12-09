@@ -1,0 +1,56 @@
+# O9-1_InvDevProposable_lt_counter_spans_two_deviation_episodes  (run D11_2_pii2_lt_isolated_e9; module CoreV11D1Auth.tla)
+# CMP = lt, TS = strict: npd = 4 > TP + 1: days 41..45 belong to TWO deviations (P-ii executed on day 43, the captured epoch forged again the same day); artefact of the counter, see R9-4.2
+# constants: RegBug = FALSE ASM = 51 D2Reuse = TRUE T0Stay = FALSE DEVB = 28 REXEC = 25 SunE = 14 RegOut = 999 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 TS = "strict" XSelf = "latest" VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = TRUE FN = {129} D2On = TRUE ELEN = {9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 7934845 states generated, 1102983 distinct states found, 153613 states left on queue.
+Error: Invariant InvDevProposable is violated.
+  1 Initial predicate  devT0=-1  act0=[k 0, n 10, boot 1, snap 0]  now=0  npd=0  mh=[k 0, n 10, boot 1, snap 0]  mt=0
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               now=3  mt=1
+  5 Tick               now=4  mt=2
+  6 Tick               now=5  mt=3
+  7 Tick               now=6  mt=4
+  8 Tick               now=7  mt=5
+  9 Tick               now=8  mt=6
+ 10 Tick               now=9  mt=7
+ 11 Tick               now=10  mt=8
+ 12 Tick               now=11  mh=[k 1, n 129, boot 1, snap 9]  mt=9
+ 13 RotateHonest       act0=[k 1, n 129, boot 1, snap 9]
+ 14 Tick               now=12  mt=10
+ 15 Tick               now=13  mt=11
+ 16 Tick               now=14  mt=12
+ 17 Tick               now=15  mt=13
+ 18 Tick               now=16  mt=14
+ 19 Tick               now=17  mt=15
+ 20 Tick               now=18  mt=16
+ 21 Tick               now=19  mt=17
+ 22 Tick               now=20  mh=[k 2, n 10, boot 0, snap 18]  mt=18
+ 23 Tick               now=21  mt=19
+ 24 Tick               now=22  mt=20
+ 25 RotateForged       devT0=22  act0=[k 2, n 129, f 1, boot 1, snap 16]
+      ... 1 step(s) in which only time passes (now -> 22)
+ 27 Tick               now=23  mt=21
+ 28 Tick               now=24  mt=22
+ 29 Tick               now=25  mt=23
+ 30 Tick               now=26  mt=24
+ 31 Tick               now=27  mt=25
+ 32 Tick               now=28  mt=26
+ 33 Tick               now=29  mh=[k 3, n 10, boot 0, snap 27]  mt=27
+ 34 Tick               now=30  mt=28
+ 35 Tick               now=31  mt=29
+ 36 Tick               now=32  mt=30
+ 37 Tick               now=33  mt=31
+ 38 Tick               now=34  mt=32
+ 39 Tick               now=35  mt=33
+ 40 Tick               now=36  mt=34
+ 41 Tick               now=37  mt=35
+ 42 Tick               now=38  mh=[k 4, n 129, boot 0, snap 36]  mt=36
+ 43 Tick               now=39  mt=37
+ 44 Tick               now=40  mt=38
+ 45 Tick               now=41  mt=39
+ 46 RotateForged       act0=[k 5, n 129, f 1, boot 1, snap 41]
+ 47 Tick               now=42  npd=1  mt=40
+ 48 Tick               now=43  npd=2  mt=41
+ 49 ExecDev            devT0=-1  act0=[k 4, n 129, boot 0, snap 36]
+ 50 RotateForged       devT0=43  act0=[k 5, n 129, f 1, boot 1, snap 43]
+ 51 Tick               now=44  npd=3  mt=42
+ 52 Tick               now=45  npd=4  mt=43

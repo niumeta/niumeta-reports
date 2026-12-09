@@ -1,0 +1,4 @@
+# run M8o_v8_n129_hs30_a31_any; params: N = 129 T_STOP = 44 MAJ = 65 A = 31 HS = 30 SPD = 24 HOLD = 1 VL = 1 Rule = "V7" LateRule = "since" WdRule = "v8" PreStart = TRUE TLMAX = 1 CountRst = FALSE Fine = FALSE CondMax = 26 AdvWd = TRUE
+0 cond=FALSE on=FALSE sa=0 hin=0 hbn=0 ain=0 abn=0 wdc=0 awd=0 advEndAny=FALSE
+1 cond=TRUE on=TRUE sa=1 hin=30 hbn=0 ain=14 abn=0 wdc=0  awd=0 advEndAny=FALSE
+2 cond=FALSE on=FALSE sa=0 hin=0 hbn=30 ain=0 abn=31 wdc=0 awd=0 advEndAny=TRUE

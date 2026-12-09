@@ -1,0 +1,13 @@
+# C1-7_neg_veto_refused_on_a_near-MAGIC_id_the_action_executes  (run N16n_d_near_refuse; module CoreV16Nu.tla)
+# CoreV16Nu, Mode veto_refuse (CRV-NODE-17 v15 applied to vetoes): the near-MAGIC general-class action approved by a captured majority executes
+# constants: RS = 1 E5 = 1 PRE = 2 PEXP = 30 AdvOp = FALSE TLOCK = 21 VLAT = 1 VK = 0 VG = 3 Aged = FALSE Mode = {"veto_refuse"} AW = 26 NearOp = TRUE NMAX = 12 FL = 1 HK = 2 TMAX = 120 AdvPi = FALSE
+# 420 states generated, 417 distinct states found, 28 states left on queue.
+Error: Invariant InvNearNotExec is violated.
+  1 Initial predicate  done=FALSE  bumpEp=0  gst="none"  chg=0  happ=[v -9, dl -1]  piVeto=FALSE  nu=0  now=0  reuse=0  gready=-1  rev=0  bumpTot=0  gv=-1  nuF=0  stale=0  doneAt=-1  gbad=FALSE  aapp=[v -9, dl -1]  hx=[v -9, dl -1]  vleft=0  vetoes={}  bumpMax=0  cellF=[k 0, v 0, ready 0, own "n"]  badExec=FALSE  cell=[k 0, v 0, ready 0, own "n"] 
+  2 GProp              gst="pend"  gready=21
+      ... 1 step(s) in which only time passes (now -> 1)
+  4 HSign              happ=[v 0, dl 27]
+  5 HPropose           chg=1  nu=1  cell=[k 2, v 0, ready 22, own "h"] 
+  6 Tick               now=2  nuF=1  cellF=[k 2, v 0, ready 22, own "h"]
+      ... 19 step(s) in which only time passes (now -> 21)
+ 26 GExec              gst="exec"  gbad=TRUE  cell=[k 2, v 0, ready 22, own "h"]

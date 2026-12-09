@@ -1,0 +1,8 @@
+# run WS8o_n5_advendlit (Error: Invariant InvNoAdvEndLit is violated.); params: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 4 TTL = 3 GRACE = 2 SignLag = FALSE VoidW = 0 WdW = 1 Ban = TRUE Hold = 0 WdMaj = TRUE BindVoid = "seq" Tol = TRUE Leftover = TRUE ISSUE_W = 1 MaxInst = 2 BindWd = "seq" CountInv = FALSE CondFalseMax = 99 Atomic = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = TRUE EmptyWd = "skip"
+0 now=0 cond=TRUE stopSet={} until=0  banned={} wdc=0 aev={} hwdN=0 advEndL=FALSE
+1 now=0 cond=TRUE stopSet={} until=0  banned={} wdc=0 aev={} hwdN=0 advEndL=FALSE
+2 now=1 cond=FALSE stopSet={} until=0  banned={} wdc=0 aev={} hwdN=0 advEndL=FALSE
+3 now=1 cond=FALSE stopSet={h1, h2, a1} until=3  banned={} wdc=0 aev={a1} hwdN=0 advEndL=FALSE
+4 now=1 cond=FALSE stopSet={h1, h2, a1} until=3  banned={} wdc=0 aev={a1} hwdN=0 advEndL=FALSE
+5 now=1 cond=FALSE stopSet={h2, a1} until=3  banned={h1} wdc=1 aev={a1} hwdN=1 advEndL=FALSE
+6 now=1 cond=FALSE stopSet={} until=0 banned={h1, h2, a1} wdc=0 aev={a1} hwdN=0 advEndL=TRUE

@@ -1,0 +1,21 @@
+# C1-7_neg_dead_test_hasAuth_now_resurrects_old_proposal  (run D10n_7_dead_now; module CoreV10D1Auth.tla)
+# negative control of C.1 #7: dead test of P-iii = 'hasAuth and not aged right now' instead of authGen: authority is restored and lost again, the old proposal executes (InvNoResurrect).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"dead_now"} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 30356 states generated, 13745 distinct states found, 2037 states left on queue.
+Error: Invariant InvNoResurrect is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  resur=FALSE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 129, boot 1, snap 7]  w=129  now=7
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]
+ 19 RotateHonest       act0=[k 1, n 129, boot 1, snap 7]  rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], agc TRUE, dd TRUE ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21
+      ... 6 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 129, boot 0, snap 28]  w=129  now=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[k 5, n 10, boot 0, snap 35]  w=10  now=35
+      ... 2 step(s) in which only time passes (now -> 37)
+ 41 ExecRec            act0=[k 2, n 129, boot 0, snap 14]  rslot=NONE  resur=TRUE

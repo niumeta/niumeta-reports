@@ -1,0 +1,8 @@
+# WS7o_stalewd_w1: an honest signer removed by its own withdrawal signature after the reason came back (1 d withdraw window)
+0 now=0 cond=TRUE stopSet={} banned={} wSig={} staleW=FALSE
+1 now=0 cond=TRUE stopSet={} banned={} wSig={} staleW=FALSE
+2 now=0 cond=TRUE stopSet={h1, h2} banned={} wSig={} staleW=FALSE
+3 now=1 cond=FALSE stopSet={h1, h2} banned={} wSig={} staleW=FALSE
+4 now=1 cond=FALSE stopSet={h1, h2} banned={} wSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1] } staleW=FALSE
+5 now=2 cond=TRUE stopSet={h1, h2} banned={} wSig={ [b |-> <<1>>, at |-> 1, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 1, m |-> h2, i |-> 1] } staleW=FALSE
+6 now=2 cond=TRUE stopSet={} banned={h1, h2} wSig={} staleW=TRUE

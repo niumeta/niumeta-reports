@@ -1,0 +1,2 @@
+./batch4.sh lists/G1_item1.txt 6 1500m
+./batch4.sh lists/G2_item2.txt 6 1500m

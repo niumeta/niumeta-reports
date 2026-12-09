@@ -1,0 +1,281 @@
+TLC2 Version 2026.05.18.174321 (rev: 8ba1027)
+Running breadth-first search Model-Checking with fp 25 and seed -8024000841125621534 with 4 workers on 96 cores with 7282MB heap and 64MB offheap memory [pid: 352976] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 64bit, MSBDiskFPSet, DiskStateQueue).
+Parsing file 〈仓库模型目录〉/15/MC.tla
+Parsing file 〈仓库模型目录〉/15/GuardianDispersal.tla
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Naturals.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Sequences.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLC.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/TLCExt.tla)
+Parsing file 〈临时目录〉 (jar:file:〈用户目录〉!/tla2sany/StandardModules/Integers.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module GuardianDispersal
+Semantic processing of module TLC
+Semantic processing of module Integers
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MC
+Linting of module GuardianDispersal
+Linting of module TLCExt
+Linting of module _TLCTrace
+Linting of module MC
+Starting... (2026-12-08 01:18:23)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-12-08 01:18:23.
+Error: Invariant NoLoss is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 2: <Ingest("h2",1) line 49, col 5 to line 52, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 3: <Ingest("h1",1) line 49, col 5 to line 52, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{}>>
+
+State 4: <Stamp("h1",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = FALSE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {1},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"h1"}>>
+
+State 5: <DropFull("h1",1) line 92, col 5 to line 99, col 55 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = TRUE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"h1"}>>
+
+State 6: <Stamp("h2",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = TRUE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {1},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"h1", "h2"}>>
+
+State 7: <DropFull("h2",1) line 92, col 5 to line 99, col 55 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = TRUE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"h1", "h2"}>>
+
+State 8: <Stamp("b1",1) line 55, col 5 to line 59, col 73 of module GuardianDispersal>
+/\ lowDrop = FALSE
+/\ uflips = 0
+/\ aways = 0
+/\ rcpt = {}
+/\ strips = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ sealed = {}
+/\ dropped = TRUE
+/\ disp = 0
+/\ ep = 1
+/\ full = [ h1 |-> {},
+  h2 |-> {},
+  h3 |-> {},
+  p1 |-> {},
+  p2 |-> {},
+  p3 |-> {},
+  p4 |-> {},
+  p6 |-> {} ]
+/\ hotCrashes = 0
+/\ crashes = 0
+/\ away = {}
+/\ uok = TRUE
+/\ stamped = <<{"b1", "h1", "h2"}>>
+
+666 states generated, 205 distinct states found, 48 states left on queue.
+The depth of the complete state graph search is 9.
+Finished in 00s at (2026-12-08 01:18:23)
+Trace exploration spec path: ./MC_TTrace_1796653103.tla

@@ -1,0 +1,17 @@
+# item 2: ALIVE-2 two clocks / ALIVE-3 bounds, 3-4 shards, captured domain keeps signing alive; M-1 per-shard exit
+G2_M05_ms3_M_d1 ; check ; shards=3 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54
+G2_M05n_ms3_M_d1_recap0 ; check ; shards=3 adv=s1:1 d1=h,M alive3recap=0 inv=TypeOK,InvStall prop=
+G2_M05c_ms3_M_d1_coopalive ; check ; shards=3 adv=s1:1 d1=h,M coopalive=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G2_M05a_ms3_A_d1 ; check ; shards=3 adv=s1:1 d1=h,A inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G2_M05s4_ms4_M_d1 ; check ; shards=4 adv=s1:1 d1=h,M sym=s2,s3,s4 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54
+G2_B05_ad3_M_b2 ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G2_B05x_ad3_M_b2_exitreach ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvNoExit prop=
+G2_B05n_ad3_M_b2_recap0_noexit ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 alive3recap=0 inv=TypeOK,InvNoExit prop=
+G2_E1_ms3_A_halt_shardexit ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall,InvConfirm,InvNoExit prop=ExitLatch,ShardExitLatch
+G2_E1x_ms3_A_halt_shardexit_reach ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvNoShardExit prop=
+G2_E1n_ms3_A_halt_alive2global ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE alive2=global inv=TypeOK,InvShardStall prop=
+G2_E2_ms3_h_halt_shardexit ; check ; shards=3 halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall,InvNoExit prop=ExitLatch,ShardExitLatch
+G2_E2n_ms3_h_halt_alive2global ; check ; shards=3 halt=s1 shardexit=TRUE alive2=global inv=TypeOK,InvShardStall prop=
+G2_E4_ms2_A_halt_shardexit ; check ; shards=2 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall prop=ExitLatch
+G2_K1_ss_M_coopalive_both ; check ; adv=s1:1 d1=h,M coopalive=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G2_K1n_ss_M_coopalive_shardonly ; check ; adv=s1:1 d1=h,M coopalive=TRUE alive2=shard inv=TypeOK,InvStall prop=

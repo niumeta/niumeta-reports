@@ -1,0 +1,83 @@
+# N11-1a_R12-L4_under_the_v13_text_the_captured_D2_renews_its_P-iii_on_the_expiry_day_before_a_P-i_gets_in  (run D13_2_l4_on_e79; module CoreV13D1Auth.tla)
+# v13 text (V13 = ALL), captured D2 that never gives the execution co-signature,届长 {7, 9}: PGap48 (no D1 brake for more than 48 days) violated; >= 85 d measured at horizon 140 (V13o_2_l4_on_e79_track)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 14 PEXP = 30 PiUrg = TRUE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = TRUE RPROP = 3 D2NoX = TRUE TMAX = 126 LagX = 0 WithExit = FALSE
+# 93874683 states generated, 49463491 distinct states found, 4128188 states left on queue.
+Error: Invariant PGap48 is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  bgap=0  rslot=[ kind "none", ready 0, pgc FALSE ]  bgapH=0  slot=[ kind "none", ready 0, pgc FALSE ]  pidis=0
+      ... 8 step(s) in which only time passes (now -> 8)
+ 10 Tick               head=[k 1, n 10, boot 1, snap 9]  now=9
+      ... 1 step(s) in which only time passes (now -> 10)
+ 12 Tick               fh=[k 1, n 10, boot 1, snap 9]  now=11
+      ... 4 step(s) in which only time passes (now -> 15)
+ 17 Tick               head=[k 2, n 10, boot 0, snap 16]  now=16
+      ... 1 step(s) in which only time passes (now -> 17)
+ 19 Tick               fh=[k 2, n 10, boot 0, snap 16]  now=18
+      ... 4 step(s) in which only time passes (now -> 22)
+ 24 Tick               head=[k 3, n 129, boot 0, snap 23]  w=129  now=23
+      ... 1 step(s) in which only time passes (now -> 24)
+ 26 Tick               fh=[k 3, n 129, boot 0, snap 23]  now=25
+ 27 Next               rslot=[ kind "rec", ready 46, rec [k 3, n 129, boot 0, snap 23], pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 29)
+ 32 Tick               head=[k 4, n 10, boot 0, snap 30]  w=10  now=30
+      ... 1 step(s) in which only time passes (now -> 31)
+ 34 Tick               fh=[k 4, n 10, boot 0, snap 30]  now=32
+      ... 4 step(s) in which only time passes (now -> 36)
+ 39 Tick               head=[k 5, n 10, boot 0, snap 37]  now=37
+      ... 1 step(s) in which only time passes (now -> 38)
+ 41 Tick               fh=[k 5, n 10, boot 0, snap 37]  now=39
+      ... 4 step(s) in which only time passes (now -> 43)
+ 46 Tick               head=[k 6, n 129, boot 0, snap 44]  w=129  now=44
+      ... 1 step(s) in which only time passes (now -> 45)
+ 48 Tick               fh=[k 6, n 129, boot 0, snap 44]  now=46
+      ... 4 step(s) in which only time passes (now -> 50)
+ 53 Tick               head=[k 7, n 10, boot 0, snap 51]  w=10  now=51
+ 54 Tick               now=52  bgap=1  bgapH=1
+ 55 Tick               fh=[k 7, n 10, boot 0, snap 51]  now=53  bgap=2  bgapH=2
+ 56 Tick               now=54  bgap=3  bgapH=3
+ 57 Tick               now=55  bgap=4  bgapH=4
+ 58 Tick               now=56  bgap=5  bgapH=5
+ 59 Tick               now=57  bgap=6  bgapH=6
+ 60 Tick               now=58  bgap=7  bgapH=7
+ 61 Tick               now=59  bgap=8  bgapH=8
+ 62 Tick               head=[k 8, n 129, boot 0, snap 60]  w=129  now=60  bgap=9  bgapH=9
+ 63 Tick               now=61  bgap=10  bgapH=10
+ 64 Tick               fh=[k 8, n 129, boot 0, snap 60]  now=62  bgap=11  bgapH=11
+ 65 Tick               now=63  bgap=12  bgapH=12
+ 66 Tick               now=64  bgap=13  bgapH=13
+ 67 Tick               now=65  bgap=14  bgapH=14
+ 68 Tick               now=66  bgap=15  bgapH=15
+ 69 Tick               head=[k 9, n 10, boot 0, snap 67]  w=10  now=67  bgap=16  bgapH=16
+ 70 Tick               now=68  bgap=17  bgapH=17
+ 71 Tick               fh=[k 9, n 10, boot 0, snap 67]  now=69  bgap=18  bgapH=18
+ 72 Tick               now=70  bgap=19  bgapH=19
+ 73 Tick               now=71  bgap=20  bgapH=20
+ 74 Tick               now=72  bgap=21  bgapH=21
+ 75 Tick               now=73  bgap=22  bgapH=22
+ 76 Tick               head=[k 10, n 129, boot 0, snap 74]  w=129  now=74  bgap=23  bgapH=23
+ 77 Tick               now=75  bgap=24  bgapH=24
+ 78 Tick               fh=[k 10, n 129, boot 0, snap 74]  now=76  bgap=25  bgapH=25
+ 79 Tick               now=77  bgap=26  bgapH=26
+ 80 Next               rslot=[ kind "rec", ready 98, rec [k 10, n 129, boot 0, snap 74], pgc FALSE ]
+ 81 Tick               now=78  bgap=27  bgapH=27
+ 82 Tick               now=79  bgap=28  bgapH=28
+ 83 Tick               now=80  bgap=29  bgapH=29
+ 84 Tick               now=81  bgap=30  bgapH=30
+ 85 Tick               now=82  bgap=31  bgapH=31
+ 86 Tick               head=[k 11, n 10, boot 0, snap 83]  w=10  now=83  bgap=32  bgapH=32
+ 87 Tick               now=84  bgap=33  bgapH=33
+ 88 Tick               fh=[k 11, n 10, boot 0, snap 83]  now=85  bgap=34  bgapH=34
+ 89 Tick               now=86  bgap=35  bgapH=35
+ 90 Tick               now=87  bgap=36  bgapH=36
+ 91 Tick               now=88  bgap=37  bgapH=37
+ 92 Tick               now=89  bgap=38  bgapH=38
+ 93 Tick               head=[k 12, n 10, boot 0, snap 90]  now=90  bgap=39  bgapH=39
+ 94 Tick               now=91  bgap=40  bgapH=40
+ 95 Tick               fh=[k 12, n 10, boot 0, snap 90]  now=92  bgap=41  bgapH=41
+ 96 Tick               now=93  bgap=42  bgapH=42
+ 97 Tick               now=94  bgap=43  bgapH=43
+ 98 Tick               now=95  bgap=44  bgapH=44
+ 99 Tick               now=96  bgap=45  bgapH=45
+100 Tick               now=97  bgap=46  bgapH=46
+101 Tick               now=98  bgap=47  bgapH=47
+102 Tick               head=[k 13, n 10, boot 0, snap 99]  now=99  bgap=48  bgapH=48
+103 Tick               now=100  bgap=49  bgapH=49

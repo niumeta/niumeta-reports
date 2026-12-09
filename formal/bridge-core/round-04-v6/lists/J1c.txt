@@ -1,0 +1,3 @@
+# C.1 #1: honest stops in a world that also has M epochs: InvStall <= 55 (no freeze without exit), exit reachable
+J1_hmM_hon1 ; check ; adv=s1:1 d1=h,m,M hon=1 inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+J1x_hmM_hon1_exit ; check ; adv=s1:1 d1=h,m,M hon=1 inv=TypeOK,InvNoExit prop= stallmax=119

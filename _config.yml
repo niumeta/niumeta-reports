@@ -3,5 +3,5 @@ description: Test records, failures and reproducible material from the developme
 url: https://reports.niumeta.com
 theme: jekyll-theme-primer
 plugins: [jekyll-readme-index, jekyll-relative-links, jekyll-optional-front-matter, jekyll-titles-from-headings, jekyll-sitemap]
-exclude: [reproduce/src]
+exclude: [reproduce/src, formal/bridge-core, formal/pq-design, formal/supervision]
 baseurl: ""

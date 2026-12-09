@@ -1,0 +1,10 @@
+0 hfd=2 fd=13 ve=0 
+1 ain=44 on=TRUE qf=TRUE hfd=2 fd=13 sa=1 su=6 nst=1 uf=1 ve=1 
+2 ain=44 cond=TRUE on=TRUE qf=TRUE sa=2 su=6 hin=44 ve=0 
+3 tailRem=7 hbn=44 bl=1 hfd=2 fd=1 abn=44 ve=0 
+4 tailRem=6 hbn=44 bl=2 hfd=2 fd=2 abn=44 ve=0 
+5 tailRem=5 hbn=44 bl=3 hfd=2 fd=3 abn=44 ve=0 
+6 tailRem=4 hbn=44 bl=4 hfd=2 fd=4 abn=44 ve=0 
+7 tailRem=3 hbn=44 bl=5 hfd=2 fd=5 abn=44 ve=0 
+8 tailRem=2 hbn=44 bl=6 hfd=2 fd=6 abn=44 ve=0 
+9 tailRem=1 hbn=44 bl=7 hfd=2 fd=7 abn=44

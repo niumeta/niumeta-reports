@@ -13,6 +13,7 @@
 - [吞吐说明](THROUGHPUT.zh-CN.md)：测的是什么，为什么稳定优先
 - [合理的质疑](FAQ.zh-CN.md)：审计、源码、去中心化，以及什么能证明我们错了
 - [证据](evidence/README.zh-CN.md)：每轮运行的全部区块、演练结果、内存数据、原始文件指纹
+- [形式化模型](formal/README.zh-CN.md)：桥规则 14 轮检查、抗量子与监督设计
 - [根因分析原文](rca/README.zh-CN.md)：20 份内部调查原文
 - [已知限制](LIMITATIONS.zh-CN.md)
 

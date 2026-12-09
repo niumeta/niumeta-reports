@@ -1,0 +1,8 @@
+# C1-8_neg_no_RESUME-7_STOP_NEW_stranded  (run WS10n_noR7_stranded; module CoreV10WdSet2.tla)
+# negative control of C.1 #8: without RESUME-7 a honest seat that signed STOP_NEW(seq + 1) keeps a signature that no call accepts once the instance was opened without it (quiescent state).
+# constants: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 5 TTL = 5 GRACE = 2 SignLag = TRUE VoidW = 1 WdW = 1 R7 = FALSE R5 = "wait" Ban = TRUE Hold = 2 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE JoinRule = "v10" Leftover = TRUE ISSUE_W = 2 Late = {} MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 2 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE InSetJoin = FALSE HoldMode = "line" EmptyWd = "skip"
+# 174 states generated, 74 distinct states found, 52 states left on queue.
+Error: Invariant InvNewNotStrandedQ is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  now=0  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  stopSet={}  until=0 
+  2 HSignStopG         sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0)  sTgt=(h1 :> 101 @@ h2 :> 101 @@ h3 :> 101)
+  3 Next               seq=1  stopSet={h1, h2}  until=5

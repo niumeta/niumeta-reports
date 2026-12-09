@@ -1,0 +1,1 @@
+G2_K1n_ss_M_coopalive_shardonly ; check ; adv=s1:1 d1=h,M coopalive=TRUE alive2=shard stallcap=61 stallmax=60 inv=TypeOK,InvStall prop=

@@ -1,0 +1,3 @@
+#!/bin/bash
+cd 〈源机器数据盘〉/zkcirc-e1; . ./env.sh; export CRS_PATH=〈源机器数据盘〉/crs; cd src/noir; python3 mkseg.py
+for s in seg_hash1 seg_hash2 seg_map seg_dec seg_mul seg_out1 seg_out2; do cd seg/$s; nice nargo compile > ../../../../logs/$s.log 2>&1 || tail -5 ../../../../logs/$s.log; g=$(bb gates --scheme ultra_honk -b target/$s.json 2>/dev/null | grep circuit_size | grep -oE '[0-9]+'); nice provekit-cli prepare -p 〈源机器数据盘〉/$s.pkp -v 〈源机器数据盘〉/$s.pkv > ../../../../logs/prep_$s.log 2>&1; echo "$s honk_gates=$g $(sed 's/\x1b\[[0-9;]*m//g' ../../../../logs/prep_$s.log | grep -oE 'R1CS [0-9]+ constraints, [0-9]+ witnesses')"; cd ../..; done

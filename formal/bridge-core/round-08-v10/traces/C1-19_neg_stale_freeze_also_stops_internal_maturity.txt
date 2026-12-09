@@ -1,0 +1,18 @@
+# C1-19_neg_stale_freeze_also_stops_internal_maturity  (run S10n_freeze_all; module CoreV10Stale.tla)
+# negative control of C.1 B #19: the stale-leaf freeze also stops internal maturity: the CRV proofs become older than 26 d / the sets expire while governance waits for them (mutual wait).
+# constants: SETTTL = 30 EXITD = 35 FreezeMode = "all" MAXAGE = 26 VoidLag = 0 DeadMay = TRUE EXP = 3 GRACE = 7 TMAX = 90
+# 1179 states generated, 1179 distinct states found, 46 states left on queue.
+Error: Invariant InvNoMutualWait is violated.
+  1 Initial predicate  xr=0  now=0  recNo=FALSE  deadAt=-1  setDead=FALSE  im=0  leaf="open"  falseStale=FALSE  stale=FALSE  hot="ok"  exitOK=FALSE 
+  2 Tick               xr=1  now=1  deadAt=1  im=1  hot="dead"
+  3 Tick               xr=2  now=2  im=2
+  4 Tick               xr=3  now=3  im=3
+  5 Tick               xr=4  now=4  im=4
+  6 Tick               xr=5  now=5  im=5
+  7 Tick               xr=6  now=6  im=6
+  8 Tick               xr=7  now=7  im=7
+  9 Tick               xr=8  now=8  im=8
+ 10 Tick               xr=9  now=9  im=9
+ 11 Tick               now=10  stale=TRUE
+      ... 25 step(s) in which only time passes (now -> 35)
+ 37 Tick               now=36  recNo=TRUE  exitOK=FALSE

@@ -1,0 +1,13 @@
+# C1-7_honest_P-iii_executes_after_the_P-i_race  (run N16p_b_pi_reach; module CoreV16Nu.tla)
+# CoreV16Nu, v16 text: the honest P-iii executes (probe)
+# constants: RS = 1 E5 = 1 PRE = 2 PEXP = 30 AdvOp = FALSE TLOCK = 21 VLAT = 1 VK = 0 VG = 3 Aged = TRUE Mode = {} AW = 26 NearOp = FALSE NMAX = 12 FL = 1 HK = 3 TMAX = 120 AdvPi = TRUE
+# 108 states generated, 108 distinct states found, 0 states left on queue.
+Error: Invariant ProbeNoHExec is violated.
+  1 Initial predicate  done=FALSE  bumpEp=0  gst="none"  chg=0  happ=[v -9, dl -1]  piVeto=FALSE  nu=0  now=0  reuse=0  gready=-1  rev=0  bumpTot=0  gv=-1  nuF=0  stale=0  doneAt=-1  gbad=FALSE  aapp=[v -9, dl -1]  hx=[v -9, dl -1]  vleft=0  vetoes={}  bumpMax=0  cellF=[k 0, v 0, ready 0, own "n"]  badExec=FALSE  cell=[k 0, v 0, ready 0, own "n"] 
+      ... 1 step(s) in which only time passes (now -> 1)
+  3 HSign              happ=[v 0, dl 27]
+  4 HPropose           chg=1  nu=1  cell=[k 3, v 0, ready 22, own "h"] 
+  5 Tick               now=2  nuF=1  cellF=[k 3, v 0, ready 22, own "h"]
+      ... 20 step(s) in which only time passes (now -> 22)
+ 26 HXSign             hx=[v 0, dl 23]
+ 27 HExec              done=TRUE  doneAt=22  cell=[k 0, v 0, ready 0, own "n"]

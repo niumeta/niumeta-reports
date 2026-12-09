@@ -1,0 +1,9 @@
+export CPUSET=0-9
+LQ(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4LQ "$n" "$inv,TrackWait,TrackLive" "" "$@" >/dev/null; }
+K(){ echo "GateL = $1" "Anchor = $2" "GateQ = $3" "D49b = $4" "Adv = \"$5\"" "Flood = $6" "OutMax = $7" "EthOutMax = $8" "AllowServe = $9" "Sparse = TRUE" "ModeSet = ${MS:-{\}}" "LAbs = ${LA:-FALSE}"; }
+for o in 92 94 95 96 97 98 100; do LQ Q6_hon_ethout${o}_flood1 InvNoExit $(K TRUE TRUE TRUE TRUE none 1 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 120 122 123 124 125 126; do LQ Q6_hon_ethout${o}_flood0 InvNoExit $(K TRUE TRUE TRUE TRUE none 0 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+TMO=900 ./batch4.sh lists/G4_item4.txt 10 3g
+TMO=720 ./batch4.sh lists/G5_supply.txt 10 3g
+XMX=3g DIRECT=3g FPM=0.03 WORKERS=10 TMO=2400 LQ Q7_LQ_D1 InvServe $(LA=TRUE K TRUE TRUE TRUE TRUE D1 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+TMO=2400 ./batch4.sh lists/G8_live.txt 10 3g

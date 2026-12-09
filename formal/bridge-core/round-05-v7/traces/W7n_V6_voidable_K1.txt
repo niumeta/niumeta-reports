@@ -1,0 +1,26 @@
+# W7n_V6_n129_a44_h1_vl23_voidable: K-1 under the v6 reading of RESUME-3 (latency counted from 'voidable'; 1 h steps)
+0 cond=FALSE cl=0 fd=2 on=FALSE sa=0 hin=0 hbn=0 ain=0 abn=0 ve=0  tailRem=0 bl=0 late=FALSE
+1 cond=FALSE cl=0 fd=2 on=TRUE sa=1 hin=0 hbn=0 ain=44 abn=0 ve=1  tailRem=0 bl=0 late=FALSE
+2 cond=FALSE cl=0 fd=2 on=TRUE sa=2 hin=0 hbn=0 ain=44 abn=0 ve=2  tailRem=0 bl=0 late=FALSE
+3 cond=FALSE cl=0 fd=2 on=TRUE sa=3 hin=0 hbn=0 ain=44 abn=0 ve=3  tailRem=0 bl=0 late=FALSE
+4 cond=FALSE cl=0 fd=2 on=TRUE sa=4 hin=0 hbn=0 ain=44 abn=0 ve=4  tailRem=0 bl=0 late=FALSE
+5 cond=FALSE cl=0 fd=2 on=TRUE sa=5 hin=0 hbn=0 ain=44 abn=0 ve=5  tailRem=0 bl=0 late=FALSE
+6 cond=FALSE cl=0 fd=2 on=TRUE sa=6 hin=0 hbn=0 ain=44 abn=0 ve=6  tailRem=0 bl=0 late=FALSE
+7 cond=FALSE cl=0 fd=2 on=TRUE sa=7 hin=0 hbn=0 ain=44 abn=0 ve=7  tailRem=0 bl=0 late=FALSE
+8 cond=FALSE cl=0 fd=2 on=TRUE sa=8 hin=0 hbn=0 ain=44 abn=0 ve=8  tailRem=0 bl=0 late=FALSE
+9 cond=FALSE cl=0 fd=2 on=TRUE sa=9 hin=0 hbn=0 ain=44 abn=0 ve=9  tailRem=0 bl=0 late=FALSE
+10 cond=FALSE cl=0 fd=2 on=TRUE sa=10 hin=0 hbn=0 ain=44 abn=0 ve=10  tailRem=0 bl=0 late=FALSE
+11 cond=FALSE cl=0 fd=2 on=TRUE sa=11 hin=0 hbn=0 ain=44 abn=0 ve=11  tailRem=0 bl=0 late=FALSE
+12 cond=FALSE cl=0 fd=2 on=TRUE sa=12 hin=0 hbn=0 ain=44 abn=0 ve=12  tailRem=0 bl=0 late=FALSE
+13 cond=FALSE cl=0 fd=2 on=TRUE sa=13 hin=0 hbn=0 ain=44 abn=0 ve=13  tailRem=0 bl=0 late=FALSE
+14 cond=FALSE cl=0 fd=2 on=TRUE sa=14 hin=0 hbn=0 ain=44 abn=0 ve=14  tailRem=0 bl=0 late=FALSE
+15 cond=FALSE cl=0 fd=2 on=TRUE sa=15 hin=0 hbn=0 ain=44 abn=0 ve=15  tailRem=0 bl=0 late=FALSE
+16 cond=FALSE cl=0 fd=2 on=TRUE sa=16 hin=0 hbn=0 ain=44 abn=0 ve=16  tailRem=0 bl=0 late=FALSE
+17 cond=FALSE cl=0 fd=2 on=TRUE sa=17 hin=0 hbn=0 ain=44 abn=0 ve=17  tailRem=0 bl=0 late=FALSE
+18 cond=FALSE cl=0 fd=2 on=TRUE sa=18 hin=0 hbn=0 ain=44 abn=0 ve=18  tailRem=0 bl=0 late=FALSE
+19 cond=FALSE cl=0 fd=2 on=TRUE sa=19 hin=0 hbn=0 ain=44 abn=0 ve=19  tailRem=0 bl=0 late=FALSE
+20 cond=FALSE cl=0 fd=2 on=TRUE sa=20 hin=0 hbn=0 ain=44 abn=0 ve=20  tailRem=0 bl=0 late=FALSE
+21 cond=FALSE cl=0 fd=2 on=TRUE sa=21 hin=0 hbn=0 ain=44 abn=0 ve=21  tailRem=0 bl=0 late=FALSE
+22 cond=FALSE cl=0 fd=2 on=TRUE sa=22 hin=0 hbn=0 ain=44 abn=0 ve=22  tailRem=0 bl=0 late=FALSE
+23 cond=TRUE cl=1 fd=0 on=TRUE sa=23 hin=44 hbn=0 ain=44 abn=0 ve=0  tailRem=0 bl=0 late=FALSE
+24 cond=FALSE cl=0 fd=1 on=TRUE sa=24 hin=44 hbn=0 ain=0 abn=44 ve=0 tailRem=0 bl=1 late=FALSE

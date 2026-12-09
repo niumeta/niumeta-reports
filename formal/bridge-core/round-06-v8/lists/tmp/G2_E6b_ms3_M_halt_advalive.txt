@@ -1,0 +1,1 @@
+G2_E6b_ms3_M_halt_advalive ; check ;  shards=3 adv=s2:1 d1=h,M halt=s1 advalive=s1:1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall prop=ExitLatch stallmax=55

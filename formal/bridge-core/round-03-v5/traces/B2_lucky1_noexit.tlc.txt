@@ -1,0 +1,5204 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 119 and seed 7274701832556869687 with 4 workers on 8 cores with 1820MB heap and 1024MB offheap memory [pid: 325312] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v5/CoreV5BA.tla
+Parsing file 〈模型目录〉/v5/runs/B2_lucky1_noexit/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v5/runs/B2_lucky1_noexit/jtmp/Sequences.tla
+Parsing file 〈模型目录〉/v5/runs/B2_lucky1_noexit/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v5/runs/B2_lucky1_noexit/jtmp/TLC.tla
+Parsing file 〈模型目录〉/v5/runs/B2_lucky1_noexit/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module CoreV5BA
+Starting... (2026-11-27 20:11:20)
+Computing initial states...
+<<"NEWPV", 1>>
+Finished computing initial states: 1 distinct state generated at 2026-11-27 20:11:21.
+<<"NEWMAX", 1>>
+<<"NEWPV", 2>>
+<<"NEWPV", 2>>
+<<"NEWPV", 2>>
+<<"NEWMAX", 1>>
+<<"NEWPV", 3>>
+<<"NEWPV", 2>>
+<<"NEWMAX", 2>>
+<<"NEWPV", 4>>
+<<"NEWMAX", 1>>
+<<"NEWPV", 3>>
+<<"NEWMAX", 3>>
+<<"NEWPV", 5>>
+<<"NEWMAX", 2>>
+<<"NEWPV", 4>>
+<<"NEWMAX", 4>>
+<<"NEWPV", 6>>
+<<"NEWMAX", 3>>
+<<"NEWPV", 5>>
+<<"NEWMAX", 3>>
+<<"NEWPV", 5>>
+<<"NEWMAX", 5>>
+<<"NEWPV", 7>>
+<<"NEWMAX", 6>>
+<<"NEWPV", 8>>
+<<"NEWMAX", 5>>
+<<"NEWPV", 7>>
+<<"NEWMAX", 5>>
+<<"NEWPV", 7>>
+<<"NEWMAX", 7>>
+<<"NEWPV", 9>>
+<<"NEWMAX", 6>>
+<<"NEWPV", 8>>
+<<"NEWMAX", 8>>
+<<"NEWPV", 10>>
+<<"NEWMAX", 7>>
+<<"NEWPV", 9>>
+<<"NEWMAX", 9>>
+<<"NEWPV", 11>>
+<<"NEWMAX", 8>>
+<<"NEWPV", 10>>
+<<"NEWMAX", 10>>
+<<"NEWPV", 12>>
+<<"NEWMAX", 9>>
+<<"NEWPV", 11>>
+<<"NEWMAX", 11>>
+<<"NEWPV", 13>>
+<<"NEWMAX", 10>>
+<<"NEWPV", 12>>
+<<"NEWMAX", 12>>
+<<"NEWPV", 14>>
+<<"NEWMAX", 11>>
+<<"NEWPV", 13>>
+<<"NEWMAX", 13>>
+<<"NEWPV", 15>>
+<<"NEWMAX", 12>>
+<<"NEWPV", 14>>
+<<"NEWMAX", 12>>
+<<"NEWPV", 14>>
+<<"NEWMAX", 14>>
+<<"NEWPV", 16>>
+<<"NEWMAX", 13>>
+<<"NEWPV", 15>>
+<<"NEWMAX", 15>>
+<<"NEWPV", 17>>
+<<"NEWMAX", 16>>
+<<"NEWMAX", 15>>
+<<"NEWPV", 18>>
+<<"NEWPV", 17>>
+<<"NEWMAX", 14>>
+<<"NEWPV", 16>>
+<<"NEWMAX", 17>>
+<<"NEWMAX", 16>>
+<<"NEWPV", 19>>
+<<"NEWPV", 18>>
+<<"NEWMAX", 15>>
+<<"NEWPV", 17>>
+<<"NEWMAX", 18>>
+<<"NEWPV", 20>>
+<<"NEWMAX", 17>>
+<<"NEWPV", 19>>
+<<"NEWMAX", 19>>
+<<"NEWPV", 21>>
+<<"NEWMAX", 18>>
+<<"NEWPV", 20>>
+<<"NEWMAX", 16>>
+<<"NEWPV", 18>>
+<<"NEWMAX", 20>>
+<<"NEWPV", 22>>
+<<"NEWMAX", 19>>
+<<"NEWPV", 21>>
+<<"NEWMAX", 20>>
+<<"NEWMAX", 21>>
+<<"NEWPV", 22>>
+<<"NEWPV", 23>>
+<<"NEWMAX", 19>>
+<<"NEWPV", 21>>
+<<"NEWMAX", 21>>
+<<"NEWPV", 23>>
+<<"NEWMAX", 22>>
+<<"NEWPV", 24>>
+<<"NEWMAX", 20>>
+<<"NEWPV", 22>>
+<<"NEWMAX", 22>>
+<<"NEWPV", 24>>
+<<"NEWMAX", 23>>
+<<"NEWPV", 25>>
+<<"NEWMAX", 19>>
+<<"NEWPV", 21>>
+<<"NEWMAX", 21>>
+<<"NEWPV", 23>>
+<<"NEWMAX", 23>>
+<<"NEWPV", 25>>
+<<"NEWMAX", 24>>
+<<"NEWPV", 26>>
+<<"NEWMAX", 21>>
+<<"NEWPV", 23>>
+<<"NEWMAX", 24>>
+<<"NEWPV", 26>>
+<<"NEWMAX", 25>>
+<<"NEWPV", 27>>
+<<"NEWMAX", 22>>
+<<"NEWPV", 24>>
+<<"NEWMAX", 25>>
+<<"NEWMAX", 26>>
+<<"NEWPV", 28>>
+<<"NEWPV", 27>>
+<<"NEWMAX", 25>>
+<<"NEWPV", 27>>
+<<"NEWMAX", 27>>
+<<"NEWPV", 29>>
+<<"NEWMAX", 26>>
+<<"NEWPV", 28>>
+<<"NEWMAX", 26>>
+<<"NEWPV", 28>>
+<<"NEWMAX", 28>>
+<<"NEWPV", 30>>
+<<"NEWMAX", 27>>
+<<"NEWPV", 29>>
+<<"NEWMAX", 27>>
+<<"NEWPV", 29>>
+<<"NEWMAX", 29>>
+<<"NEWMAX", 28>>
+<<"NEWPV", 31>>
+<<"NEWPV", 30>>
+<<"NEWMAX", 30>>
+<<"NEWPV", 32>>
+<<"NEWMAX", 29>>
+<<"NEWPV", 31>>
+<<"NEWMAX", 29>>
+<<"NEWPV", 31>>
+<<"NEWMAX", 31>>
+<<"NEWPV", 33>>
+<<"NEWMAX", 32>>
+<<"NEWPV", 34>>
+<<"NEWMAX", 31>>
+<<"NEWPV", 33>>
+<<"NEWMAX", 33>>
+<<"NEWPV", 35>>
+<<"NEWMAX", 32>>
+<<"NEWPV", 34>>
+<<"NEWMAX", 34>>
+<<"NEWPV", 36>>
+<<"NEWMAX", 33>>
+<<"NEWPV", 35>>
+<<"NEWMAX", 35>>
+<<"NEWPV", 37>>
+<<"NEWMAX", 34>>
+<<"NEWPV", 36>>
+<<"NEWMAX", 33>>
+<<"NEWPV", 35>>
+<<"NEWMAX", 36>>
+<<"NEWPV", 38>>
+<<"NEWMAX", 35>>
+<<"NEWPV", 37>>
+<<"NEWMAX", 34>>
+<<"NEWPV", 36>>
+<<"NEWMAX", 37>>
+<<"NEWPV", 39>>
+<<"NEWMAX", 36>>
+<<"NEWPV", 38>>
+<<"NEWMAX", 37>>
+<<"NEWPV", 39>>
+<<"NEWMAX", 38>>
+<<"NEWPV", 40>>
+<<"NEWMAX", 37>>
+<<"NEWPV", 39>>
+<<"NEWMAX", 39>>
+<<"NEWMAX", 37>>
+<<"NEWPV", 39>>
+<<"NEWMAX", 39>>
+<<"NEWPV", 40>>
+<<"NEWMAX", 40>>
+<<"NEWMAX", 40>>
+<<"NEWPV", 40>>
+<<"NEWMAX", 41>>
+<<"NEWMAX", 39>>
+<<"NEWMAX", 41>>
+<<"NEWPV", 40>>
+<<"NEWMAX", 42>>
+<<"NEWMAX", 42>>
+<<"NEWMAX", 43>>
+<<"NEWMAX", 43>>
+<<"NEWMAX", 44>>
+<<"NEWMAX", 42>>
+<<"NEWMAX", 44>>
+<<"NEWMAX", 43>>
+<<"NEWMAX", 45>>
+<<"NEWMAX", 45>>
+<<"NEWMAX", 46>>
+<<"NEWMAX", 45>>
+<<"NEWMAX", 46>>
+<<"NEWMAX", 47>>
+<<"NEWMAX", 46>>
+<<"NEWMAX", 47>>
+<<"NEWMAX", 48>>
+<<"NEWMAX", 48>>
+<<"NEWMAX", 48>>
+<<"NEWMAX", 49>>
+<<"NEWMAX", 49>>
+<<"NEWMAX", 49>>
+<<"NEWMAX", 50>>
+<<"NEWMAX", 50>>
+<<"NEWMAX", 51>>
+<<"NEWMAX", 51>>
+<<"NEWMAX", 51>>
+<<"NEWMAX", 52>>
+Error: Invariant InvNoExit is violated.
+<<"NEWMAX", 52>>
+<<"NEWMAX", 53>>
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 0
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 0
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 1)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 1
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 0)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 2: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 1
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 1)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 3: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 2
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 4: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 3
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 5: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 4
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 6: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 5
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 1
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 7: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 6
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"blk", "blk", "blk", "blk">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> TRUE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 8: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 7
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 2)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 2
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 9: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 8
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 3)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 3
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 1)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 10: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 9
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 4)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 4
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 2)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 11: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 10
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 5)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 5
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 3)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 12: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 11
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 6)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 6
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 4)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 13: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 7)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 7
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 5)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 14: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 8)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 8
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 6)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 15: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 9)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 9
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 7)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 16: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 10)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 10
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 8)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 17: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 11)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 11
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 9)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 18: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 12)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 12
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 10)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 19: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 13)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 13
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 11)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 20: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 14)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 14
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 12)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 21: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 15)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 15
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 13)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 22: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 1
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 16)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 16
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 1)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 14)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = TRUE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> TRUE)
+/\ badPin = FALSE
+
+State 23: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 2
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 17)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 17
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 2)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 15)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 24: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 3
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 18)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 18
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 3)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 16)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 25: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 4
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 19)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 19
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 4)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 17)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 26: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 5
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 20)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 20
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 5)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 18)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 27: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 6
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 21)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 21
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 6)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 19)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 28: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 7
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 22)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 22
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 7)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 20)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 29: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 8
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 23)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 23
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 8)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 21)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 30: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 9
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 24)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 24
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 9)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 22)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 31: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 10
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 25)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 25
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 10)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 23)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 32: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 11
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 26)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 26
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 11)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 24)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 33: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 12
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 26,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 27,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 27)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 27
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 12)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 25)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 34: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 13
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 27,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 28,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 26,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 27,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 28)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 28
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 13)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 26)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 35: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 14
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 28,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 29,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 27,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 28,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 26,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 27,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 29)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 29
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 14)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 27)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 36: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 15
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 29,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 30,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 28,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 29,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 27,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 28,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 26,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 27,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 30)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 30
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 15)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 28)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 37: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 16
+/\ out = 0
+/\ q = ( s1 :>
+      << [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 30,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 31,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 29,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 30,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 28,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 29,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 27,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 28,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 26,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 27,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 25,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 26,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 24,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 25,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 23,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 24,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 22,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 23,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 21,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 22,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 20,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 21,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 19,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 20,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 18,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 19,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 17,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 18,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 16,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 17,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 15,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 16,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 14,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 15,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 13,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 14,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 12,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 13,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 11,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 12,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 10,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 11,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 9,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 10,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 8,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 9,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 7,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 8,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 6,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 7,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 5,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 6,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 4,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 5,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 3,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 4,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 2,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 3,
+           tb |-> FALSE ],
+         [ nx |-> <<"ok", "ok", "ok", "ok">>,
+           xin |-> FALSE,
+           hage |-> 1,
+           acc |-> 1,
+           cv |-> FALSE,
+           bage |-> 2,
+           tb |-> FALSE ] >> )
+/\ swapT = -1
+/\ pv = (s1 :> 31)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 31
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 16)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 29)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 38: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 17
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 32)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 32
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 17)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 30)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 39: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 18
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 33)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 33
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 18)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 31)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 40: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 19
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 34)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 34
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 19)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 32)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 41: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 20
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 35)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 20)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 33)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 42: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 21
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 36)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 21)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 34)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 43: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 22
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 37)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 22)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 35)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 44: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 23
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 38)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 23)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 36)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 45: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 24
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 39)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 24)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 37)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 46: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 25
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 25)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 38)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 47: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 26
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 26)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 39)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 48: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 27
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 27)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 40)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 49: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 28
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 28)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 41)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 50: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 29
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 29)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 42)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 51: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 1
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 30
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 30)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 43)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 52: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 2
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 31
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 31)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 44)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 53: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 3
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 32
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 32)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 45)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 54: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 4
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 33
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 33)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 46)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 55: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 5
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 34
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 34)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 47)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 56: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 6
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"blk", "blk", "blk", "blk">>)
+/\ badForge = FALSE
+/\ aliveAge = 35
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 40)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 35
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = FALSE
+/\ shAl = (s1 :> 35)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 48)
+/\ dead = (s1 :> TRUE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+State 57: <Next line 279, col 8 to line 290, col 62 of module CoreV5BA>
+/\ phase = 0
+/\ outDone = FALSE
+/\ day = 12
+/\ sset = (s1 :> <<"ok", "ok", "ok", "ok">>)
+/\ badForge = FALSE
+/\ aliveAge = 0
+/\ out = 0
+/\ q = (s1 :> <<>>)
+/\ swapT = -1
+/\ pv = (s1 :> 0)
+/\ lucky = 0
+/\ tbud = 0
+/\ liveAge = 0
+/\ swapped = FALSE
+/\ fg = 0
+/\ exited = TRUE
+/\ shAl = (s1 :> 0)
+/\ trans = (s1 :> FALSE)
+/\ fgcv = FALSE
+/\ trun = 0
+/\ stall = (s1 :> 0)
+/\ dead = (s1 :> FALSE)
+/\ badUnb = FALSE
+/\ wq = FALSE
+/\ shEx = (s1 :> FALSE)
+/\ wqS = (s1 :> FALSE)
+/\ badPin = FALSE
+
+1057 states generated, 627 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 57.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 2 and the 95th percentile is 2).
+Finished in 00s at (2026-11-27 20:11:21)
+exit=12 wall=2s

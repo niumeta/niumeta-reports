@@ -1,0 +1,39 @@
+# R9-M1_chainop_cell_taken_by_aged_reanchor  (run D9x_M1_cell_witok; module CoreV9D1Auth.tla)
+# R9-M1 on v9 text: a permissionless P-i proposal takes chainOp[c] on the day the honest P-iii proposal is due; Working drops one epoch later; I-64 (t0 + 25 d) is missed although the witness chain never broke
+# constants: RegBug = FALSE REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 112 WithExit = FALSE
+# 197142 states generated, 112482 distinct states found, 9992 states left on queue.
+Error: Invariant InvRecoverReach is violated.
+  1 Initial predicate  mh=[k 0, n 10, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  lateForged=FALSE  rslot=NONE  t0=-1  fh=[k 0, n 10, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  ovhF=0  blkR=FALSE  grad=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 7 step(s) in which only time passes (now -> 6)
+  9 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 1 step(s) in which only time passes (now -> 8)
+ 11 Tick               mh=[k 1, n 10, boot 1, snap 7]  now=9  fh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 16 Tick               now=14  wendAt=14  head=[k 2, n 10, boot 0, snap 14] 
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 Tick               mh=[k 2, n 10, boot 0, snap 14]  now=16  fh=[k 2, n 10, boot 0, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 23 Tick               now=21  head=[k 3, n 10, boot 0, snap 21] 
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               mh=[k 3, n 10, boot 0, snap 21]  now=23  fh=[k 3, n 10, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 30 Tick               now=28  w=129  t0=28  head=[k 4, n 129, boot 0, snap 28] 
+      ... 1 step(s) in which only time passes (now -> 29)
+ 32 Tick               mh=[k 4, n 129, boot 0, snap 28]  now=30  fh=[k 4, n 129, boot 0, snap 28]
+ 33 ProposeAged        slot=[ kind "aged", ready 51, rec [k 0, n 0, boot 0, snap 0], self FALSE, d2 FALSE ]
+ 34 Tick               now=31  blkA=TRUE
+      ... 3 step(s) in which only time passes (now -> 34)
+ 38 Tick               now=35  w=10  head=[k 5, n 10, boot 0, snap 35] 
+      ... 1 step(s) in which only time passes (now -> 36)
+ 40 Tick               mh=[k 5, n 10, boot 0, snap 35]  now=37  fh=[k 5, n 10, boot 0, snap 35]
+      ... 4 step(s) in which only time passes (now -> 41)
+ 45 Tick               now=42  head=[k 6, n 10, boot 0, snap 42] 
+      ... 1 step(s) in which only time passes (now -> 43)
+ 47 Tick               mh=[k 6, n 10, boot 0, snap 42]  now=44  fh=[k 6, n 10, boot 0, snap 42]
+      ... 4 step(s) in which only time passes (now -> 48)
+ 52 Tick               now=49  head=[k 7, n 10, boot 0, snap 49] 
+      ... 1 step(s) in which only time passes (now -> 50)
+ 54 Tick               mh=[k 7, n 10, boot 0, snap 49]  now=51  fh=[k 7, n 10, boot 0, snap 49]
+ 55 ExecAged           be=TRUE  slot=NONE  act0=[k 7, n 10, boot 0, snap 49]
+      ... 2 step(s) in which only time passes (now -> 53)
+ 58 Tick               now=54  head=[k 7, n 10, boot 0, snap 49]

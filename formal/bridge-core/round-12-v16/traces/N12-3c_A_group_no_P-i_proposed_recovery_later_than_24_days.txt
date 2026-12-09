@@ -1,0 +1,35 @@
+# N12-3c_A_group_no_P-i_proposed_recovery_later_than_24_days  (run V16n_n3_nopiurg_witok_pb24; module CoreV16D1Auth.tla)
+# v16 text, A group, witness chain intact, PiUrg FALSE: PB24 violated (VIEW run)
+# constants: RegBack = 9999 RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = TRUE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 14 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" NBK = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V14 = {"nodisp2", "fbwait", "rotmono", "tseff"} V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 112 SPLAG = 1 LagX = 0 WithExit = FALSE
+# 44301 states generated, 20116 distinct states found, 2190 states left on queue.
+Error: Invariant PB24 is violated.
+  1 Initial predicate  head=[n 10, k 0, boot 1, snap 0]  w=10  fh=[n 10, k 0, boot 1, snap 0]  act0=[n 10, k 0, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]  mh=[n 10, k 0, boot 1, snap 0]  slot=[ kind "none", ready 0, rec [n 0, k 0, boot 0, snap 0], a0 [n 0, k 0, boot 0, snap 0], pgc FALSE ]  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[n 10, k 1, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[n 10, k 1, boot 1, snap 7]  now=9  mh=[n 10, k 1, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[n 10, k 2, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[n 10, k 2, boot 0, snap 14]  now=16  mh=[n 10, k 2, boot 0, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 Tick               head=[n 10, k 3, boot 0, snap 21]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 24 Tick               fh=[n 10, k 3, boot 0, snap 21]  now=23  mh=[n 10, k 3, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 29 Tick               head=[n 129, k 4, boot 0, snap 28]  w=129  now=28  t0=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 31 Tick               fh=[n 129, k 4, boot 0, snap 28]  now=30  mh=[n 129, k 4, boot 0, snap 28]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 36 Tick               head=[n 129, k 5, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 38 Tick               fh=[n 129, k 5, boot 0, snap 35]  now=37  mh=[n 129, k 5, boot 0, snap 35]
+      ... 4 step(s) in which only time passes (now -> 41)
+ 43 Tick               head=[n 129, k 6, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)
+ 45 Tick               fh=[n 129, k 6, boot 0, snap 42]  now=44  mh=[n 129, k 6, boot 0, snap 42]
+      ... 4 step(s) in which only time passes (now -> 48)
+ 50 Tick               head=[n 129, k 7, boot 0, snap 49]  now=49
+      ... 1 step(s) in which only time passes (now -> 50)
+ 52 Tick               fh=[n 129, k 7, boot 0, snap 49]  now=51  mh=[n 129, k 7, boot 0, snap 49]
+      ... 2 step(s) in which only time passes (now -> 53)

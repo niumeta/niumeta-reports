@@ -1,0 +1,7 @@
+# M-4: a chain stuck on an old head for a long time (cannot rotate, cannot be re-anchored); the head's keys are unbonded and bought
+V4_aged_s60 ; nc=2 scen=aged stuckage=60 inv=InvV1,InvV3,InvV4
+V4_aged_s60_M4v3 ; nc=2 scen=aged stuckage=60 mut=NO_AGED_LIMIT inv=InvV1
+V4_aged_s100 ; nc=2 scen=aged stuckage=100 inv=InvV1,InvV3,InvV4
+V4_aged_s100_M4v3 ; nc=2 scen=aged stuckage=100 mut=NO_AGED_LIMIT inv=InvV1
+V4_aged_s45_bond44 ; nc=2 scen=aged stuckage=45 bond=44 inv=InvV1
+V4_aged_s48_bond47 ; nc=2 scen=aged stuckage=48 bond=47 inv=InvV1

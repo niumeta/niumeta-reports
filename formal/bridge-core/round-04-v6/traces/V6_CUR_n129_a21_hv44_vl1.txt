@@ -1,0 +1,6 @@
+0 hbud=1 lastVoid=-10 fd=5 st="pending" lastEnd=-10 cell="none" 
+1 cond=TRUE t=1 lastVoid=-10 st="pending" hin=44 lastEnd=-10 cell="on" 
+2 t=2 lastVoid=-10 fd=1 st="pending" hin=44 lastEnd=-10 cell="on" 
+3 ain=21 t=3 lastVoid=-10 fd=2 st="pending" hin=44 lastEnd=-10 cell="on" 
+4 ain=21 t=4 lastVoid=-10 fd=3 st="pending" hin=44 lastEnd=-10 cell="on" 
+5 ain=21 badCancel=TRUE t=5 lastVoid=-10 fd=4 st="cancelled" hin=44 lastEnd=-10 cell="on"

@@ -1,0 +1,62 @@
+# Error: Invariant InvNoExit is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 59 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:m1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=2 cold=0 streak=0 hot=e stall=0
+day   9 ph2 | s1.D1:m2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=3 cold=0 streak=0 hot=e stall=0
+day  10 ph3 | s1.D1:m3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=4 cold=0 streak=0 hot=e stall=0
+day  11 ph4 | s1.D1:m4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=5 cold=0 streak=0 hot=e stall=0
+day  12 ph5 | s1.D1:m5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=6 cold=0 streak=0 hot=e stall=0
+day  13 ph6 | s1.D1:m6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=7 cold=0 streak=0 hot=e stall=0
+day  14 ph0 | s1.D1:m7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=8 cold=0 streak=0 hot=e stall=0
+day  15 ph1 | s1.D1:m8 h15 h22 | s1.D2:h1 h8 h15 | live=1 alive=9 cold=0 streak=0 hot=e stall=0
+day  16 ph2 | s1.D1:m9 h16 h23 | s1.D2:h2 h9 h16 | live=1 alive=10 cold=0 streak=0 hot=e stall=0
+day  17 ph3 | s1.D1:m10 h17 h24 | s1.D2:h3 h10 h17 | live=1 alive=11 cold=0 streak=0 hot=e stall=0
+day  18 ph4 | s1.D1:m11 h18 h25 | s1.D2:h4 h11 h18 | live=1 alive=12 cold=0 streak=0 hot=e stall=0
+day  19 ph5 | s1.D1:m12 h19 h26 | s1.D2:h5 h12 h19 | live=1 alive=13 cold=0 streak=0 hot=e stall=0
+day  20 ph6 | s1.D1:m13 h20 h27 | s1.D2:h6 h13 h20 | live=1 alive=14 cold=0 streak=0 hot=e stall=0
+day  21 ph0 | s1.D1:m14 h21 h28 | s1.D2:h7 h14 h21 | live=1 alive=15 cold=0 streak=0 hot=e stall=0
+day  22 ph1 | s1.D1:m15 h22 h29 | s1.D2:h1 h8 h15 | live=1 alive=16 cold=0 streak=0 hot=e stall=0
+day  23 ph2 | s1.D1:m16 h23 h30 | s1.D2:h2 h9 h16 | live=1 alive=17 cold=0 streak=0 hot=e stall=0
+day  24 ph3 | s1.D1:m17 h24 h31 | s1.D2:h3 h10 h17 | live=2 alive=18 cold=0 streak=0 hot=F stall=1 SI=W(age 1,rec 2)
+day  25 ph4 | s1.D1:m18 h25 h31 | s1.D2:h4 h11 h18 | live=3 alive=19 cold=0 streak=0 hot=F stall=2 SI=W(age 2,rec 2)
+day  26 ph5 | s1.D1:m19 h26 h31 | s1.D2:h5 h12 h19 | live=4 alive=20 cold=0 streak=0 hot=F stall=3 SI=W(age 3,rec 2)
+day  27 ph6 | s1.D1:m20 h27 h31 | s1.D2:h6 h13 h20 | live=5 alive=21 cold=0 streak=0 hot=F stall=4 SI=P(age 1,rec 2)
+day  28 ph0 | s1.D1:m21 h28 h31 | s1.D2:h7 h14 h21 | live=6 alive=22 cold=0 streak=0 hot=F stall=5 SI=P(age 2,rec 2)
+day  29 ph1 | s1.D1:m22 h29 h31 | s1.D2:h1 h8 h15 | live=7 alive=23 cold=0 streak=0 hot=F stall=6 SI=P(age 3,rec 2)
+day  30 ph2 | s1.D1:m23 h30 h31 | s1.D2:h2 h9 h16 | live=8 alive=24 cold=0 streak=0 hot=F stall=7 SI=P(age 4,rec 2)
+day  31 ph3 | s1.D1:m24 h31 h31 | s1.D2:h3 h10 h17 | live=9 alive=25 cold=0 streak=0 hot=F stall=8 SI=P(age 5,rec 2)
+day  32 ph4 | s1.D1:m25 h31 h31 | s1.D2:h4 h11 h18 | live=10 alive=26 cold=0 streak=0 hot=F stall=9 SI=P(age 6,rec 2)
+day  33 ph5 | s1.D1:m26 h31 h31 | s1.D2:h5 h12 h19 | live=11 alive=27 cold=0 streak=0 hot=F stall=10 SI=P(age 7,rec 2)
+day  34 ph6 | s1.D1:m27 h31 h31 | s1.D2:h6 h13 h20 | live=12 alive=28 cold=0 streak=0 hot=F stall=11 SI=P(age 8,rec 2)
+day  35 ph0 | s1.D1:m28 h31 h31 | s1.D2:h7 h14 h21 | live=13 alive=29 cold=0 streak=0 hot=F stall=12 SI=P(age 9,rec 2)
+day  36 ph1 | s1.D1:m29 h31 h31 | s1.D2:h1 h8 h15 | live=14 alive=30 cold=0 streak=0 hot=F stall=13 SI=P(age 10,rec 2)
+day  37 ph2 | s1.D1:m30 h31 h31 | s1.D2:h2 h9 h16 | live=15 alive=31 cold=0 streak=0 hot=F stall=14 SI=P(age 11,rec 2)
+day  38 ph3 | s1.D1:m31 h31 h31 | s1.D2:h3 h10 h17 | live=16 alive=32 cold=0 streak=0 hot=F stall=15 SI=P(age 12,rec 2)
+day  39 ph4 | s1.D1:m32 h31 h31 | s1.D2:h4 h11 h18 | live=17 alive=33 cold=0 streak=0 hot=F stall=16 SI=P(age 13,rec 2)
+day  40 ph5 | s1.D1:m33 h31 h31 | s1.D2:h5 h12 h19 | live=18 alive=34 cold=0 streak=0 hot=F stall=17 SI=P(age 14,rec 2)
+day  41 ph6 | s1.D1:m34 h31 h31 | s1.D2:h6 h13 h20 | live=19 alive=35 cold=0 streak=0 hot=F stall=18 SI=P(age 15,rec 2)
+day  42 ph0 | s1.D1:m35 h31 h31 | s1.D2:h7 h14 h21 | live=20 alive=35 cold=0 streak=0 hot=F stall=19 SI=P(age 16,rec 2)
+day  43 ph1 | s1.D1:m36 h31 h31 | s1.D2:h1 h8 h15 | live=21 alive=35 cold=0 streak=0 hot=F stall=20 SI=P(age 17,rec 2)
+day  44 ph2 | s1.D1:m37 h31 h31 | s1.D2:h2 h9 h16 | live=22 alive=35 cold=0 streak=0 hot=F stall=21 SI=P(age 18,rec 2)
+day  45 ph3 | s1.D1:m38 h31 h31 | s1.D2:h3 h10 h17 | live=23 alive=35 cold=0 streak=0 hot=F stall=22 SI=P(age 19,rec 2)
+day  46 ph4 | s1.D1:m39 h31 h31 | s1.D2:h4 h11 h18 | live=24 alive=35 cold=0 streak=0 hot=F stall=23 SI=P(age 20,rec 2)
+day  47 ph5 | s1.D1:m40 h31 h31 | s1.D2:h5 h12 h19 | live=25 alive=35 cold=0 streak=0 hot=F stall=24 SI=P(age 21,rec 2)
+day  48 ph6 | s1.D1:m41 h31 h31 | s1.D2:h6 h13 h20 | live=26 alive=35 cold=0 streak=0 hot=F stall=25 SI=P(age 22,rec 2)
+day  49 ph0 | s1.D1:m42 h31 h31 | s1.D2:h7 h14 h21 | live=27 alive=35 cold=0 streak=0 hot=F stall=26 SI=P(age 23,rec 2)
+day  50 ph1 | s1.D1:m43 h31 h31 | s1.D2:h1 h8 h15 | live=28 alive=35 cold=0 streak=0 hot=F stall=27 SI=P(age 24,rec 2)
+day  51 ph2 | s1.D1:m44 h31 h31 | s1.D2:h2 h9 h16 | live=29 alive=35 cold=0 streak=0 hot=F stall=28 SI=P(age 25,rec 2)
+day  52 ph3 | s1.D1:m45 h31 h31 | s1.D2:h3 h10 h17 | live=30 alive=35 cold=0 streak=0 hot=F stall=29 SI=P(age 26,rec 2)
+day  53 ph4 | s1.D1:m46 h31 h31 | s1.D2:h4 h11 h18 | live=31 alive=35 cold=0 streak=0 hot=F stall=30 SI=P(age 27,rec 2)
+day  54 ph5 | s1.D1:m47 h31 h31 | s1.D2:h5 h12 h19 | live=32 alive=35 cold=0 streak=0 hot=F stall=31 SI=P(age 28,rec 2)
+day  55 ph6 | s1.D1:m48 h31 h31 | s1.D2:h6 h13 h20 | live=33 alive=35 cold=0 streak=0 hot=F stall=32 SI=P(age 29,rec 2)
+day  56 ph0 | s1.D1:m7 - - | s1.D2:h7 h14 h21 | vo: s1.D1:m[stop 6d,since 1] | live=34 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=F stall=33 SI=H(age 0,rec 1)
+day  57 ph1 | s1.D1:m8[stop 6d,since 1] - - | s1.D2:h1 h8 h15 | live=35 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=F stall=34
+day  58 ph0 | s1.D1:- - - | s1.D2:- - - | live=0 alive=0 cold=0 streak=0 hot=e stall=0 EXITED

@@ -1,0 +1,12 @@
+# C2-10_neg_cov_by_shard_oversized_fact_of_the_replaced_registry_keeps_unlocking  (run H16n_b_by_shard_adef; module CoreV16Hold.tla)
+# CoreV16Hold, Mode cov_by_shard (v16 text), ADef: after the swap a deposit is unlocked without a genuine cover
+# constants: StallOn = TRUE HMAX = 5 FDEB = 1 ExitOn = TRUE SwapOn = TRUE Latch = FALSE ExpCap = FALSE DLY = 1 ADef = TRUE OldReg = TRUE Mode = {"cov_by_shard"} NF = 1 ND = 2 Rogue = TRUE NOM = 2 OPS = 1 GuaCap = FALSE
+# 11027 states generated, 7163 distinct states found, 5170 states left on queue.
+Error: Invariant InvUnlockAfterSwap is violated.
+  1 Initial predicate  bal=[p1 0, p2 0]  recs={}  leak=0  cur="A"  minted=0  nseq=[A 0, B 0, X 0]  snap=[ bal [p1 0, p2 0], fg FALSE, H -1, held [p1 0, p2 0] ]  fdeb=0  h=0  swapH=-1  usedHeld=FALSE  fg0=0  newFact=FALSE  exited=FALSE  lagc=0  ent=[p1 0, p2 0]  ing=0  nforged=0  badUnlock=FALSE  cov=[ s [H 0, ic 0], A [H 0, ic 0], B [H 0, ic 0], X [H 0, ic 0] ]  stall=FALSE  trueCov=[H 0, ic 0]  unl=0  badUnlockB=FALSE  facts={}  ops=0 
+  2 AdvEmit            nseq=[A 1, B 0, X 0]  facts={[reg "A", H 5, ic 2, gen FALSE, born 0, pre TRUE]}
+  3 Block              h=1
+  4 Mint               bal=[p1 2, p2 0]  recs={[p "p1", nom 2, fg FALSE, id 1, hm 2]}  minted=1
+  5 Import             newFact=TRUE  cov=[ s [H 5, ic 2], A [H 0, ic 0], B [H 0, ic 0], X [H 0, ic 0] ]  facts={}
+  6 Swap               cur="B"  swapH=1
+  7 Block              recs={}  h=2  newFact=FALSE  ing=1  badUnlock=TRUE  unl=1  badUnlockB=TRUE  ops=0

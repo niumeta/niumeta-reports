@@ -1,0 +1,36 @@
+# CoreV4Veto: v4 rules (defaults) + negative controls
+V4_1_live_b0 ; nc=1 scen=live withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V4_1_live_b9 ; nc=1 scen=live budget=9 inv=InvV1,InvV3,InvV4,InvNoExpiry
+V4_1_live_b2_withstop ; nc=1 scen=live budget=2 withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V4_2_live_b0 ; nc=2 scen=live withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V4_2_live_b4 ; nc=2 scen=live budget=4 inv=InvV1,InvV3,InvV4
+V4_2_live_b7_bribeonly_expiry ; nc=2 scen=live budget=7 staticm=FALSE inv=InvNoExpiry
+V4_2_live_b8_bribeonly_expiry ; nc=2 scen=live budget=8 staticm=FALSE inv=InvNoExpiry
+V4_1_live_b0_coop ; nc=1 scen=live cooprot=TRUE withstop=TRUE inv=InvV1,InvV3,InvV4,InvNoExpiry
+V4_2_live_b0_coop ; nc=2 scen=live cooprot=TRUE inv=InvV1,InvV3,InvV4
+V4_2_live_b0_coop_expiry ; nc=2 scen=live cooprot=TRUE inv=InvNoExpiry
+V4_3_live_b0_coop_expiry ; nc=3 scen=live cooprot=TRUE inv=InvNoExpiry
+V4_1_live_b0_CANCEL_ANY ; nc=1 scen=live mut=CANCEL_ANY inv=InvV1
+V4_1_live_b9_H1b ; nc=1 scen=live budget=9 mut=NO_ISSUE_LIMIT,NO_LAPSE,VOID_BONDED inv=InvV1
+V4_1_live_b9_NO_VOID_DELAY ; nc=1 scen=live budget=9 mut=NO_VOID_DELAY inv=InvV3
+V4_1_live_b1_SEPARATE_BAN ; nc=1 scen=live budget=1 mut=SEPARATE_BAN withstop=TRUE inv=InvV4
+V4_1_live_b1_wd ; nc=1 scen=live budget=1 withstop=TRUE vlat=2 inv=InvV1,InvV3,InvV4
+V4_1_live_b1_WD_NOBAN ; nc=1 scen=live budget=1 withstop=TRUE vlat=2 mut=WD_NOBAN inv=InvV4
+V4_1_safe26 ; nc=1 scen=safe honage=26 inv=InvV2,InvV3
+V4_1_safe27 ; nc=1 scen=safe honage=27 inv=InvV2
+V4_2_safe26 ; nc=2 scen=safe honage=26 inv=InvV2,InvV3
+V4_1_safe26_lag1 ; nc=1 scen=safe honage=26 cancellag=1 inv=InvV2,InvV3,InvCancelWin
+V4_1_safe14_lag1 ; nc=1 scen=safe honage=14 cancellag=1 inv=InvV2,InvV3,InvCancelWin
+V4_2_safe26_lag1 ; nc=2 scen=safe honage=26 cancellag=1 inv=InvV2,InvV3,InvCancelWin
+V4_1_safe27_lag1_L2v3 ; nc=1 scen=safe honage=27 cancellag=1 mut=NO_CANCEL_MIN inv=InvV2
+V4_1_safe27_lag1_L2v3_win ; nc=1 scen=safe honage=27 cancellag=1 mut=NO_CANCEL_MIN inv=InvCancelWin
+V4_1_safe27_lag0_L2v3 ; nc=1 scen=safe honage=27 cancellag=0 mut=NO_CANCEL_MIN inv=InvV2
+V4_aged_s26 ; nc=2 scen=aged stuckage=26 inv=InvV1,InvV3,InvV4
+V4_aged_s10 ; nc=2 scen=aged stuckage=10 inv=InvV1,InvV3,InvV4
+V4_aged_s40 ; nc=2 scen=aged stuckage=40 inv=InvV1,InvV3,InvV4
+V4_aged_s26_M4v3 ; nc=2 scen=aged stuckage=26 mut=NO_AGED_LIMIT inv=InvV1
+V4_aged_s26_M4v3_bond30 ; nc=2 scen=aged stuckage=26 bond=30 mut=NO_AGED_LIMIT inv=InvV1
+V4_aged_s26_bond30 ; nc=2 scen=aged stuckage=26 bond=30 inv=InvV1
+V4_aged_s26_bond51 ; nc=2 scen=aged stuckage=26 bond=51 inv=InvV1
+V4_aged_s26_bond47 ; nc=2 scen=aged stuckage=26 bond=47 inv=InvV1
+V4_aged_s26_bond46 ; nc=2 scen=aged stuckage=26 bond=46 inv=InvV1

@@ -1,0 +1,1 @@
+G2_A02c_rr ; check ; adv=s1:1,s1:2 d1=m d2=m cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20

@@ -1,0 +1,13 @@
+P2_two_before | Model checking completed. No error has been found. | 45165 states generated, 6192 distinct states found, 0 states left on queue.
+P3_rot3 | Model checking completed. No error has been found. | 205885 states generated, 31344 distinct states found, 0 states left on queue.
+P4_rot3_crash | Model checking completed. No error has been found. | 705980 states generated, 96016 distinct states found, 0 states left on queue.
+P5_rot4_back | Model checking completed. No error has been found. | 1395738 states generated, 179836 distinct states found, 0 states left on queue.
+P6_hotcrash | Model checking completed. No error has been found. | 507313 states generated, 66212 distinct states found, 0 states left on queue.
+N3_latched_two | Error: Invariant NoLoss is violated. | 
+N4_latched_rot | Error: Invariant NoLoss is violated. | 
+N5_qconf3 | Error: Invariant NoLoss is violated. | 
+N6_overbudget | Error: Invariant NoLoss is violated. | 
+N7_stale_rcpt | Error: Invariant ReceiptTruth is violated. | 
+N8_no_ugate | Error: Invariant NoDropWhenLow is violated. | 
+N9_hot_over | Error: Invariant NoLoss is violated. | 
+P7_away_uflip | Model checking completed. No error has been found. | 3695624 states generated, 417774 distinct states found, 0 states left on queue.

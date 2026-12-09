@@ -1,0 +1,13 @@
+# C1-23_neg_successor_is_an_already_final_round  (run Pn10n_succ_final; module CoreV10Pin.tla)
+# negative control of C.1 B #23: successor = the latest ALREADY final key round: its value is known at the abandon height.
+# constants: FIN2 = 4 DEAL2 = 2 WithholdUse = "weight" DUE = 1 LostM = {} EXITMAX = 5 ShelveMode = "final" AdvMaj2 = FALSE SHELVE = 7 NM = 4 AdvM = {1, 2} ExitMode = "v27" TMAX = 12
+# 53064 states generated, 1192 distinct states found, 349 states left on queue.
+Error: Invariant InvRerollUnknown is violated.
+  1 Initial predicate  val=0  now=0  sh={}  succ=0  st="pending"  knewSucc=FALSE  waited=0  stake=<<1, 1, 1, 1>>  exitReq={}  wh={}  exitDone={} 
+  2 Tick               now=1  sh={3, 4}  waited=1  wh={1, 2}
+  3 Tick               now=2  waited=2
+  4 Tick               now=3  waited=3
+  5 Tick               now=4  waited=4
+  6 Tick               now=5  waited=5
+  7 Tick               now=6  waited=6
+  8 Tick               now=7  succ=2  st="abandoned"  knewSucc=TRUE  exitDone={}

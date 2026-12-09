@@ -1,0 +1,1 @@
+P_A05_maj_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m,M d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

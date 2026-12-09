@@ -1,0 +1,37 @@
+# C1-1c_neg_le_same-timestamp_string_made_by_the_captured_D1  (run D12x_1c_d2tgt_le_lag3_exec; module CoreV12D1Auth.tla)
+# CMP = le, header time chosen by the captured D1 (LagX = 3)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D2" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 999 RegOut = 999 SunH = 999 PEXP = 30 PiUrg = FALSE SelfOn = TRUE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "le" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {24} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE OthCap = TRUE Cap129 = FALSE FN = {24} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 LagX = 3 WithExit = FALSE
+# 1967751 states generated, 325458 distinct states found, 67534 states left on queue.
+Error: Invariant InvNoFalseExec is violated.
+  1 Initial predicate  head=[k 0, n 24, boot 1, snap 0]  hts=<<0, 0, 0>>  fx=0  act0=[k 0, n 24, boot 1, snap 0]  now=0  mh=[k 0, n 24, boot 1, snap 0]  mt=0  slot=[ kind "none", ready 0, pgc FALSE ]
+      ... 3 step(s) in which only time passes (now -> 3)
+  5 Tick               hts=<<1, 0, 0>>  now=4
+  6 Tick               hts=<<2, 1, 0>>  now=5
+  7 Tick               hts=<<3, 2, 1>>  now=6  mt=1
+  8 Tick               head=[k 1, n 24, boot 1, snap 7]  hts=<<7, 3, 2>>  now=7  mt=2
+  9 Next               act0=[k 1, n 24, boot 1, snap 7]
+ 10 Tick               hts=<<7, 7, 3>>  now=8  mt=3
+ 11 Tick               hts=<<9, 7, 7>>  now=9  mt=7
+ 12 Next               fx=1  slot=[ kind "dev", ready 30, pgc FALSE ]
+ 13 Tick               hts=<<9, 9, 7>>  now=10  mh=[k 1, n 24, boot 1, snap 7]
+ 14 Tick               hts=<<9, 9, 9>>  now=11  mt=9
+      ... 1 step(s) in which only time passes (now -> 12)
+ 16 Tick               hts=<<10, 9, 9>>  now=13
+ 17 Tick               head=[k 2, n 24, boot 1, snap 14]  hts=<<14, 10, 9>>  now=14
+ 18 Tick               hts=<<14, 14, 10>>  now=15  mt=10
+ 19 Tick               hts=<<14, 14, 14>>  now=16  mh=[k 2, n 24, boot 1, snap 14]  mt=14
+      ... 1 step(s) in which only time passes (now -> 17)
+ 21 Tick               hts=<<15, 14, 14>>  now=18
+ 22 Tick               hts=<<16, 15, 14>>  now=19
+ 23 Tick               hts=<<17, 16, 15>>  now=20  mt=15
+ 24 Tick               hts=<<18, 17, 16>>  now=21  mt=16
+ 25 Tick               hts=<<19, 18, 17>>  now=22  mt=17
+ 26 Tick               head=[k 3, n 24, boot 1, snap 21]  hts=<<21, 19, 18>>  now=23  mt=18
+ 27 Tick               hts=<<21, 21, 19>>  now=24  mt=19
+ 28 Tick               hts=<<22, 21, 21>>  now=25  mh=[k 3, n 24, boot 1, snap 21]  mt=21
+ 29 Tick               hts=<<23, 22, 21>>  now=26
+ 30 Tick               hts=<<24, 23, 22>>  now=27  mt=22
+ 31 Tick               hts=<<25, 24, 23>>  now=28  mt=23
+ 32 Tick               hts=<<26, 25, 24>>  now=29  mt=24
+ 33 Tick               hts=<<29, 26, 25>>  now=30  mt=25
+ 34 Next               fx=2  act0=[k 3, n 24, boot 1, snap 21]  slot=[ kind "none", ready 0, pgc FALSE ]

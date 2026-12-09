@@ -1,0 +1,11 @@
+# C1-5_neg_no_RotGuard_rotation_pushes_out_live_stop  (run C11n_vo5_dev_noguard; module CoreV11VetoCap.tla)
+# RotGuard = FALSE (v10): after P-ii a catch-up rotation pushes out an entry that still carries a live stop (N8-3)
+# constants: WithStops = TRUE RecLo = 2 ReanchorAt = 47 AgedIss = 47 Slots = 9 RecNewer = TRUE RotGuard = FALSE WithVetoes = FALSE MaxProofLag = 26 ReGuard = FALSE VIM = 26 VoSlots = 5 DevNewer = FALSE RecoverOn = TRUE Split = TRUE VCM = 1 RecHi = 25 DevOn = TRUE
+# 3347 states generated, 2455 distinct states found, 1520 states left on queue.
+Error: Invariant InvVoRot is violated.
+  1 Initial predicate  phase=0  cells={}  vbRot=FALSE  vbDev=FALSE  vbRe=FALSE  cd=0  voMaxD=0  voMax=0  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  devBlk=0  vo=<< [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>  voBad=FALSE 
+  2 Stop               act=<<[a 0, su 0], [a 7, su 0], [a 14, su 7]>>
+  3 Deviate            cd=21  act=<<[a 21, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 0, su 0], [a 7, su 0], [a 14, su 7], [a -1, su 0], [a -1, su 0] >>
+  4 Rotate             act=<<[a 14, su 0], [a 21, su 0], [a -1, su 0]>>  vo=<< [a -1, su 0], [a 0, su 0], [a 7, su 0], [a 14, su 7], [a -1, su 0] >>
+  5 Rotate             act=<<[a 7, su 0], [a 14, su 0], [a 21, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a 0, su 0], [a 7, su 0], [a 14, su 7] >>
+  6 Rotate             vbRot=TRUE  voMax=7  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  vo=<< [a 21, su 0], [a -1, su 0], [a -1, su 0], [a 0, su 0], [a 7, su 0] >>  voBad=TRUE

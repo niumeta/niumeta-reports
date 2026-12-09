@@ -1,0 +1,280 @@
+{
+ "self_check": {
+  "genesis_hash_matches_01": true,
+  "empty_tree_matches_01": true,
+  "rfc9497_A_1_1_vector1": {
+   "const_match": [
+    true,
+    true
+   ],
+   "blinded": "609a0ae68c15a3cf6903766461307e5c8bb2f95e7e6550e1ffa2dc99e412803c",
+   "evaluated": "7ec6578ae5120958eb2db1745758ff379e77cb64fe77b0b2d8cc917ea0869c7e",
+   "output": "527759c3d9366f277d8c6020418d96bb393ba2afb20ff90df23fb7708264e2f3ab9135e3bd69955851de4b1f9fe8a0973396719b7912ba9ee8aa7d0b5e24bcf6",
+   "blinded_ok": true,
+   "evaluated_ok": true,
+   "output_ok": true
+  },
+  "additive_split_equals_rfc_evaluation": true
+ },
+ "combinatorics": {
+  "subkeys": 924,
+  "per_slot": 462,
+  "shared_by_k_slots": {
+   "2": 210,
+   "3": 84,
+   "4": 28,
+   "5": 7,
+   "6": 1
+  },
+  "missing_for_k_slots": {
+   "1": 462,
+   "2": 210,
+   "3": 84,
+   "4": 28,
+   "5": 7,
+   "6": 1,
+   "7": 0
+  },
+  "index_examples": {
+   "0": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "1": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7
+   ],
+   "6": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "7": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "461": [
+    1,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "462": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "923": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "slot1_first_last": [
+   0,
+   461
+  ],
+  "slot12_first_last": [
+   6,
+   923
+  ],
+  "frame_needs_slots": 7,
+  "online_bound_b3": {
+   "0": 5,
+   "1": 5,
+   "2": 6,
+   "3": 6,
+   "4": 8,
+   "5": 10,
+   "6": 18
+  }
+ },
+ "generation": {
+  "genesis_hash": "05e2cb6816349c4b784f8346898be0dc4395c24d0765fb40c4a0c5aafab4db40",
+  "pv": 1,
+  "round": 1,
+  "operator_1": "b43ccd6b3ae4590fc429bbf6bd51d70761b6fd10a493110376648f91eb74482a",
+  "node_1": "6cc2030a6ce9f0b05244afee423261db15f3db9b77370e018a68fed6156210af",
+  "roster_digest": "bbede172f3f2d7435f740940f9f05c65423e24b75e87e2d262bda37c8975c5e8",
+  "sid": "49fd0e0e2a0609b3db4e9fb2cf402de88dcd36729a208fe1360797e0f8baa7b0",
+  "rho_1_0": "522ea245d181a761dba9df43b0ca3d261dc62adb1837351d36c2b0642b53949c",
+  "d_1_0": "5833c73878eb95eec9241db8a6060afe31559092fdee07f87b7a6e273578ef60",
+  "kappa_0": "1b93971d655cce469738615ec164202da50021bfff5cdf3510720b20957ad5a8",
+  "kappa_923": "5a15c709380a4a62b531f8f9e6fc43ff000dcfa231a919975b35ac55d21ac274",
+  "k_0": "afa6c0d590d14b33adcac83c5a85d2afe62d142f6cd35716db9a8755b9935498",
+  "kprime_0": "e589ad14d9fdc163d5a7bdd0309fd33ac805c07c2211b461ef6020423eaaa7a5",
+  "s_0_dom1": "de2ebe468a15aa1fd9735cd0bfe7b8ac1d447982930e7dec71196bdeb10b5e09",
+  "s_0_dom2": "6d34bf560fba9fc09535042786034062d3fcd6b851afa201fc3b3415c2dfb509",
+  "chk_0": "4b950e6615f4263e35680dc2259dc53d467a14baf7aef1349f86cfe84a1246cb",
+  "c_0": "d2dc01ae35371c8dd8d21fbd2145b17fe5bf568270dc948696dd8718670ddcb0",
+  "c_923": "f1539ee645ede34194c5008d3440669502f6720b9ecceef75b478e0bc97ea5ae",
+  "commit_root": "fccc2884dcefa2df11720c037986176a23a65b5a25dfb59242d7f21e6f440051",
+  "commit_list_digest_slot1": "4a832ecc7ea3ac11324412545bf2ad40ae9ef409c5699bbc9904eabd2fdba440",
+  "backup_ack_slot1": "8376c19897582c30927a9de942e31f4a",
+  "sha3_256_of_all_kappa": "4f9eee4ca851b2e626767cd5e9b5ab9f833b2087bf42530018832328e54af45c"
+ },
+ "function": [
+  {
+   "dom": 1,
+   "x_hex": "6b742d746573742d646f632d31",
+   "input_hex": "4e69754d6574615f506570706572545f496e5f76310101006b742d746573742d646f632d31",
+   "r": "c44c741ebc3b8463c76670d7a1523ed6859cacc0c89b5c7d30814ad98aa85501",
+   "P": "023d84846e8a3b370308efd81b7afab5fa7144f42f9765f01464f77c36786b5e",
+   "B": "005de2341dcd99b8e5cd6fb6ef9f09553c744f25b02786bbc2f8e08ae01a6964",
+   "Z_0": "2e175db2640925ef1ae8f98c84f3ac70f37287b3e9fa4d34fe9ab3100d3f2a2f",
+   "Z_923": "c43c449effe4a94d04dd19fd3729e6535394b0e4060ef24e85a719d3983e3d07",
+   "sha3_256_of_all_Z": "400aec602e69ca54d63d2cfce8cd4b0b5a13f6cc2697e643d73e8ad1575ca10f",
+   "Z": "76fccb8230172388a9f238a1853f89663dada9cb2c1c4e1fe2e0314ca3eaa11e",
+   "u": "34685a9b90b1cac51801fa58a7221ae16bb0f22a832c86984689fa2aed495f18",
+   "W": "fcbeb8e168c4dd02afbc455f32aca5a5e812f4850057fceb0b0ccf7cdb236811987897f76b7f9ab09578dbb806ddafa7ddf7c098e249b05f225fa05851f931eb",
+   "v_0": "56ab7ad9a96e478601ff706cf62a5be7a62a2729ac3b391fc3d127081cf5147c",
+   "v_923": "695dc64d5e4a804e9e78f531ced7087fc14b76afe36592ea34dc8853406feb71",
+   "sha3_256_of_all_v": "2abf9d36e03170bfaf9bd38616c1ee25128dd44fb63f0f5175c9cc60e5065953",
+   "T": "04641881deb4ca652438a4ffedf7c16dce45d0a16f5739d3648eefc5cdd2b65f",
+   "F": "77085da1ff6ada232e0cbc74c98da8133c17d96becfc6a970700828acbc72497"
+  },
+  {
+   "dom": 2,
+   "x_hex": "6b742d746573742d666163652d31",
+   "input_hex": "4e69754d6574615f506570706572545f496e5f76310201006b742d746573742d666163652d31",
+   "r": "587dd8e9f3516c82b4e7217c3e7384a82d315b1412365ae199145427d0096709",
+   "P": "e68fe130bc5414bc3de0cee125a67c39505081fc2a29a53a212c304bb94b2f33",
+   "B": "ea38da68756dd7fd1e275be0cf498c00d14df0a84d930619810f77227e6d5329",
+   "Z_0": "76fe7d473e8cbaa8df1fd13346be886ef30af00b77e6b4da05b422e7447e3e4e",
+   "Z_923": "52964f71bbe04dbf3b67a3e33a0d5ff6859b00cbc472f5e1558e70d21411cb7d",
+   "sha3_256_of_all_Z": "8a01ff2b406499c9b37448e8788172ee38777aa47cd498eb21fc2793c2f6bf0f",
+   "Z": "78fcb805366831549a5b959397906dd633ccd29fd4ba3cde51e0a5df2a480b1a",
+   "u": "b2e38c076b41f746ae8241853d248b992f3103b8e698c22c74a9ab59230e5b6a",
+   "W": "dfff4b55ff532ade611c5c716f991455056411ef2e98d414467d0c933d25ec8e90042219b2b83eb01e569d94b315e0bb54ab2aeee3e2ce39e0beb2b75202e315",
+   "v_0": "fa881d1a20de11eb41f9b3ddbcf7367d68b35faebb523bcdee7e97133286b655",
+   "v_923": "865443a03a176bb8a7d4b094d37b11ebbe843081c9ae9badc933a90b5597c8c4",
+   "sha3_256_of_all_v": "f7f27202d8d140d0c964876f1e6eb99a6fc7a2c0f742e88ff0a277eb6c1a4389",
+   "T": "98e334dff46ff4f14bae4e77b021174b630cccc46f9aa9da22e6aaa8fc952e9d",
+   "F": "740646464b3ea8318c3e4eb0fcb6d1eb74ed3d3610012f5c0edadb50691d6833"
+  }
+ ],
+ "sizes": {
+  "KtGenKeyV1": 1250,
+  "KtGenPartV1_full(120 items)": 3878,
+  "KtGenPartV1_last(102 items)": 3302,
+  "KtGenSentV1": 386,
+  "KtContribV1_plain": 6755,
+  "KtContrib_envelope": 7894,
+  "contrib_envelopes_total": 1042008,
+  "KtEvalHeaderV1": {
+   "hcr": 164,
+   "face": 183
+  },
+  "eval_request_envelope(n_elem)": {
+   "1": 1203,
+   "2": 1235,
+   "3": 1267,
+   "4": 1299
+  },
+  "eval_response_body(n_elem)": {
+   "1": 14846,
+   "2": 29630,
+   "3": 44414,
+   "4": 59198
+  },
+  "per_registration_response_bytes_3elem_2layers": 1064448,
+  "resp_merkle_siblings_max(n_elem=4)": 11,
+  "KtReplaceVoteV1": 66,
+  "KtKeyRequestV1": 1250,
+  "KtKeyDeliveryV1_plain_1ver": 6758,
+  "KtKeyDelivery_envelope_1ver": 7897,
+  "KtSlotReadyV1": 1250,
+  "KtEvalKeySetV1": 1218,
+  "KtDaoRosterV1(k=1,k=12)": [
+   68,
+   783
+  ],
+  "KtRegMarkV1(class 1,2)": [
+   10,
+   39
+  ],
+  "KtBackupV1_plain_1ver": 14917,
+  "KtBackup_envelope_1ver": 16056,
+  "KtLocalSealV1_1ver": 14881,
+  "KtRosterV1": 1249,
+  "KtEvalKeyV1": 1217,
+  "KtCandV1": [
+   74,
+   138
+  ],
+  "KtVoteV1": 7,
+  "KtTenureV1": 10,
+  "KtVersionV1": 84,
+  "KtCommitChunkV1": [
+   3846,
+   2694
+  ],
+  "commit_chunks_total": 29616,
+  "KtWindowV1": [
+   6,
+   10
+  ],
+  "KtRegStopV1(k=1,k=8)": [
+   10,
+   66
+  ],
+  "KtFlowV1_fixed_and_per_requester": [
+   9,
+   40
+  ],
+  "KtStateV1": 22,
+  "KtGenRoundV1": 438,
+  "TagRecord": 141,
+  "KtAcctRegV1": 36,
+  "kind3_result": 98
+ },
+ "records": {
+  "kt_versions_1ver": "0f7bc901e0f7502bb4b9d2bee250fe87ee5a5d5ab9d1e3d56a814b55729dca36",
+  "commit_root_2": "651ba22a7937da2a53567634d344b3dab0ed147363d4777527b9b2ce2b599997",
+  "kt_versions_2ver": "d8bf17e8dd6a4c60b9a4c04e36e981cf3b0db76196e9d23490d8dc89a5d93df4",
+  "kind3_result": "01000f7bc901e0f7502bb4b9d2bee250fe87ee5a5d5ab9d1e3d56a814b55729dca361291627e346caa00ce86668c29378332e30ba6940de86f71b2b87ab110da505fa58d856d2674ac2f9808b2d1e6c574162307d84aa7ca06915e986e82c52f0265",
+  "tag": "1291627e346caa00ce86668c29378332e30ba6940de86f71b2b87ab110da505f",
+  "bucket_key": "a58d856d2674ac2f9808b2d1e6c574162307d84aa7ca06915e986e82c52f0265",
+  "account": "090420bd8199b9e56b5603d5baa97cdfe4f2b6bcf6ba9a9fe3d0b052d8f32628",
+  "issuer": "UTO",
+  "verifier": "355ca6a386e4729aa28150b1ae2b22da217d8d118d8ae21c296053d649b65c94",
+  "TagRecord_plain(created_at=1000)": "090420bd8199b9e56b5603d5baa97cdfe4f2b6bcf6ba9a9fe3d0b052d8f326280100e80300000000a58d856d2674ac2f9808b2d1e6c574162307d84aa7ca06915e986e82c52f026555544f355ca6a386e4729aa28150b1ae2b22da217d8d118d8ae21c296053d649b65c9401010000000000000000000000000000000000000000000000000000000000000000",
+  "TagRecord_waiting(created_at=5100,hold=1)": "090420bd8199b9e56b5603d5baa97cdfe4f2b6bcf6ba9a9fe3d0b052d8f326280100ec1300000100a58d856d2674ac2f9808b2d1e6c574162307d84aa7ca06915e986e82c52f026555544f355ca6a386e4729aa28150b1ae2b22da217d8d118d8ae21c296053d649b65c9401010000000000000000000000000000000000000000000000000000000000000000",
+  "KtAcctRegV1": "011291627e346caa00ce86668c29378332e30ba6940de86f71b2b87ab110da505f030005",
+  "KtVersionV1_current": "0101000c07040249fd0e0e2a0609b3db4e9fb2cf402de88dcd36729a208fe1360797e0f8baa7b0fccc2884dcefa2df11720c037986176a23a65b5a25dfb59242d7f21e6f44005164000000000000000100000000",
+  "KtVersionV1_deprecated(slots 3,7 exposed; window 1)": "0101000c07040249fd0e0e2a0609b3db4e9fb2cf402de88dcd36729a208fe1360797e0f8baa7b0fccc2884dcefa2df11720c037986176a23a65b5a25dfb59242d7f21e6f44005164000000000000000344000100",
+  "KtWindowV1_open(open_at=5000)": "018813000000",
+  "KtWindowV1_close_set(new version at 5400)": "01881300000150370000",
+  "KtRegStopV1_open(from=0)": "010400000000ffffffff",
+  "KtRegStopV1_reopened(until=7000)": "010400000000581b0000",
+  "KtRosterV1_slot12_vacant_sha3_256": "653dbfffa19b74442ba4d68cf2b5dc04ea5025060b14d0c2c10382b262b2ca65",
+  "KtRosterV1_len": 1249,
+  "KtDaoRosterV1(deprecate, slot 12)": "0101040c9a9718500c95bb1133be3037a113d80074eae0e6ed00418c2fd39758b21e262fd018230f9753142abc3847ad210e09cce14fa752117401c884ceca37859379c4",
+  "KtRegMarkV1(stop issuer UTO from 0)": "010155544f0100000000",
+  "KtRegMarkV1(stop verifier from 6000)": "0102355ca6a386e4729aa28150b1ae2b22da217d8d118d8ae21c296053d649b65c940170170000",
+  "D_active_epochs": 8760
+ }
+}

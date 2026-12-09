@@ -1,0 +1,7 @@
+[package]
+name = "bjjlib"
+type = "lib"
+authors = [""]
+[dependencies]
+babyjubjub = { path = "../../../pk/noir-examples/babyjubjub" }
+poseidon2 = { tag = "v0.6.2", git = "https://github.com/TaceoLabs/noir-poseidon", directory = "poseidon2" }

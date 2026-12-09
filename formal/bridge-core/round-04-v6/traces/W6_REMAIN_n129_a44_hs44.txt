@@ -1,0 +1,4 @@
+0 hfd=2 fd=11 ve=0 
+1 cond=TRUE on=TRUE sa=1 su=6 hin=44 ve=0 
+2 ain=44 bl=1 on=TRUE qf=TRUE hfd=1 fd=1 sa=2 su=6 nst=1 hin=44 uf=1 ve=0 
+3 ain=44 bl=2 on=TRUE qf=TRUE hfd=2 fd=2 sa=2 su=5 nst=1 hin=44 uf=2

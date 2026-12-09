@@ -1,0 +1,9 @@
+# R9-M2_late_honest_seat_cannot_join  (run WS9x_M2_latejoin_q; module CoreV9WdSet2.tla)
+# R9-M2 (1) on v9 text (literal reading: seats inside the instance signed STOP_NEW and sign no STOP_JOIN): a late honest seat holds STOP_JOIN(seq) but a join call needs T_stop STOP_JOIN signatures of its own; premise Quiet = every honest seat that would sign now has signed
+# constants: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 5 TTL = 5 GRACE = 2 SignLag = TRUE VoidW = 1 WdW = 1 R5 = "wait" Ban = TRUE Hold = 2 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE Leftover = TRUE ISSUE_W = 2 Late = {h3} MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 2 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE InSetJoin = FALSE HoldMode = "line" EmptyWd = "skip"
+# 908 states generated, 286 distinct states found, 232 states left on queue.
+Error: Invariant PM2 is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  cond=TRUE  now=0  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  stopSet={}  fl=0  banned={}  until=0 
+  2 HSignStopG         sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> -1)  sTgt=(h1 :> 101 @@ h2 :> 101 @@ h3 :> -1)
+  3 Next               seq=1  stopSet={h1, h2}  until=5 
+  4 HSignStop          sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0)  sTgt=(h1 :> 101 @@ h2 :> 101 @@ h3 :> 1)  until=5

@@ -1,0 +1,41 @@
+# Error: Invariant InvNoExit is violated.
+# day: ring per chain act[0] act[1] act[2] = type+age[/su=days left/sa=days stood/kind H|J][!=banned] | vo zone | live=liveAge alive=aliveAge stall cold streak hbud
+d5   s1.1: h5 h12 h19 | vo - | live=1 alive=1 stall=0 cold=0 streak=0 hbud=1
+d6   s1.1: h6 h13 h20 | vo - | live=1 alive=1 stall=0 cold=0 streak=0 hbud=1
+d7   s1.1: h7 h14 h21 | vo - | live=1 alive=1 stall=0 cold=0 streak=0 hbud=1
+d8   s1.1: m1 h8 h15 | vo - | live=1 alive=2 stall=0 cold=0 streak=0 hbud=1
+d9   s1.1: m2/su6/sa1/H h9 h16 | vo - | live=2 alive=3 stall=1 cold=0 streak=0 hbud=0
+d10  s1.1: m3/su6/sa2/J h10 h17 | vo - | live=3 alive=4 stall=2 cold=0 streak=0 hbud=0
+d11  s1.1: m4/su5/sa3/J h11 h18 | vo - | live=4 alive=5 stall=3 cold=0 streak=0 hbud=0
+d12  s1.1: m5/su4/sa3/J h12 h19 | vo - | live=5 alive=6 stall=4 cold=0 streak=0 hbud=0
+d13  s1.1: m6/su3/sa3/J h13 h20 | vo - | live=6 alive=7 stall=5 cold=0 streak=0 hbud=0
+d14  s1.1: m7/su2/sa3/J h14 h21 | vo - | live=7 alive=8 stall=6 cold=0 streak=0 hbud=0
+d15  s1.1: m1 m8/su6/sa3/J h15 | vo - | live=8 alive=9 stall=7 cold=0 streak=0 hbud=0
+d16  s1.1: m2 m9/su5/sa3/J h16 | vo - | live=9 alive=10 stall=8 cold=0 streak=0 hbud=0
+d17  s1.1: m3 m10/su4/sa3/J h17 | vo - | live=10 alive=11 stall=9 cold=0 streak=0 hbud=0
+d18  s1.1: m4 m11/su3/sa3/J h18 | vo - | live=11 alive=12 stall=10 cold=0 streak=0 hbud=0
+d19  s1.1: m5/su6/sa1 m12/su2/sa3/J h19 | vo - | live=12 alive=13 stall=11 cold=0 streak=0 hbud=0
+d20  s1.1: m6! m13/su1/sa3/J h20 | vo - | live=13 alive=14 stall=12 cold=0 streak=0 hbud=0
+d21  s1.1: m7! m14/su6/sa3/J h21 | vo - | live=14 alive=15 stall=13 cold=0 streak=0 hbud=0
+d22  s1.1: m8! m15/su5/sa3/J h22 | vo - | live=15 alive=16 stall=14 cold=0 streak=0 hbud=0
+d23  s1.1: m9! m16/su4/sa3/J h23 | vo - | live=16 alive=17 stall=15 cold=0 streak=0 hbud=0
+d24  s1.1: m10! m17/su3/sa3/J h24 | vo - | live=17 alive=18 stall=16 cold=0 streak=0 hbud=0
+d25  s1.1: m11! m18/su6/sa3/J h25 | vo - | live=18 alive=19 stall=17 cold=0 streak=0 hbud=0
+d26  s1.1: m12! m19/su5/sa3/J h26 | vo - | live=19 alive=20 stall=18 cold=0 streak=0 hbud=0
+d27  s1.1: m13! m20/su4/sa3/J h27 | vo - | live=20 alive=21 stall=19 cold=0 streak=0 hbud=0
+d28  s1.1: m14! m21/su3/sa3/J h28 | vo - | live=21 alive=22 stall=20 cold=0 streak=0 hbud=0
+d29  s1.1: m15! m22/su2/sa3/J h29 | vo - | live=22 alive=23 stall=21 cold=0 streak=0 hbud=0
+d30  s1.1: m16! m23/su1/sa3/J h30 | vo - | live=23 alive=24 stall=22 cold=0 streak=0 hbud=0
+d31  s1.1: m17! m24/su6/sa3/J h31 | vo - | live=24 alive=25 stall=23 cold=0 streak=0 hbud=0
+d32  s1.1: m18! m25/su5/sa3/J h31 | vo - | live=25 alive=26 stall=24 cold=0 streak=0 hbud=0
+d33  s1.1: m19! m26/su4/sa3/J h31 | vo - | live=26 alive=27 stall=25 cold=0 streak=0 hbud=0
+d34  s1.1: m20! m27/su3/sa3/J h31 | vo - | live=27 alive=28 stall=26 cold=0 streak=0 hbud=0
+d35  s1.1: m21! m28/su2/sa3/J h31 | vo - | live=28 alive=29 stall=27 cold=0 streak=0 hbud=0
+d36  s1.1: m22! m29/su1/sa3/J h31 | vo - | live=29 alive=30 stall=28 cold=0 streak=0 hbud=0
+d37  s1.1: m23! m30 h31 | vo - | live=30 alive=31 stall=29 cold=3 streak=7 hbud=0
+d38  s1.1: m24! m31 h31 | vo - | live=31 alive=32 stall=30 cold=2 streak=6 hbud=0
+d39  s1.1: m25! m31 h31 | vo - | live=32 alive=33 stall=31 cold=1 streak=5 hbud=0
+d40  s1.1: m26! m31 h31 | vo - | live=33 alive=34 stall=32 cold=0 streak=4 hbud=0
+d41  s1.1: m27! m31 h31 | vo - | live=34 alive=35 stall=0 cold=0 streak=3 hbud=0
+d42  s1.1: m28! m31 h31 | vo - | live=35 alive=35 stall=0 cold=0 streak=2 hbud=0
+d43  s1.1: - - - | vo - | live=0 alive=0 stall=0 cold=0 streak=0 hbud=0 EXITED

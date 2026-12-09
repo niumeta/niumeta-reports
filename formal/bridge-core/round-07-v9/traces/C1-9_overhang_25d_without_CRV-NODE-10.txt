@@ -1,0 +1,23 @@
+# C1-9_overhang_25d_without_CRV-NODE-10  (run D9n_ovh_nonode10_24; module CoreV9D1Auth.tla)
+# C.1 #9: without CRV-NODE-10 a real small act[0] keeps authority 25 d after the window ended (contract bound: epoch age 26 d)
+# constants: RegBug = FALSE REXEC = 25 SunE = 70 SunH = 15 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 28927 states generated, 11854 distinct states found, 1417 states left on queue.
+Error: Invariant P25 is violated.
+  1 Initial predicate  be=FALSE  now=0  w=10  wendAt=-1  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 5 step(s) in which only time passes (now -> 12)
+ 14 RotateHonest       act0=[k 1, n 10, boot 1, snap 7]
+      ... 1 step(s) in which only time passes (now -> 13)
+ 16 Tick               now=14  head=[k 2, n 10, boot 1, snap 14] 
+ 17 Tick               now=15  wendAt=15
+      ... 4 step(s) in which only time passes (now -> 19)
+ 22 RotateHonest       act0=[k 2, n 10, boot 1, snap 14]
+      ... 1 step(s) in which only time passes (now -> 20)
+ 24 Tick               now=21  head=[k 3, n 10, boot 0, snap 21] 
+      ... 6 step(s) in which only time passes (now -> 27)
+ 31 Tick               now=28  head=[k 4, n 10, boot 0, snap 28] 
+      ... 6 step(s) in which only time passes (now -> 34)
+ 38 Tick               now=35  head=[k 5, n 10, boot 0, snap 35] 
+      ... 4 step(s) in which only time passes (now -> 39)
+ 43 Tick               now=40  head=[k 5, n 10, boot 0, snap 35]

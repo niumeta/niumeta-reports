@@ -1,0 +1,11 @@
+# N7-5_grad_flip_blocked_by_bad_window_after_graduation  (run Gr9x_flip_laterbad; module CoreV9Grad.tla)
+# N7-5: L3 has graduated (latch at gradAt); an unqualified window installed AFTER grad_height sets lastBad; the registry cross-check lastBad + G <= window(q.c) keeps the shard out of Grad although no unqualified window lies inside the claimed run
+# constants: NSet = {3, 9, 262} GradMode = "run" ForgePV = FALSE M = 4 K = 3 G = 4 SUNE = 11 BACK = 9 NH = 2 GateMut = "none" Elig = TRUE CrossMode = "v9" HaltOK = TRUE TMAX = 14
+# 188800 states generated, 11161 distinct states found, 7226 states left on queue.
+Error: Invariant InvFlipNotBlockedByLaterBad is violated.
+  1 Initial predicate  gradAt=-1  nR=<<0, 0>>  bs=FALSE  lastBad=-1  rI=<<0, 0, 0, 0>>  fR=<<0, 0>>  et=0  bSeen=FALSE  ht=0  tier=0  run=0  grad=FALSE  gSeen=FALSE
+  2 Next               nR=<<0, 262>>  rI=<<0, 0, 0, 2>>  et=1  ht=1  run=1
+  3 Next               nR=<<262, 262>>  rI=<<0, 0, 2, 2>>  et=2  ht=2  run=2
+  4 Next               rI=<<0, 2, 2, 2>>  et=3  ht=3  tier=1  run=3
+  5 Next               gradAt=4  et=4  ht=4  run=4  grad=TRUE
+  6 Next               nR=<<262, 9>>  lastBad=5  rI=<<2, 2, 2, 0>>  et=5  ht=5  run=0  gSeen=TRUE

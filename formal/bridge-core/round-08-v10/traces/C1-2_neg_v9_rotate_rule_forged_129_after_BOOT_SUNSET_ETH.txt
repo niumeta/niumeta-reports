@@ -1,0 +1,19 @@
+# C1-2_neg_v9_rotate_rule_forged_129_after_BOOT_SUNSET_ETH  (run D10n_2_v9rotate_sunset; module CoreV10D1Auth.tla)
+# negative control of C.1 #2: proof condition with 'not hasAuth' (v9): a small epoch inside the window rotates by signature to a forged 129 record, which signs approve at / after BOOT_SUNSET_ETH.
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 35 SunH = 35 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 109012 states generated, 12270 distinct states found, 1351 states left on queue.
+Error: Invariant InvAuthHardCap is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  lateForged=FALSE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 10, boot 1, snap 14]  now=14
+      ... 6 step(s) in which only time passes (now -> 20)
+ 22 Tick               head=[k 3, n 10, boot 1, snap 21]  now=21
+      ... 5 step(s) in which only time passes (now -> 26)
+ 28 RotateForged       act0=[k 3, n 129, f 1, boot 1, snap 21]
+      ... 1 step(s) in which only time passes (now -> 27)
+ 30 Tick               head=[k 4, n 10, boot 1, snap 28]  now=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 37 Tick               head=[k 5, n 10, boot 0, snap 35]  now=35
+ 38 Approve            lateForged=TRUE

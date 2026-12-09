@@ -1,0 +1,13 @@
+# C1-2_neg_no_RESUME5  (run WS9n_noR5_h2_b2; module CoreV9WdSet.tla)
+# C.1 #2 negative control: binding without RESUME-5
+# constants: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 6 TTL = 5 GRACE = 2 SignLag = TRUE VoidW = 1 WdW = 1 R5 = "none" Ban = TRUE Hold = 2 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE Leftover = TRUE ISSUE_W = 2 MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 2 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE HoldMode = "line" EmptyWd = "skip"
+# 132618 states generated, 16995 distinct states found, 9348 states left on queue.
+Error: Invariant InvNoStaleVoid is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  evC=FALSE  cond=FALSE  wSig={}  now=0  staleA=FALSE  staleV=FALSE  vSig={}  sTgt=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  stopSet={}  fl=9  banned={}  jb=FALSE  since=0  until=0 
+  2 Next               seq=1  stopSet={a1, a2}  until=5 
+      ... 1 step(s) in which only time passes (now -> 1)
+  4 HSignVoid          vSig={ [b <<1>>, at 1, m h1, i 1, pre TRUE], [b <<1>>, at 1, m h2, i 1, pre TRUE], [b <<1>>, at 1, m h3, i 1, pre TRUE] }
+  5 Tick               evC=TRUE  cond=TRUE  now=2  fl=0
+  6 HSignStop          sSig=(h1 :> 2 @@ h2 :> 2 @@ h3 :> 2)  sTgt=(h1 :> 1 @@ h2 :> 1 @@ h3 :> 1)
+  7 Next               stopSet={h1, h2, a1, a2}  until=7 
+  8 Next               staleA=TRUE  staleV=TRUE  stopSet={}  banned={h1, h2, a1, a2}  until=0

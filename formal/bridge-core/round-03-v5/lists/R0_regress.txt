@@ -1,0 +1,5 @@
+# regression: v5 module with the v4 / v3 switches must reproduce round-2 state counts exactly
+R0_G5_A01c_v4 ; check ; v4 adv=s1:1 d1=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+R0_G0_A02_v3 ; check ; v3 adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit
+R0_G4_A03_v4 ; check ; v4 adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54
+R0_G4_A03f_v4wdtail ; check ; v4 wdtail=TRUE adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=54

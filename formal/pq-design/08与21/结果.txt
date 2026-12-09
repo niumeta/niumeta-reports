@@ -1,0 +1,78 @@
+08 / 08a / 21 的模型、仿真与向量（2026-12-08）
+
+运行
+  TLC     在源机器 tla/ 下：./run.sh 模块 配置 秒数（nice 19、4 worker、-Xmx8g）。J_ = Joint，B_ = Beacon，MT_ = MustTake，C_ = Conveyor，VL_ = VoteLock，TP_ = MCTip，BE_ = BeaconElig。
+  向量    python3 vectors.py（需 blake3 包）> vectors.out；node check_vectors.js（自写 BLAKE3、独立编码、不用任何包）逐值比对
+  席位    ./seat.sh：seat_bias.c，换届写法、信标偏置、扣押提交证、断网、扣压脉冲合在一起；逐行输出 out_seat.txt，./sum.sh 汇总为 out_seat_sum.txt
+          每行：程序 占池 换出写法 能力 断网比例；sb0 / sb600 = 禁选 0 / 600 块，sbcap = 给生效禁选设 42 人上限，都只供对照
+          fixed_mdp.py X：写法乙的最优对手，策略迭代精确解；输出 out_fixed_mdp.txt
+  停链    ./fault.sh：fault_sim.c，同一刻掉线后的停链率；输出 out_fault.txt
+  算表    tables.py：各人数的门限、抽签本身的分叉概率；输出 out_tables.txt
+  复核/   独立复核者的程序与模型（BeaconStart、席位仿真），未改
+
+负控与反向核对：见 08a §6.3、08 §6.3、21 §6.5。J_reach、C_halt 是反向核对，“被违反”即“到得了”；B_residual_cut 是已知残余；BE_edge32 是边界。
+
+TLC 结果（“0 states left”= 跑完；被违反者在首个反例处停止）
+  J_neg_data | 违反 DataHeld | 119215 states generated, 3848 distinct states found, 3736 states left on queue
+  J_ok | 成立 | 82525411 states generated, 4403088 distinct states found, 0 states left on queue
+  J_neg_fallback | 违反 Agreement | 8062573 states generated, 1012116 distinct states found, 586825 states left on queue
+  J_small | 成立 | 1107021 states generated, 118128 distinct states found, 0 states left on queue
+  J_neg_pin | 违反 SyncWorks | 66334 states generated, 2918 distinct states found, 2860 states left on queue
+  J_neg_split | 违反 LockYield | 944379 states generated, 36219 distinct states found, 33284 states left on queue
+  J_ok_split | 成立 | 12157638 states generated, 250131 distinct states found, 0 states left on queue
+  J_neg_t4 | 违反 SyncWorks | 121338 states generated, 4005 distinct states found, 3872 states left on queue
+  J_reach | 违反 Reach | 1606914 states generated, 159356 distinct states found, 123934 states left on queue
+  J_neg_lock | 违反 Agreement | 1269519 states generated, 54320 distinct states found, 50572 states left on queue
+  J_ok_resign | 成立 | 90033009 states generated, 5299403 distinct states found, 0 states left on queue
+  J_ok_v2 | 成立 | 82658276 states generated, 2513927 distinct states found, 0 states left on queue
+  J_neg_exempt | 违反 SyncWorks | 16538 states generated, 1308 distinct states found, 1288 states left on queue
+  J_neg_low | 违反 Agreement | 884309 states generated, 42364 distinct states found, 39717 states left on queue
+  J_neg_scheme | 违反 TipOK | 640458 states generated, 34011 distinct states found, 30064 states left on queue
+  J_neg_cert | 违反 SyncWorks | 539076 states generated, 22696 distinct states found, 21509 states left on queue
+  B_ok_byz | 成立 | 26360595 states generated, 8881828 distinct states found, 0 states left on queue
+  B_neg_buffer | 违反 HonestCounts | 408276 states generated, 141712 distinct states found, 48572 states left on queue
+  B_neg_forward | 违反 HonestNeverRefused | 397513 states generated, 198801 distinct states found, 122387 states left on queue
+  B_ok_down | 成立 | 21357 states generated, 11387 distinct states found, 0 states left on queue
+  B_neg_exempt | 违反 HonestNeverRefused | 21303153 states generated, 7108241 distinct states found, 997560 states left on queue
+  B_ok_honest3 | 成立 | 1306968 states generated, 596206 distinct states found, 0 states left on queue
+  B_neg_dwell | 违反 HonestCounts | 18638 states generated, 8057 distinct states found, 3557 states left on queue
+  B_neg_fixed | 违反 HonestCounts | 18490 states generated, 7658 distinct states found, 3150 states left on queue
+  B_neg_refuse | 违反 HonestCounts | 247423 states generated, 87529 distinct states found, 23589 states left on queue
+  B_neg_gossip | 违反 HonestCounts | 281804 states generated, 125749 distinct states found, 65107 states left on queue
+  B_ok_honest | 成立 | 643579 states generated, 266119 distinct states found, 0 states left on queue
+  B_residual_cut | 违反 HonestCounts | 299370 states generated, 88456 distinct states found, 36206 states left on queue
+  B_neg_cutoff | 违反 HonestNeverRefused | 219738 states generated, 71257 distinct states found, 35944 states left on queue
+  MT_ok | 成立 | 724749 states generated, 152627 distinct states found, 0 states left on queue
+  MT_neg_norefuse | 违反 NotCensored | 298523 states generated, 60715 distinct states found, 27201 states left on queue
+  MT_neg_seal | 违反 HonestNotRefused | 4774 states generated, 1198 distinct states found, 1163 states left on queue
+  MT_neg_exact | 违反 HonestNotRefused | 100109 states generated, 23397 distinct states found, 16610 states left on queue
+  C_neg_pop | 违反 Healed | 127520 states generated, 36874 distinct states found, 12242 states left on queue
+  C_halt | 违反 NeverHalts | 950 states generated, 950 distinct states found, 720 states left on queue
+  C_ok10 | 成立 | 328113 states generated, 295355 distinct states found, 0 states left on queue
+  C_neg_fresh | 违反 Healed | 12025463 states generated, 9829274 distinct states found, 5579451 states left on queue
+  C_ok | 成立 | 9473895 states generated, 5099407 distinct states found, 0 states left on queue
+  VL_ok | 成立 | 8472982 states generated, 1870198 distinct states found, 0 states left on queue
+  VL_neg_view | 违反 NoAhead | 775 states generated, 392 distinct states found, 300 states left on queue
+  VL_neg_high | 违反 Agreement | 1672475 states generated, 445479 distinct states found, 219988 states left on queue
+  VL_neg_two | 违反 Agreement by the initial state | 
+  VL_hash | 成立 | 2833843 states generated, 935099 distinct states found, 0 states left on queue
+  VL_back | 成立 | 82015795 states generated, 14798295 distinct states found, 0 states left on queue
+  VL_neg_mem | 违反 NoSelfEquiv | 334 states generated, 195 distinct states found, 153 states left on queue
+  VL_neg_leg | 违反 Agreement by the initial state | 
+  TP_neg_B3 | 违反 TipRecoverable | 351 states generated, 178 distinct states found, 142 states left on queue
+  TP_neg_B4 | 违反 NoLoss | 195057 states generated, 37209 distinct states found, 14108 states left on queue
+  TP_both4 | 成立 | 23795463 states generated, 2510205 distinct states found, 0 states left on queue
+  以下沿用上一轮，模型未改：
+  TP_neg_pin | 违反 NoLoss | 56623 states generated, 11490 distinct states found, 5089 states left on queue.
+  TP_neg_resign_only | 违反 TipRecoverable | 12937 states generated, 3415 distinct states found, 2210 states left on queue.
+  TP_disk | 成立 | 21531349 states generated, 2336265 distinct states found, 0 states left on queue.
+  TP_resign | 成立 | 66420783 states generated, 6378917 distinct states found, 0 states left on queue.
+  TP_live | 成立 | 18910772 states generated, 2014375 distinct states found, 0 states left on queue.
+  TP_ok | 成立 | 431837606 states generated, 35838017 distinct states found, 0 states left on queue.
+  BE_edge32 | 违反 EFrozen | 909 states generated, 484 distinct states found, 26 states left on queue.
+  BE_neg_B1_ban | 违反 EFrozen | 9 states generated, 9 distinct states found, 1 states left on queue.
+  BE_neg_B1_now | 违反 EFrozen | 9 states generated, 9 distinct states found, 1 states left on queue.
+  BE_neg_rev5 | 违反 EFrozen | 27 states generated, 19 distinct states found, 2 states left on queue.
+  BE_ok32 | 成立 | 2252 states generated, 1160 distinct states found, 0 states left on queue.
+
+没有建模：盖章组按高度另抽、盘损坏的概率、丢锁恢复、长停之后的恢复、多分片、字节。席位分布与停链率来自仿真。

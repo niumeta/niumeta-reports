@@ -1,0 +1,15 @@
+# C1-11_neg_no_D2_window_precondition  (run D10n_11_nod2w_foundation; module CoreV10D1Auth.tla)
+# negative control of C.1 #11: v10 without the precondition 'same-shard D2 window closed': a P-iii proposal is accepted while the D2 window is open (I-70 violated).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "dead", "xsel"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "d2cap" Coop = FALSE D2Cap = TRUE RPROP = 3 TMAX = 70 WithExit = FALSE
+# 289 states generated, 132 distinct states found, 22 states left on queue.
+Error: Invariant InvRecoverNoFoundation is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  recOpen=FALSE
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]  recOpen=TRUE

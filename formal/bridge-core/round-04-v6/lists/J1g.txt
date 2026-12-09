@@ -1,0 +1,1 @@
+J1qx_m_hon4 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE backdate=FALSE hon=4 honquick=TRUE inv=TypeOK,InvNoExit prop= stallmax=119

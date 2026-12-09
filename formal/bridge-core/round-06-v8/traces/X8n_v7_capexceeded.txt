@@ -1,0 +1,5 @@
+# run X8n_v7_cap; params: NSet = {231, 232} Mode = "v7" CMAX = 50
+0 nhat=231 C=0 pend=[amt |-> 0, d10 |-> 0, leaf |-> 0] cl=[amt |-> 0, d10 |-> 0, leaf |-> 0] capEx=FALSE
+1 nhat=232 C=49 pend=[amt |-> 0, d10 |-> 0, leaf |-> 0] cl=[amt |-> 0, d10 |-> 0, leaf |-> 0] capEx=FALSE
+2 nhat=231 C=49 pend=[amt |-> 10, d10 |-> 50, leaf |-> 1] cl=[amt |-> 0, d10 |-> 0, leaf |-> 0] capEx=FALSE
+3 nhat=231 C=49 pend=[amt |-> 0, d10 |-> 0, leaf |-> 0] cl=[amt |-> 0, d10 |-> 0, leaf |-> 0] capEx=TRUE

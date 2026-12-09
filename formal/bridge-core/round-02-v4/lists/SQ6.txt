@@ -1,0 +1,1 @@
+TMO=900 ./batch4.sh lists/G10_wdtail.txt 8 1500m

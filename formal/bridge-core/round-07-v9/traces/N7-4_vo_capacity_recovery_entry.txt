@@ -1,0 +1,13 @@
+# N7-4_vo_capacity_recovery_entry  (run C9_vo5_recover2; module CoreV9VetoCap.tla)
+# vo capacity lemma under recovery entry (P-iii on a chain that is not aged; the written record is OLDER than the head at execution: k* > act[0].k is checked at proposal only): an entry leaves vo with its stop still in effect
+# constants: Slots = 9 VoSlots = 5 MaxProofLag = 26 ReanchorAt = 47 VIM = 26 AgedIss = 47 VCM = 1 WithStops = TRUE WithVetoes = FALSE RecoverOn = TRUE RecLo = 23 RecHi = 25 RecNewer = FALSE
+# 1902 states generated, 1378 distinct states found, 927 states left on queue.
+Error: Invariant InvVo is violated.
+  1 Initial predicate  phase=0  cd=0  voMax=0  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>  voBad=FALSE 
+  2 Tick               phase=1  act=<<[a 1, su 0], [a 8, su 0], [a 15, su 0]>>
+  3 Stop               act=<<[a 1, su 0], [a 8, su 0], [a 15, su 7]>>
+  4 Tick               phase=2  act=<<[a 2, su 0], [a 9, su 0], [a 16, su 6]>>
+  5 Recover            cd=21  act=<<[a 23, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 2, su 0], [a 9, su 0], [a 16, su 6], [a -1, su 0], [a -1, su 0] >>
+  6 Rotate             act=<<[a 16, su 0], [a 23, su 0], [a -1, su 0]>>  vo=<< [a -1, su 0], [a 2, su 0], [a 9, su 0], [a 16, su 6], [a -1, su 0] >>
+  7 Rotate             act=<<[a 9, su 0], [a 16, su 0], [a 23, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a 2, su 0], [a 9, su 0], [a 16, su 6] >>
+  8 Rotate             voMax=6  act=<<[a 2, su 0], [a 9, su 0], [a 16, su 0]>>  vo=<< [a 23, su 0], [a -1, su 0], [a -1, su 0], [a 2, su 0], [a 9, su 0] >>  voBad=TRUE

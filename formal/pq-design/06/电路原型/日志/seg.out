@@ -1,0 +1,7 @@
+seg_hash1 honk_gates=13496 R1CS 29577 constraints, 52430 witnesses
+seg_hash2 honk_gates=65390 R1CS 53713 constraints, 100907 witnesses
+seg_map honk_gates=5589 R1CS 6818 constraints, 12931 witnesses
+seg_dec honk_gates=4237 R1CS 3887 constraints, 7067 witnesses
+seg_mul honk_gates=157670 R1CS 256988 constraints, 450687 witnesses
+seg_out1 honk_gates=22391 R1CS 56299 constraints, 97924 witnesses
+seg_out2 honk_gates=39361 R1CS 31659 constraints, 59851 witnesses

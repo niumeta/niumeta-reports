@@ -1,0 +1,11 @@
+SMALLQ DONE lists/SQ1.txt 16:11:50
+16:25 CPU cap from the coordinator: all running JVMs pinned with taskset (M02 -> cores 0-9, small queue -> cores 10-15); P_A10 stopped; later runs: workers summed <= 16, ParallelGCThreads=2
+SMALLQ DONE lists/SQ2b.txt 16:48:11
+16:58 M02 -> cores 0-12, small queue -> cores 13-15 until M02 ends
+17:17 M02 finished; queue B (10 workers, cores 0-9) + small queue (6 workers, cores 10-15)
+18:15 coordinator: cap lowered to <= 8 worker threads for all new runs; running L02 (10 workers) and K1n (6 workers) left to finish, pinned to 5 + 3 cores; WORKERCAP=4 while L02 runs; queue B stopped after L02 (L03 / A05 / B05b4 not started)
+SMALLQ DONE lists/SQ3.txt 18:26:29
+18:33 L02 ended; WORKERCAP=8 (single queue)
+SMALLQ DONE lists/SQ4.txt 18:40:39
+SMALLQ DONE lists/SQ5.txt 18:45:31
+SMALLQ DONE lists/SQ6.txt 18:53:48

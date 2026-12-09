@@ -1,0 +1,762 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 45 and seed -477828976684938872 with 2 workers on 8 cores with 1820MB heap and 1024MB offheap memory [pid: 829295] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v5/CoreV5Wd.tla
+Parsing file 〈模型目录〉/v5/runs/W_REMAIN_n129_a44_hs44_hold60/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v5/runs/W_REMAIN_n129_a44_hs44_hold60/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CoreV5Wd
+Starting... (2026-11-27 21:21:43)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 21:21:44.
+Error: Invariant InvHold is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ fd = 61
+/\ tailRem = 0
+/\ sa = 0
+/\ cond = FALSE
+/\ su = 0
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = FALSE
+/\ hin = 0
+
+State 2: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 0
+/\ tailRem = 0
+/\ sa = 1
+/\ cond = TRUE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 3: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 1
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 4: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 2
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 5: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 3
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 6: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 4
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 7: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 5
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 8: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 6
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 9: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 7
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 10: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 8
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 11: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 9
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 12: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 10
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 13: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 11
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 14: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 12
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 15: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 13
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 16: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 14
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 17: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 15
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 18: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 16
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 19: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 17
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 20: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 18
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 21: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 19
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 22: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 20
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 23: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 21
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 24: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 22
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 25: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 23
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 26: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 24
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 27: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 25
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 28: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 26
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 29: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 27
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 30: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 28
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 31: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 29
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 32: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 30
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 33: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 31
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 34: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 32
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 35: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 33
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 36: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 34
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 37: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 35
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 38: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 36
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 39: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 37
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 40: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 38
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 41: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 39
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 42: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 40
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 43: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 41
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 44: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 42
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 45: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 43
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 46: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 44
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 47: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 45
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 48: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 46
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 49: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 47
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 50: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 48
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 51: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 49
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 52: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 50
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 53: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 51
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 54: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 52
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 55: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 53
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 56: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 54
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 57: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 55
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 2
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 58: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 56
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 1
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 59: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 57
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 60: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 58
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 61: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 59
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 62: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 60
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 3
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+62019 states generated, 1316 distinct states found, 20 states left on queue.
+The depth of the complete state graph search is 62.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 6 and the 95th percentile is 3).
+Finished in 01s at (2026-11-27 21:21:45)
+exit=12 wall=2s

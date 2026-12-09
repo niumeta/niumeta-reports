@@ -1,0 +1,12 @@
+# C.2 #12  confirmLive voided under observeBlocked(): InvConfirmP;  negative control confblk=FALSE (v5 G-8 tail, v4 confirm rule)
+C12n_M_noblk ; check ; adv=s1:1 d1=h,M confblk=FALSE inv=TypeOK,InvConfirmP prop=
+C12_M ; check ; adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+C12_hmM ; check ; adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+C12_M_lazy ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch
+C12n_M_lazy_noblk ; check ; adv=s1:1 d1=h,M mut=LAZY_CONFIRM confblk=FALSE inv=TypeOK,InvConfirmP prop=
+C12_A_d1 ; check ; adv=s1:1 d1=h,A inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+C12_bribe_mM_b2 ; check ; budget=2 bribeto=m,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+# C.3 #17  G-8 (tail) : duty / stall, single chain, without and with cooperating rotation; negative control = v4 erase
+C17n_W5_v4erase ; check ; adv=s1:1 d1=h,M wdtail=FALSE confblk=FALSE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+C17_W5f ; check ; adv=s1:1 d1=h,M reclen=30 svcmax=3 inv=TypeOK,InvDuty,InvConfirmP prop= track=0
+C17_M_coop_stall ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

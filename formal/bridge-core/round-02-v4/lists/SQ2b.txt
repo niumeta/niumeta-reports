@@ -1,0 +1,48 @@
+LQ(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4LQ "$n" "$inv,TrackWait,TrackLive" "" "$@" >/dev/null; }
+K(){ echo "GateL = $1" "Anchor = $2" "GateQ = $3" "D49b = $4" "Adv = \"$5\"" "Flood = $6" "OutMax = $7" "EthOutMax = $8" "AllowServe = $9" "Sparse = TRUE" "ModeSet = ${MS:-{\}}" "LAbs = ${LA:-FALSE}"; }
+LL(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4L "$n" "$inv" "" "$@" >/dev/null; }
+FQ(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4FQ "$n" "$inv,TrackB" "" "$@" >/dev/null; }
+MS='{"censor"}' LQ Q1_L_D1_censor InvServe $(MS='{"censor"}' K TRUE TRUE FALSE FALSE D1 0 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q0_v3_D1_censor InvServe $(MS='{"censor"}' K FALSE TRUE FALSE FALSE D1 0 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q0_v3_D1_drip InvServe $(MS='{"serve", "halt"}' K FALSE TRUE FALSE FALSE D1 0 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q1_L_D1_drip InvServe $(MS='{"serve", "halt"}' LA=TRUE K TRUE TRUE FALSE FALSE D1 0 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q2_Q_D1 InvServe $(K FALSE TRUE TRUE TRUE D1 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q2_Q_D1_serve InvServe $(K FALSE TRUE TRUE TRUE D1 1 0 0 TRUE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q3_Q_D2 InvServe $(K FALSE TRUE TRUE TRUE D2 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q3_Q_noD49b_D2 InvServe $(K FALSE TRUE TRUE FALSE D2 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q3_Q_noD49b_D1 InvServe $(K FALSE TRUE TRUE FALSE D1 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q3_D49b_only_D1 InvServe $(K FALSE TRUE FALSE TRUE D1 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q4_hon_flood1 InvNoExit,InvFQ $(K TRUE TRUE TRUE TRUE none 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q4_hon_flood4 InvNoExit,InvFQ $(K TRUE TRUE TRUE TRUE none 4 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q4_hon_flood5_neg InvNoExit $(K TRUE TRUE TRUE TRUE none 5 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q4_hon_flood8_neg InvNoExit $(K TRUE TRUE TRUE TRUE none 8 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+for o in 55 56 57 58 61 62 63 64; do LQ Q5_hon_out${o}_LQ_flood1 InvNoExit $(K TRUE TRUE TRUE TRUE none 1 $o 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 61 62 63 64; do LQ Q5_hon_out${o}_LQ_flood0 InvNoExit $(K TRUE TRUE TRUE TRUE none 0 $o 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 61 62 63 64; do LQ Q5_hon_out${o}_L InvNoExit $(K TRUE TRUE FALSE FALSE none 0 $o 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 68 69 70; do LQ Q5_hon_out${o}_v3 InvNoExit $(K FALSE TRUE FALSE FALSE none 0 $o 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 60 62 64 66 68 70 72 76 80 84; do LQ Q6_hon_ethout${o}_flood1 InvNoExit $(K TRUE TRUE TRUE TRUE none 1 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 76 80 82 83 84 85; do LQ Q6_hon_ethout${o}_flood0 InvNoExit $(K TRUE TRUE TRUE TRUE none 0 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+LQ Q7_LQ_D1 InvServe $(LA=TRUE K TRUE TRUE TRUE TRUE D1 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+LQ Q7_LQ_D2 InvServe $(LA=TRUE K TRUE TRUE TRUE TRUE D2 1 0 0 FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"
+WD(){ n=$1; shift; ./gen.sh CoreV4Wd "$n" InvBrake,InvRelease "" "$@" >/dev/null; }
+WD W0_wd_FULL_a0_hs99 "A = 0" "HS = 99" 'Rule = "FULL"'
+WD W0_wd_FULL_a1_hs99 "A = 1" "HS = 99" 'Rule = "FULL"'
+WD W0_wd_FULL_a1_hs44 "A = 1" "HS = 44" 'Rule = "FULL"'
+WD W0_wd_FULL_a20_hs44 "A = 20" "HS = 44" 'Rule = "FULL"'
+WD W0_wd_FULL_a21_hs44 "A = 21" "HS = 44" 'Rule = "FULL"'
+WD W0_wd_FULL_a30_hs44 "A = 30" "HS = 44" 'Rule = "FULL"'
+WD W0_wd_ANY_a1_hs99 "A = 1" "HS = 99" 'Rule = "ANY"'
+WD W0_wd_REMAIN_a1_hs99 "A = 1" "HS = 99" 'Rule = "REMAIN"'
+WD W0_wd_REMAIN_a30_hs99 "A = 30" "HS = 99" 'Rule = "REMAIN"'
+WD W0_wd_REMAIN_a30_hs44 "A = 30" "HS = 44" 'Rule = "REMAIN"'
+g(){ n=$1; shift; ./gen.sh CoreV4VetoCap "$n" "$1" "" "Slots = $2" "VoSlots = $3" "MaxProofLag = $4" "ReanchorAt = $5" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = $6" "WithVetoes = $7" >/dev/null; }
+g C1_veto5_lag26_re48 InvCap 5 4 26 48 FALSE TRUE
+g C1_veto5_lag26_re47 InvCap 5 4 26 47 FALSE TRUE
+g C1_veto6_lag26_re47 InvCap 6 4 26 47 FALSE TRUE
+g C1_veto5_lag19_re47 InvCap 5 4 19 47 FALSE TRUE
+g C1_veto4_lag6_re48_neg InvCap 4 4 6 48 FALSE TRUE
+ln -sf ../CoreV3Latch.tla CoreV3Latch.tla
+OL(){ n=$1; shift; ./gen.sh CoreV3Latch "$n" InvFloor,InvHeadRange,InvRetired LatchWindow,LatchExit,LatchShardExit,LatchRetired "Shards = {\"s1\", \"s2\", \"s3\"}" "$@" >/dev/null; }
+OL H0_latch_v3model_none "Mut = {}"
+OL H0_latch_v3model_READD 'Mut = {"READD"}'
+OL H0_latch_v3model_NOLATCH_NONMONO 'Mut = {"NO_LATCH", "GUEST_NONMONO"}'

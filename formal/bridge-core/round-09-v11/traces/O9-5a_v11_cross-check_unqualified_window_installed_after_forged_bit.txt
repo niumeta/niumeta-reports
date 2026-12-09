@@ -1,0 +1,10 @@
+# O9-5a_v11_cross-check_unqualified_window_installed_after_forged_bit  (run Gr11o_forged_cleanG_allbad_s; module CoreV11Grad.tla)
+# CrossMode = v11, ForgePV: an unqualified window installed AFTER the forged graduation bit first appeared does not delay the flip (v9 form on all installed windows would)
+# constants: NSet = {9, 262} GradMode = "run" ForgePV = TRUE TrackBad = TRUE M = 4 K = 3 G = 4 SUNE = 9 BACK = 8 NH = 2 GateMut = "none" Elig = TRUE CrossMode = "v11" HaltOK = TRUE TMAX = 10
+# 3103915 states generated, 85753 distinct states found, 77586 states left on queue.
+Error: Invariant InvForgedFlipCleanG is violated.
+  1 Initial predicate  lz=-1  ghs=-1  weakFlip=FALSE  zbW={}  lastBad=-1  rI=<<0, 0, 0, 0>>  badW={}  et=0  pgb=-1  ht=0  tier=0  grad=FALSE
+  2 Next               lz=1  rI=<<0, 0, 0, 2>>  et=1  ht=1
+  3 Next               ghs=2  rI=<<0, 0, 2, 2>>  et=2  ht=2
+  4 Next               lastBad=3  rI=<<0, 2, 2, 0>>  badW={3}  et=3  ht=3
+  5 Next               weakFlip=TRUE  rI=<<2, 2, 0, 2>>  et=4  ht=4  tier=2

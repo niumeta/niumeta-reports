@@ -1,0 +1,33 @@
+# R9-H1_forged_small_records_working_stays_129  (run D9x_H1_forged_small_mono; module CoreV9D1Auth.tla)
+# R9-H1 with a Working set that never shrinks
+# constants: RegBug = FALSE REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE FN = {10} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 7195 states generated, 3242 distinct states found, 329 states left on queue.
+Error: Invariant InvRecoverReachNoCell is violated.
+  1 Initial predicate  mh=[k 0, n 10, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  rslot=NONE  t0=-1  fh=[k 0, n 10, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  blkR=FALSE  grad=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               mh=[k 1, n 10, boot 1, snap 7]  now=9  fh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  w=129  wendAt=14  t0=14  head=[k 2, n 129, boot 0, snap 14] 
+ 16 RotateForged       act0=[k 2, n 10, f TRUE, boot 1, snap 14]
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 Tick               mh=[k 2, n 129, boot 0, snap 14]  now=16  fh=[k 2, n 129, boot 0, snap 14]
+ 19 Tick               now=17  blkK=TRUE
+      ... 3 step(s) in which only time passes (now -> 20)
+ 23 Tick               now=21  head=[k 3, n 129, boot 0, snap 21] 
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               mh=[k 3, n 129, boot 0, snap 21]  now=23  fh=[k 3, n 129, boot 0, snap 21]
+ 26 ProposeRec         rslot=[ kind "rec", ready 44, rec [k 3, n 129, boot 0, snap 21], self TRUE, d2 TRUE ]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 31 Tick               now=28  head=[k 4, n 129, boot 0, snap 28] 
+ 32 RotateForged       act0=[k 4, n 10, f TRUE, boot 1, snap 28]
+      ... 1 step(s) in which only time passes (now -> 29)
+ 34 Tick               mh=[k 4, n 129, boot 0, snap 28]  now=30  fh=[k 4, n 129, boot 0, snap 28]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 39 Tick               now=35  head=[k 5, n 129, boot 0, snap 35] 
+      ... 1 step(s) in which only time passes (now -> 36)
+ 41 Tick               mh=[k 5, n 129, boot 0, snap 35]  now=37  fh=[k 5, n 129, boot 0, snap 35]
+ 42 RotateForged       act0=[k 5, n 10, f TRUE, boot 1, snap 35]
+      ... 2 step(s) in which only time passes (now -> 39)
+ 45 Tick               now=40  head=[k 5, n 129, boot 0, snap 35]

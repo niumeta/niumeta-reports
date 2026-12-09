@@ -15,6 +15,7 @@ by the project itself. The node source code is still private; the parts in [`rep
 - [Throughput](THROUGHPUT.md): what we measure, and why stability comes first
 - [Fair questions](FAQ.md): audit, source code, decentralisation, and what would prove us wrong
 - [Evidence](evidence/README.md): every block of every run, drill results, memory data, fingerprints of the raw files
+- [Formal models](formal/README.md): bridge rules checked in 14 rounds, post-quantum and supervision designs
 - [Root-cause analyses](rca/README.md): 20 original internal investigations
 - [Known limitations](LIMITATIONS.md)
 

@@ -1,0 +1,11 @@
+# CoreV4.tla with every v4 switch set back to the v3 text ("v3"): must reproduce ../results.log
+G0_A03_v3 ; check ; v3 adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G0_S06_v3 ; check ; v3 simode=window adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G0_S06f_v3 ; check ; v3 simode=window adv=s1:1 d1=h,m obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+G0_N07_v3 ; check ; v3 adv=s1:1 d1=h,M mut=LAZY_CONFIRM inv=TypeOK,InvConfirm prop=
+G0_N07c_v3 ; check ; v3 adv=s1:1 d1=h,M mut=LAZY_CONFIRM confhi=5 inv=TypeOK,InvConfirm prop=
+G0_M05_v3 ; check ; v3 shards=3 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G0_M06_v3 ; check ; v3 shards=3 adv=s1:1 d1=h,M alive3recap=14 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G0_S01_v3 ; check ; v3 simode=forever inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G0_R01_v3 ; check ; v3 relay=TRUE inv=TypeOK,InvNoExit prop=
+G0_B05n_v3 ; check ; v3 shards=3 budget=2 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvNoExit prop=

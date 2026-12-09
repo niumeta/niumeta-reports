@@ -1,0 +1,4 @@
+# Q7o_breach_dep_loss: forged payouts lower C = TN - PN - burned, the deposit quota reopens, the new deposits are paid out too (unit 1 M USDC)
+0 nR=<<20, 20, 20>> C=0 cl=0 fcl=0 r=1 dw=1 br=FALSE b0=0 loss=0
+1 nR=<<20, 20, 20>> C=10 cl=0 fcl=0 r=1 dw=2 br=TRUE b0=0 loss=0
+2 nR=<<20, 20, 20>> C=9 cl=0 fcl=3 r=1 dw=1 br=TRUE b0=0 loss=1

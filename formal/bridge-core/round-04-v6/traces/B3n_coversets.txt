@@ -1,0 +1,3 @@
+0 pv=1 sTyp="ok"  sAge=1 stall=0 out=0 lastOut=0 swapped=FALSE aliveAge=0 q=<<>>
+1 pv=2 sTyp="ok"  sAge=2 stall=1 out=0 lastOut=0 swapped=FALSE aliveAge=1 q=<< [ hage |-> 1,      fo |-> TRUE,      real |-> TRUE,      acc |-> 1,      bage |-> 2,      tage |-> 2,      mage |-> 2,      ck |-> TRUE,      wit |-> FALSE,      nx |-> "adv",      tb |-> FALSE ] >>
+2 pv=2 sTyp="adv" sAge=2 stall=0 out=0 lastOut=0 swapped=FALSE aliveAge=1 q=<< [ hage |-> 1,      fo |-> FALSE,      real |-> TRUE,      acc |-> 1,      bage |-> 2,      tage |-> 3,      mage |-> 3,      ck |-> TRUE,      wit |-> TRUE,      nx |-> "ok",      tb |-> FALSE ] >>

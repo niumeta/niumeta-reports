@@ -1,0 +1,34 @@
+# C1-6_D2-5_v14_void_unreachable_latest_general_epoch_of_an_aged_chain_age_35_to_58  (run B16n_void5_gen_latest; module CoreV16BKey.tla)
+# CoreV16BKey, BrakeOn, n = 5, stops up to age 51 (latest epoch of an aged chain): InvVoidReach violated
+# constants: WS = {} WU = 35 TVOID = 3 DRIFTP = 0 TSTOP = 2 NoSelect = TRUE CAPN = 2 ASM = 51 BRATEP = 10 RK = {} DELTA = 0 STTL = 7 Seats = {s1, s2, s3, s4, s5} DELTAP = 0 LiMode = "last" ED = {} DRIFT = 0 StartMode = "lastd1" AdvOn = TRUE BG = 35 BB = 53 TLOCK = 21 TP = 2 BrakeOn = TRUE HOFF = 0 WMode = "max" U14 = 14 WEND = 999 EXITD = 35 TACT = 4 ApxOn = TRUE WKS = {0} Oblige = FALSE D1S = {s1, s2, s3, s4, s5} EVH = 33 EVD = {} ALIVE2 = 14 EvMode = "bound" MAXAGE = 26 Pure = TRUE EPOCH = 7 XD = {15, 20, 21} STOPMAX = 51 KeyMode = "id" EbmrMode = "bound" HonSwap = FALSE Sticky = TRUE BindMode = "and" CX = {} CUTS = {16} MultiMode = "single" TMAX = 72 BRATE = 10
+# 179408 states generated, 102450 distinct states found, 5327 states left on queue.
+Error: Invariant InvVoidReach is violated.
+  1 Initial predicate  xr=(s1 :> -1 @@ s2 :> -1 @@ s3 :> -1 @@ s4 :> -1 @@ s5 :> -1)  vgap=0  li=(s1 :> 0 @@ s2 :> 0 @@ s3 :> 0 @@ s4 :> 0 @@ s5 :> 0)  cut=FALSE  liveAt=0  ageSig=-1  evd=(s1 :> FALSE @@ s2 :> FALSE @@ s3 :> FALSE @@ s4 :> FALSE @@ s5 :> FALSE)  rotAdv=FALSE  now=0  e0=0  pend=-1  ros={s1, s2, s3, s4, s5}  aliveAt=0  exitAtExec=FALSE  s0=0  ev=(s1 :> FALSE @@ s2 :> FALSE @@ s3 :> FALSE @@ s4 :> FALSE @@ s5 :> FALSE)  rk=(s1 :> -1 @@ s2 :> -1 @@ s3 :> -1 @@ s4 :> -1 @@ s5 :> -1)  boot=(s1 :> FALSE @@ s2 :> FALSE @@ s3 :> FALSE @@ s4 :> FALSE @@ s5 :> FALSE)  hsw=-1  a0s=FALSE  lsm=(s1 :> FALSE @@ s2 :> FALSE @@ s3 :> FALSE @@ s4 :> FALSE @@ s5 :> FALSE)  sold={}  stopAt=-1  he=0  hs=FALSE  hros={s1, s2, s3, s4, s5}  hotAdv=FALSE  wk=0  hexec=FALSE 
+  2 Tick               liveAt=1  now=1
+  3 Tick               liveAt=2  now=2
+  4 Tick               liveAt=3  now=3
+  5 Tick               liveAt=4  now=4
+  6 Tick               liveAt=5  now=5
+  7 Tick               liveAt=6  now=6
+  8 Tick               li=(s1 :> 7 @@ s2 :> 7 @@ s3 :> 7 @@ s4 :> 7 @@ s5 :> 7)  liveAt=7  now=7  e0=7  aliveAt=13  s0=7  he=7
+  9 Tick               liveAt=8  now=8
+ 10 Tick               liveAt=9  now=9
+ 11 Tick               liveAt=10  now=10
+ 12 Tick               liveAt=11  now=11
+ 13 Tick               liveAt=12  now=12
+ 14 Tick               liveAt=13  now=13
+ 15 Tick               li=(s1 :> 14 @@ s2 :> 14 @@ s3 :> 14 @@ s4 :> 14 @@ s5 :> 14)  liveAt=14  now=14  e0=14  aliveAt=20  s0=14  he=14
+ 16 Tick               liveAt=15  now=15
+ 17 Tick               cut=TRUE  now=16
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 ExitReq            xr=(s1 :> 20 @@ s2 :> -1 @@ s3 :> -1 @@ s4 :> -1 @@ s5 :> -1)
+ 23 Tick               li=(s1 :> 14 @@ s2 :> 21 @@ s3 :> 21 @@ s4 :> 21 @@ s5 :> 21)  now=21  aliveAt=27  he=21  hros={s2, s3, s4, s5}
+      ... 6 step(s) in which only time passes (now -> 27)
+ 30 Tick               li=(s1 :> 14 @@ s2 :> 28 @@ s3 :> 28 @@ s4 :> 28 @@ s5 :> 28)  now=28  aliveAt=34  he=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 37 Tick               li=(s1 :> 14 @@ s2 :> 35 @@ s3 :> 35 @@ s4 :> 35 @@ s5 :> 35)  now=35  he=35
+      ... 6 step(s) in which only time passes (now -> 41)
+ 44 Tick               li=(s1 :> 14 @@ s2 :> 42 @@ s3 :> 42 @@ s4 :> 42 @@ s5 :> 42)  now=42  he=42
+      ... 6 step(s) in which only time passes (now -> 48)
+ 51 Tick               li=(s1 :> 14 @@ s2 :> 49 @@ s3 :> 49 @@ s4 :> 49 @@ s5 :> 49)  now=49  he=49
+ 52 StopAdv            stopAt=49  hexec=FALSE

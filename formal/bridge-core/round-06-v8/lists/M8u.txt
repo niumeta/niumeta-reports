@@ -1,0 +1,4 @@
+G4_W1w_M_coop_nowd ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE selfwd=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+G2_E1x_ms3_A_halt_shardexit_reach ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvNoShardExit prop=
+G2_E1n_ms3_A_halt_alive2global ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE alive2=global inv=TypeOK,InvShardStall prop=
+L03_live_L21_free ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=40 stallmax=40 inv=TypeOK prop=LiveService spec=FairSpec track=0 trackrec=FALSE

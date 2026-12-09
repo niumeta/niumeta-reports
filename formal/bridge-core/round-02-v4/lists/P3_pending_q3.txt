@@ -1,0 +1,1 @@
+P_A10_MH_halt ; check ; adv=s1:1 d1=h,M halt=s1 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

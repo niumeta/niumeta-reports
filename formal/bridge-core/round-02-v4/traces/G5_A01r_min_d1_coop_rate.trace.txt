@@ -1,0 +1,81 @@
+# Error: Invariant InvRate is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 78 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:m1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=2 cold=0 streak=0 hot=e stall=0
+day   9 ph2 | s1.D1:m2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=3 cold=0 streak=0 hot=e stall=0
+day  10 ph3 | s1.D1:m3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=4 cold=0 streak=0 hot=e stall=0
+day  11 ph4 | s1.D1:m4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=5 cold=0 streak=0 hot=e stall=0
+day  12 ph5 | s1.D1:m5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=6 cold=0 streak=0 hot=e stall=0
+day  13 ph6 | s1.D1:m6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=7 cold=0 streak=0 hot=e stall=0
+day  14 ph0 | s1.D1:m7[stop 6d,since 1] h14 h21 | s1.D2:h7 h14 h21 | live=2 alive=8 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  15 ph1 | s1.D1:m1 m8(ban) h15 | s1.D2:h1 h8 h15 | live=1 alive=9 cold=0 streak=0 hot=e stall=0
+day  16 ph2 | s1.D1:m2 m9(ban) h16 | s1.D2:h2 h9 h16 | live=1 alive=10 cold=0 streak=0 hot=e stall=0
+day  17 ph3 | s1.D1:m3 m10(ban) h17 | s1.D2:h3 h10 h17 | live=1 alive=11 cold=0 streak=0 hot=e stall=0
+day  18 ph4 | s1.D1:m4 m11(ban) h18 | s1.D2:h4 h11 h18 | live=1 alive=12 cold=0 streak=0 hot=e stall=0
+day  19 ph5 | s1.D1:m5 m12(ban) h19 | s1.D2:h5 h12 h19 | live=1 alive=13 cold=0 streak=0 hot=e stall=0
+day  20 ph6 | s1.D1:m6 m13(ban) h20 | s1.D2:h6 h13 h20 | live=1 alive=14 cold=0 streak=0 hot=e stall=0
+day  21 ph0 | s1.D1:m7[stop 6d,since 1] m14(ban) h21 | s1.D2:h7 h14 h21 | live=2 alive=15 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  22 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=16 cold=0 streak=0 hot=e stall=0
+day  23 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=1 alive=17 cold=0 streak=0 hot=e stall=0
+day  24 ph3 | s1.D1:m3[stop 6d,since 1] m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=2 alive=18 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  25 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=19 cold=0 streak=0 hot=e stall=0
+day  26 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=20 cold=0 streak=0 hot=e stall=0
+day  27 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=21 cold=0 streak=0 hot=e stall=0
+day  28 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=22 cold=0 streak=0 hot=e stall=0
+day  29 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=23 cold=0 streak=0 hot=e stall=0
+day  30 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=1 alive=24 cold=0 streak=0 hot=e stall=0
+day  31 ph3 | s1.D1:m3 m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=1 alive=25 cold=0 streak=0 hot=e stall=0
+day  32 ph4 | s1.D1:m4 m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=26 cold=0 streak=0 hot=e stall=0
+day  33 ph5 | s1.D1:m5 m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=27 cold=0 streak=0 hot=e stall=0
+day  34 ph6 | s1.D1:m6 m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=28 cold=0 streak=0 hot=e stall=0
+day  35 ph0 | s1.D1:m7[stop 6d,since 1] m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=2 alive=29 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  36 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=30 cold=0 streak=0 hot=e stall=0
+day  37 ph2 | s1.D1:m2[stop 6d,since 1] m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=2 alive=31 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  38 ph3 | s1.D1:m3(ban) m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=1 alive=32 cold=0 streak=0 hot=e stall=0
+day  39 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=33 cold=0 streak=0 hot=e stall=0
+day  40 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=34 cold=0 streak=0 hot=e stall=0
+day  41 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  42 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  43 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  44 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  45 ph3 | s1.D1:m3[stop 6d,since 1] m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=2 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  46 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  47 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  48 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  49 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  50 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  51 ph2 | s1.D1:m2[stop 6d,since 1] m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=2 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  52 ph3 | s1.D1:m3(ban) m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  53 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  54 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  55 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  56 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  57 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  58 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  59 ph3 | s1.D1:m3 m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  60 ph4 | s1.D1:m4 m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  61 ph5 | s1.D1:m5 m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  62 ph6 | s1.D1:m6[stop 6d,since 1] m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=2 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  63 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  64 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  65 ph2 | s1.D1:m2[stop 6d,since 1] m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=2 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  66 ph3 | s1.D1:m3(ban) m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  67 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  68 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  69 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  70 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  71 ph1 | s1.D1:m1 m8(ban) m15(ban) | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  72 ph2 | s1.D1:m2 m9(ban) m16(ban) | s1.D2:h2 h9 h16 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  73 ph3 | s1.D1:m3[stop 6d,since 1] m10(ban) m17(ban) | s1.D2:h3 h10 h17 | live=2 alive=35 prov(ptAge=1,at=1) cold=0 streak=0 hot=e stall=1
+day  74 ph4 | s1.D1:m4(ban) m11(ban) m18(ban) | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  75 ph5 | s1.D1:m5(ban) m12(ban) m19(ban) | s1.D2:h5 h12 h19 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  76 ph6 | s1.D1:m6(ban) m13(ban) m20(ban) | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=0
+day  77 ph0 | s1.D1:m7(ban) m14(ban) m21(ban) | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=0

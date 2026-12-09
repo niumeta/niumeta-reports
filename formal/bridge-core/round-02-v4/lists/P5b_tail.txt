@@ -1,0 +1,1 @@
+P_B05_ad3_M_b4 ; check ; shards=3 budget=4 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

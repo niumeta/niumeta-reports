@@ -1,0 +1,3 @@
+# run R8n_v7key_veto (Error: Invariant InvVetoReach is violated.); params: Hc = {c1, c2} Ho = {o1} Hn = {n1} Ad = {a1, a2} T_STOP = 2 MAJ = 3 BindRoot = TRUE KeyRoot = FALSE MaxFlip = 2
+0 cell=[k |-> "voided"]  vblk=FALSE
+1 cell=[k |-> "voided"] vblk=TRUE

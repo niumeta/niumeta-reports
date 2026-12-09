@@ -1,0 +1,4 @@
+# reduction "noalive": coopalive=FALSE gives the same stall / liveAge maxima as coopalive=TRUE (R0_A01c_m: maxstall 4, maxlive 2, 25459 states)
+RA_A01c_m_noalive ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+RA_A01c_hm_noalive ; check ; adv=s1:1 d1=h,m cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+RA_A01c_m_alive_live10 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10,InvNoExit prop=ExitLatch stallmax=20

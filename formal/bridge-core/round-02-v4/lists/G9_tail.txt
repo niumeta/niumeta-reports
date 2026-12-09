@@ -1,0 +1,2 @@
+G4_W2_M_WD_NOBAN ; check ; adv=s1:1 d1=h,M mut=WD_NOBAN stallcap=61 stallmax=60 inv=TypeOK,InvStall prop=
+G4_W5w_M_nocoop_duty_nowd ; check ; adv=s1:1 d1=h,M selfwd=FALSE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0

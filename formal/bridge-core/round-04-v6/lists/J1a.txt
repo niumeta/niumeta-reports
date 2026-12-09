@@ -1,0 +1,7 @@
+# C.1 #1  J-1 in the main model: honest stop + same-epoch attacker join + unilateral renewal.  Single chain, adversary may only install m epochs.
+J1n_m_hon1_REMAIN ; check ; adv=s1:1 d1=h,m hon=1 wdrule=REMAIN inv=TypeOK,InvNoExit prop= stallmax=119
+J1n_m_hon1_REMAIN_hold ; check ; adv=s1:1 d1=h,m hon=1 wdrule=REMAIN inv=TypeOK,InvHold prop= stallmax=119
+J1_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20
+J1_m_hon2 ; check ; adv=s1:1 d1=h,m hon=2 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=30
+J1_m_hon0 ; check ; adv=s1:1 d1=h,m hon=0 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20
+J1_h_hon1 ; check ; hon=1 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20

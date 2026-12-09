@@ -1,0 +1,653 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 47 and seed 9049516950087898240 with 6 workers on 96 cores with 1437MB heap and 1024MB offheap memory [pid: 1981824] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4VetoCap.tla
+Parsing file 〈模型目录〉/v4/runs/C2_vo4_lag26_re48/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/C2_vo4_lag26_re48/jtmp/Sequences.tla
+Parsing file 〈模型目录〉/v4/runs/C2_vo4_lag26_re48/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v4/runs/C2_vo4_lag26_re48/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CoreV4VetoCap
+Starting... (2026-11-27 15:39:10)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 15:39:10.
+Progress(45) at 2026-11-27 15:39:13: 1,792,545 states generated (1,792,545 s/min), 502,247 distinct states found (502,247 ds/min), 21,716 states left on queue.
+Error: Invariant InvVo is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 0, su |-> 0], [a |-> 7, su |-> 0], [a |-> 14, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 2: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 1, su |-> 0], [a |-> 8, su |-> 0], [a |-> 15, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 3: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 2, su |-> 0], [a |-> 9, su |-> 0], [a |-> 16, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 4: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 3, su |-> 0], [a |-> 10, su |-> 0], [a |-> 17, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 5: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 4, su |-> 0], [a |-> 11, su |-> 0], [a |-> 18, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 6: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 5, su |-> 0], [a |-> 12, su |-> 0], [a |-> 19, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 7: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 6, su |-> 0], [a |-> 13, su |-> 0], [a |-> 20, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 8: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 7, su |-> 0], [a |-> 14, su |-> 0], [a |-> 21, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 9: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 8, su |-> 0], [a |-> 15, su |-> 0], [a |-> 22, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 10: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 9, su |-> 0], [a |-> 16, su |-> 0], [a |-> 23, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 11: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 10, su |-> 0], [a |-> 17, su |-> 0], [a |-> 24, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 12: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 11, su |-> 0], [a |-> 18, su |-> 0], [a |-> 25, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 13: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 12, su |-> 0], [a |-> 19, su |-> 0], [a |-> 26, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 14: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 13, su |-> 0], [a |-> 20, su |-> 0], [a |-> 27, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 15: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 14, su |-> 0], [a |-> 21, su |-> 0], [a |-> 28, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 16: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 15, su |-> 0], [a |-> 22, su |-> 0], [a |-> 29, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 17: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 16, su |-> 0], [a |-> 23, su |-> 0], [a |-> 30, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 18: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 17, su |-> 0], [a |-> 24, su |-> 0], [a |-> 31, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 19: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 18, su |-> 0], [a |-> 25, su |-> 0], [a |-> 32, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 20: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 19, su |-> 0], [a |-> 26, su |-> 0], [a |-> 33, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 21: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 20, su |-> 0], [a |-> 27, su |-> 0], [a |-> 34, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 22: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 21, su |-> 0], [a |-> 28, su |-> 0], [a |-> 35, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 23: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 22, su |-> 0], [a |-> 29, su |-> 0], [a |-> 36, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 24: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 23, su |-> 0], [a |-> 30, su |-> 0], [a |-> 37, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 25: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 24, su |-> 0], [a |-> 31, su |-> 0], [a |-> 38, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 26: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 25, su |-> 0], [a |-> 32, su |-> 0], [a |-> 39, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 27: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 26, su |-> 0], [a |-> 33, su |-> 0], [a |-> 40, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 28: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 27, su |-> 0], [a |-> 34, su |-> 0], [a |-> 41, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 29: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 28, su |-> 0], [a |-> 35, su |-> 0], [a |-> 42, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 30: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 29, su |-> 0], [a |-> 36, su |-> 0], [a |-> 43, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 31: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 30, su |-> 0], [a |-> 37, su |-> 0], [a |-> 44, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 32: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 31, su |-> 0], [a |-> 38, su |-> 0], [a |-> 45, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 33: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 32, su |-> 0], [a |-> 39, su |-> 0], [a |-> 46, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 34: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 33, su |-> 0], [a |-> 40, su |-> 0], [a |-> 47, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 35: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 34, su |-> 0], [a |-> 41, su |-> 0], [a |-> 48, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 36: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 35, su |-> 0], [a |-> 42, su |-> 0], [a |-> 49, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 37: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 36, su |-> 0], [a |-> 43, su |-> 0], [a |-> 50, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 38: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 37, su |-> 0], [a |-> 44, su |-> 0], [a |-> 51, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 39: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 38, su |-> 0], [a |-> 45, su |-> 0], [a |-> 52, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 40: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 39, su |-> 0], [a |-> 46, su |-> 0], [a |-> 53, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 41: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 40, su |-> 0], [a |-> 47, su |-> 0], [a |-> 54, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 42: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 41, su |-> 0], [a |-> 48, su |-> 0], [a |-> 55, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 43: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 42, su |-> 0], [a |-> 49, su |-> 0], [a |-> 56, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 44: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 43, su |-> 0], [a |-> 50, su |-> 0], [a |-> 57, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 45: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 44, su |-> 0], [a |-> 51, su |-> 0], [a |-> 58, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 46: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 45, su |-> 0], [a |-> 52, su |-> 0], [a |-> 59, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 47: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 46, su |-> 0], [a |-> 53, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 48: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 47, su |-> 0], [a |-> 54, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 49: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 48, su |-> 0], [a |-> 55, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 50: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 49, su |-> 0], [a |-> 56, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 51: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 50, su |-> 0], [a |-> 57, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 52: <Stop line 86, col 25 to line 88, col 64 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 50, su |-> 7], [a |-> 57, su |-> 0], [a |-> 60, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 53: <Reanchor line 71, col 13 to line 75, col 41 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 22, su |-> 0], [a |-> -1, su |-> 0], [a |-> -1, su |-> 0]>>
+/\ vo = << [a |-> 50, su |-> 7],
+   [a |-> 57, su |-> 0],
+   [a |-> 60, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+State 54: <Rotate line 65, col 11 to line 69, col 39 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 15, su |-> 0], [a |-> 22, su |-> 0], [a |-> -1, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> 50, su |-> 7],
+   [a |-> 57, su |-> 0],
+   [a |-> 60, su |-> 0] >>
+
+State 55: <Rotate line 65, col 11 to line 69, col 39 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 8, su |-> 0], [a |-> 15, su |-> 0], [a |-> 22, su |-> 0]>>
+/\ vo = << [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 50, su |-> 7],
+   [a |-> 57, su |-> 0] >>
+
+State 56: <Rotate line 65, col 11 to line 69, col 39 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 1
+/\ voBad = FALSE
+/\ act = <<[a |-> 1, su |-> 0], [a |-> 8, su |-> 0], [a |-> 15, su |-> 0]>>
+/\ vo = << [a |-> 22, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 50, su |-> 7] >>
+
+State 57: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 2
+/\ voBad = FALSE
+/\ act = <<[a |-> 2, su |-> 0], [a |-> 9, su |-> 0], [a |-> 16, su |-> 0]>>
+/\ vo = << [a |-> 23, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 51, su |-> 6] >>
+
+State 58: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 3
+/\ voBad = FALSE
+/\ act = <<[a |-> 3, su |-> 0], [a |-> 10, su |-> 0], [a |-> 17, su |-> 0]>>
+/\ vo = << [a |-> 24, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 52, su |-> 5] >>
+
+State 59: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 4
+/\ voBad = FALSE
+/\ act = <<[a |-> 4, su |-> 0], [a |-> 11, su |-> 0], [a |-> 18, su |-> 0]>>
+/\ vo = << [a |-> 25, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 53, su |-> 4] >>
+
+State 60: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 5
+/\ voBad = FALSE
+/\ act = <<[a |-> 5, su |-> 0], [a |-> 12, su |-> 0], [a |-> 19, su |-> 0]>>
+/\ vo = << [a |-> 26, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 54, su |-> 3] >>
+
+State 61: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 6
+/\ voBad = FALSE
+/\ act = <<[a |-> 6, su |-> 0], [a |-> 13, su |-> 0], [a |-> 20, su |-> 0]>>
+/\ vo = << [a |-> 27, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 55, su |-> 2] >>
+
+State 62: <Tick line 92, col 9 to line 96, col 26 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = FALSE
+/\ act = <<[a |-> 7, su |-> 0], [a |-> 14, su |-> 0], [a |-> 21, su |-> 0]>>
+/\ vo = << [a |-> 28, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> 56, su |-> 1] >>
+
+State 63: <Rotate line 65, col 11 to line 69, col 39 of module CoreV4VetoCap>
+/\ cells = {}
+/\ phase = 0
+/\ voBad = TRUE
+/\ act = <<[a |-> 0, su |-> 0], [a |-> 7, su |-> 0], [a |-> 14, su |-> 0]>>
+/\ vo = << [a |-> 21, su |-> 0],
+   [a |-> 28, su |-> 0],
+   [a |-> -1, su |-> 0],
+   [a |-> -1, su |-> 0] >>
+
+4012200 states generated, 1143280 distinct states found, 69224 states left on queue.
+The depth of the complete state graph search is 63.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 5 and the 95th percentile is 3).
+Finished in 06s at (2026-11-27 15:39:16)
+exit=12 wall=7s

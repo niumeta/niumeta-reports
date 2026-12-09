@@ -1,0 +1,30 @@
+# C1-4_neg_without_e5_two_writable_records_in_the_fallback_branch  (run D13n_4_e5_26_pc1f; module CoreV13D1Auth.tla)
+# E5 = 26: PC1f violated (O10-2 again)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = TRUE Role = "D1" E5 = 26 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 HeldSig = "none" RegOut = 999 KeyDrop = FALSE SunH = 14 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" C13 = {} XSelf = "any" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V13 = {"nodisp", "fbfinal", "tsmono", "c14", "a51"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE TsBack = 0 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final"} AW = 26 ExitMay = FALSE XLAT = 0 OthCap = FALSE PSigX = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 D2NoX = FALSE TMAX = 84 LagX = 0 WithExit = FALSE
+# 87846 states generated, 29921 distinct states found, 5072 states left on queue.
+Error: Invariant PC1f is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, pgc FALSE ]  osdl=-1  osig=[k 0, n 0, boot 0, snap 0]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+ 11 Next               act0=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 19 Next               rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], pgc FALSE ]
+      ... 1 step(s) in which only time passes (now -> 17)
+ 21 Next               osdl=43  osig=[k 2, n 129, boot 0, snap 14]
+      ... 3 step(s) in which only time passes (now -> 20)
+ 25 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 27 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 32 Tick               head=[k 4, n 129, boot 0, snap 28]  w=129  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 34 Tick               fh=[k 4, n 129, boot 0, snap 28]  now=30
+      ... 4 step(s) in which only time passes (now -> 34)
+ 39 Tick               head=[k 5, n 10, boot 0, snap 35]  w=10  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 41 Tick               fh=[k 5, n 10, boot 0, snap 35]  now=37

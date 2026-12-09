@@ -1,0 +1,13 @@
+B01_ad1_m_b1 ; check ; budget=1 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B01_ad1_m_b2 ; check ; budget=2 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B01_ad1_m_b3 ; check ; budget=3 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B01_ad1_m_b4 ; check ; budget=4 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B02_ad1_min_d1_m_b2 ; check ; adv=s1:1 d1=h,m budget=2 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B04_ad1_mM_b2 ; check ; budget=2 bribeto=m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B04_ad1_mM_b3 ; check ; budget=3 bribeto=m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B03_ad2_m_b2 ; check ; shards=2 budget=2 bribeto=m sym=s1,s2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B03_ad2_m_b3 ; check ; shards=2 budget=3 bribeto=m sym=s1,s2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B05_ad3_M_b2_text ; check ; shards=3 budget=2 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B05_ad3_M_b4_text ; check ; shards=3 budget=4 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B05_ad3_M_b4_recap14 ; check ; shards=3 budget=4 bribeto=M alive3recap=14 sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+B06_ad3_m_b3 ; check ; shards=3 budget=3 bribeto=m sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

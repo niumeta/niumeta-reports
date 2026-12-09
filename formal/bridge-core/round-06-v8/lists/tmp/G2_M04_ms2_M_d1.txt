@@ -1,0 +1,1 @@
+G2_M04_ms2_M_d1 ; check ;  shards=2 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54

@@ -1,0 +1,9 @@
+# C.3 #15  G-1 capacities (CoreV4VetoCap: every head rotates whenever it may = "cooperating rotation", catch-up, skipping;
+# the lemma is per chain, so multi-shard adds nothing).  v5: VETO_SLOTS = 6, VO_SLOTS = 5; negative controls 5 / 4.
+for lag in 26 6; do for re in 47 48; do
+WORKERS=4 ./gen5.sh CoreV4VetoCap C1_veto6_lag${lag}_re${re} InvCap "" "Slots = 6" "VoSlots = 5" "MaxProofLag = $lag" "ReanchorAt = $re" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = FALSE" "WithVetoes = TRUE"
+WORKERS=4 ./gen5.sh CoreV4VetoCap C2_vo5_lag${lag}_re${re} InvVo "" "Slots = 9" "VoSlots = 5" "MaxProofLag = $lag" "ReanchorAt = $re" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = TRUE" "WithVetoes = FALSE"
+done; done
+WORKERS=4 ./gen5.sh CoreV4VetoCap C1n_veto5_lag26_re47 InvCap "" "Slots = 5" "VoSlots = 5" "MaxProofLag = 26" "ReanchorAt = 47" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = FALSE" "WithVetoes = TRUE"
+WORKERS=4 ./gen5.sh CoreV4VetoCap C2n_vo4_lag26_re48 InvVo "" "Slots = 9" "VoSlots = 4" "MaxProofLag = 26" "ReanchorAt = 48" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = TRUE" "WithVetoes = FALSE"
+WORKERS=4 ./gen5.sh CoreV4VetoCap C12_both_lag26_re47 InvCap,InvVo "" "Slots = 6" "VoSlots = 5" "MaxProofLag = 26" "ReanchorAt = 47" "VIM = 26" "AgedIss = 47" "VCM = 1" "WithStops = TRUE" "WithVetoes = TRUE"

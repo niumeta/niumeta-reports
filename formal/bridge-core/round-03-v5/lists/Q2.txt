@@ -1,0 +1,6 @@
+# boundary points missing in Q1, and a late witness (Delay 4 = T_PEND + one more window)
+for o in 53 54 55; do ./lq.sh Q5_out${o}_fl1_d2_nofence InvNoExit Delay=2 FenceN=0 Flood=1 OutMax=$o; done
+./lq.sh Q6_eth57_fl1_d2_fence InvNoDoom Delay=2 FenceN=56 Flood=1 EthOutMax=57
+for o in 58 59 60 61; do ./lq.sh Q5_out${o}_fl0_d4_nofence InvNoExit Delay=4 FenceN=0 Flood=0 OutMax=$o; done
+for o in 50 51 52 53; do ./lq.sh Q5_out${o}_fl1_d4_nofence InvNoExit Delay=4 FenceN=0 Flood=1 OutMax=$o; done
+for o in 48 49 50; do ./lq.sh Q5_out${o}_fl0_d4_fence InvNoExit,InvNoDoom Delay=4 FenceN=56 Flood=0 OutMax=$o; done

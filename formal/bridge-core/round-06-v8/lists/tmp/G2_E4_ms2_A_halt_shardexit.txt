@@ -1,0 +1,1 @@
+G2_E4_ms2_A_halt_shardexit ; check ;  shards=2 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall prop=ExitLatch stallmax=55

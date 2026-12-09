@@ -1,0 +1,1 @@
+G2_B05s4_ad4_M_b2_mix ; check ;  shards=4 budget=2 bribeto=M sym=s1,s2,s3,s4 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55 mixend=TRUE

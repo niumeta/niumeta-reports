@@ -1,0 +1,32 @@
+# N8-2_I-64_literal_fails_when_Working_falls_back_and_small_epoch_rotates_on  (run D10_1_forged_small_witok; module CoreV10D1Auth.tla)
+# v10 text, D2 window closed, witness chain intact, registry reads available.  Record k=2 (129) is final and proposed (P-iii, ready day 37); Working falls back; the small act[0] rotates WITH A FINAL PROOF to the later small record k=4 (CRV-NODE-12 tells a honest small epoch to do exactly that); at execution no final 129 record is newer than act[0] => nothing can be written; t0 + 25 d passes.  I-64 as written (no premise on Working after t0) fails; with the premise 'Working stays at 129 since t0' it holds (D10_1_stay*, D10_13_*).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 112 WithExit = FALSE
+# 11073 states generated, 4587 distinct states found, 545 states left on queue.
+Error: Invariant InvRecoverReach is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 3 step(s) in which only time passes (now -> 12)
+ 14 RotateHonest       act0=[k 1, n 10, boot 1, snap 7]
+      ... 1 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  now=14  t0=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 18 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 19 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 26 Tick               fh=[k 3, n 10, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 10, boot 0, snap 28]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 33 Tick               fh=[k 4, n 10, boot 0, snap 28]  now=30
+      ... 3 step(s) in which only time passes (now -> 33)
+ 37 RotateHonest       act0=[k 4, n 10, boot 0, snap 28]
+      ... 1 step(s) in which only time passes (now -> 34)
+ 39 Tick               head=[k 5, n 10, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 41 Tick               fh=[k 5, n 10, boot 0, snap 35]  now=37
+      ... 3 step(s) in which only time passes (now -> 40)

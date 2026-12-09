@@ -1,0 +1,36 @@
+# O9-3_after_voided_veto_no_signable_record_until_new_head_is_final  (run D11o_3_veto2_lat0_bound23; module CoreV11D1Auth.tla)
+# V11 = ALL, two voided vetoes: the 72 h after the second void end on the day a new head record is committed; the contract reads the previous (final) head, the honest D2 signs only its local head once final: 2 more days (t0 + 30 instead of 28)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = TRUE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 RegOut = 999 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 TS = "strict" XSelf = "latest" VLAT = 0 CMP = "le" EXITD = 35 VK = 2 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 98 WithExit = FALSE
+# 710294 states generated, 250980 distinct states found, 27280 states left on queue.
+Error: Invariant PB23 is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  lva=-1  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, pgc FALSE ]  t0=-1  vleft=2  vt=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14  t0=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 129, boot 0, snap 21]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               fh=[k 3, n 129, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 30 Tick               head=[k 4, n 129, boot 0, snap 28]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 32 Tick               fh=[k 4, n 129, boot 0, snap 28]  now=30
+      ... 4 step(s) in which only time passes (now -> 34)
+ 37 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 39 VetoRec            vleft=1  vt=36
+ 40 VoidVeto           lva=36  vt=-1
+ 41 Tick               fh=[k 5, n 129, boot 0, snap 35]  now=37
+      ... 2 step(s) in which only time passes (now -> 39)
+ 44 VetoRec            vleft=0  vt=39
+ 45 VoidVeto           lva=39  vt=-1
+      ... 2 step(s) in which only time passes (now -> 41)
+ 48 Tick               head=[k 6, n 129, boot 0, snap 42]  now=42
+      ... 1 step(s) in which only time passes (now -> 43)
+ 50 Tick               fh=[k 6, n 129, boot 0, snap 42]  now=44

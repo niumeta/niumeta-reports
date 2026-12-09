@@ -1,0 +1,53 @@
+# C2-14_rev_GrBond_unbonding_by_header_time_only_evidence_after_unlock  (run GB12n_timeonly_nofreeze; module CoreV12GrBond.tla)
+# reviewer mutation UnbClock time
+# constants: replay of round-9 GB11_unbond43_nofreeze on CoreV12GrBond: UnbClock="time"
+# 17181013 states generated, 9796996 distinct states found, 584905 states left on queue.
+Error: Invariant InvUnbondG is violated.
+  1 Initial predicate  sOB=-1  oB=-1  unlocked=FALSE  oT=-1  bh=0  now=0  frozen=FALSE  exo="none"  ev=-1  sO=-1  tailBad=FALSE  sa=-1  slashed=FALSE  ht=0  honSlash=FALSE  evLate=FALSE  matBad=FALSE  xB=-1  halt=0  xT=-1 
+  2 Enter              oB=0  oT=0
+  3 ExitReq            xB=0  xT=0 
+  4 Next               now=1  halt=1
+  5 Next               now=2  halt=2
+  6 Next               now=3  halt=3
+  7 Next               now=4  halt=4
+  8 Next               now=5  halt=5
+  9 Next               now=6  halt=6
+ 10 Next               now=7  halt=7
+ 11 Next               now=8  halt=8
+ 12 Next               now=9  halt=9
+ 13 Next               now=10  halt=10
+ 14 Next               bh=1  now=11  ht=11
+ 15 Next               bh=2  now=12  ht=12
+ 16 Next               bh=3  now=13  ht=13
+ 17 Next               bh=4  now=14  ht=14
+ 18 Next               bh=5  now=15  ht=15
+ 19 Next               bh=6  now=16  ht=16
+ 20 Next               bh=7  now=17  ht=17
+ 21 Next               bh=8  now=18  ht=18
+ 22 Next               bh=9  now=19  ht=19
+ 23 Next               bh=10  now=20  ht=20
+ 24 Next               bh=11  now=21  ht=21
+ 25 Next               bh=12  now=22  ht=22
+ 26 Next               bh=13  now=23  ht=23
+ 27 Next               bh=14  now=24  ht=24
+ 28 Next               bh=15  now=25  ht=25
+ 29 Next               bh=16  now=26  ht=26
+ 30 Next               bh=17  now=27  ht=27
+ 31 Next               bh=18  now=28  ht=28
+ 32 Sign               sOB=0  sO=0  sa=28
+ 33 Next               bh=19  now=29  ht=29
+ 34 Next               bh=20  now=30  ht=30
+ 35 Next               bh=21  now=31  ht=31
+ 36 Next               bh=22  now=32  ht=32
+ 37 Next               bh=23  now=33  ht=33
+ 38 Next               bh=24  now=34  ht=34
+ 39 Next               bh=25  now=35  ht=35
+ 40 Next               bh=26  now=36  ht=36
+ 41 Next               bh=27  now=37  ht=37
+ 42 Next               bh=28  now=38  ht=38
+ 43 Next               bh=29  now=39  ht=39
+ 44 Next               bh=30  now=40  ht=40
+ 45 Evidence           ev=40
+ 46 Next               bh=31  now=41  ht=41
+ 47 Next               bh=32  now=42  ht=42
+ 48 Next               unlocked=TRUE  bh=33  now=43  tailBad=TRUE  ht=43  xT=0

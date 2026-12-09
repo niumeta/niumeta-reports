@@ -1,0 +1,10 @@
+# C1-7_neg_P-ii_row_without_its_own_age_check_accepts_an_Aprime_approve  (run D12n_7_cos_noage; module CoreV12D1Auth.tla)
+# Mode pii_cos_noage
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 70 RegOut = 10 SunH = 70 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = TRUE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {"d2_final", "pii_cos_noage"} AW = 26 ExitMay = FALSE OthCap = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 77 LagX = 0 WithExit = FALSE
+# 91420 states generated, 7276 distinct states found, 1088 states left on queue.
+Error: Invariant InvPiiCosignAge is violated.
+  1 Initial predicate  cosDl=-1  act0=[k 0, n 10, boot 1, snap 0]  now=0  cosBad=FALSE
+      ... 23 step(s) in which only time passes (now -> 23)
+ 25 CosSign            cosDl=49
+      ... 4 step(s) in which only time passes (now -> 27)
+ 30 CosUse             cosDl=-1  cosBad=TRUE

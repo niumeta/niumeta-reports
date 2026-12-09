@@ -1,0 +1,3 @@
+# reduction "maxalive" (alivemax=TRUE): cross-check on the one-week configuration, then M epoch + cooperative rotation / alive
+RM_C12_M_coop1w_alivemax ; check ; adv=s1:1 d1=h,M coopalive=TRUE alivemax=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+RM_C12_M_coop1w ; check ; adv=s1:1 d1=h,M coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

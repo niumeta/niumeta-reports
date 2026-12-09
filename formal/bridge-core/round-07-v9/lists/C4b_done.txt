@@ -1,0 +1,2 @@
+G2_E3b_ms4_halt_advalive ; check ; shards=4 halt=s1 advalive=s1:1 shardexit=TRUE sym=s2,s3,s4 inv=TypeOK,InvShardStall,InvStall,InvNoExit prop=ExitLatch stallmax=55
+G2_B05s4_ad4_M_b2 ; check ; shards=4 budget=2 bribeto=M sym=s1,s2,s3,s4 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55

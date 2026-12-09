@@ -1,0 +1,5 @@
+# C.3 #17 multi-shard proper (three shards: the other two keep the alive quorum, the F-1 situation); the two-shard run is isomorphic to one shard
+C17_ms3_M ; check ; shards=3 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+C17_ms3_M_duty ; check ; shards=3 adv=s1:1 d1=h,M reclen=30 svcmax=3 inv=TypeOK,InvDuty,InvConfirmP prop= track=0
+C17n_ms3_M_duty_v4erase ; check ; shards=3 adv=s1:1 d1=h,M wdtail=FALSE confblk=FALSE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+C12n_ms3_M_noblk ; check ; shards=3 adv=s1:1 d1=h,M confblk=FALSE inv=TypeOK,InvConfirmP prop=

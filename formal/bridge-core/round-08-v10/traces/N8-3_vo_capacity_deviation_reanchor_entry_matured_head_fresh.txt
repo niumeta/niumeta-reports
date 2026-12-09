@@ -1,0 +1,32 @@
+# N8-3_vo_capacity_deviation_reanchor_entry_matured_head_fresh  (run C10o_vo5_dev_lag6; module CoreV10VetoCap.tla)
+# v10 text, written record <= 6 d old.  The chain has not rotated for two epochs (head age 15 d); act[2] issues a stop; two catch-up rotations of the head (2 entries pushed); P-ii writes the committed record with the SAME snapshot as the head (3 entries pushed); the next routine rotation 6 d later pushes the entry out with 1 d of stop left.
+# constants: Slots = 9 VoSlots = 5 ReanchorAt = 47 VIM = 26 AgedIss = 47 VCM = 1 WithStops = TRUE WithVetoes = FALSE RecoverOn = TRUE RecLo = 2 RecHi = 25 RecNewer = TRUE DevOn = TRUE DevNewer = FALSE MaxProofLag = 6
+# 1917985 states generated, 918751 distinct states found, 131259 states left on queue.
+Error: Invariant InvVo is violated.
+  1 Initial predicate  phase=0  cd=0  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>  voBad=FALSE 
+  2 Tick               phase=1  act=<<[a 1, su 0], [a 8, su 0], [a 15, su 0]>>
+  3 Tick               phase=2  act=<<[a 2, su 0], [a 9, su 0], [a 16, su 0]>>
+  4 Tick               phase=3  act=<<[a 3, su 0], [a 10, su 0], [a 17, su 0]>>
+  5 Tick               phase=4  act=<<[a 4, su 0], [a 11, su 0], [a 18, su 0]>>
+  6 Tick               phase=5  act=<<[a 5, su 0], [a 12, su 0], [a 19, su 0]>>
+  7 Tick               phase=6  act=<<[a 6, su 0], [a 13, su 0], [a 20, su 0]>>
+  8 Tick               phase=0  act=<<[a 7, su 0], [a 14, su 0], [a 21, su 0]>>
+  9 Tick               phase=1  act=<<[a 8, su 0], [a 15, su 0], [a 22, su 0]>>
+ 10 Tick               phase=2  act=<<[a 9, su 0], [a 16, su 0], [a 23, su 0]>>
+ 11 Tick               phase=3  act=<<[a 10, su 0], [a 17, su 0], [a 24, su 0]>>
+ 12 Tick               phase=4  act=<<[a 11, su 0], [a 18, su 0], [a 25, su 0]>>
+ 13 Tick               phase=5  act=<<[a 12, su 0], [a 19, su 0], [a 26, su 0]>>
+ 14 Tick               phase=6  act=<<[a 13, su 0], [a 20, su 0], [a 27, su 0]>>
+ 15 Tick               phase=0  act=<<[a 14, su 0], [a 21, su 0], [a 28, su 0]>>
+ 16 Tick               phase=1  act=<<[a 15, su 0], [a 22, su 0], [a 29, su 0]>>
+ 17 Stop               act=<<[a 15, su 0], [a 22, su 0], [a 29, su 7]>>
+ 18 Rotate             act=<<[a 8, su 0], [a 15, su 0], [a 22, su 0]>>  vo=<< [a 29, su 7], [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>
+ 19 Rotate             act=<<[a 1, su 0], [a 8, su 0], [a 15, su 0]>>  vo=<< [a 22, su 0], [a 29, su 7], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>
+ 20 Deviate            cd=21  act=<<[a 1, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 1, su 0], [a 8, su 0], [a 15, su 0], [a 22, su 0], [a 29, su 7] >>
+ 21 Tick               phase=2  cd=20  act=<<[a 2, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 2, su 0], [a 9, su 0], [a 16, su 0], [a 23, su 0], [a 30, su 6] >>
+ 22 Tick               phase=3  cd=19  act=<<[a 3, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 3, su 0], [a 10, su 0], [a 17, su 0], [a 24, su 0], [a 31, su 5] >>
+ 23 Tick               phase=4  cd=18  act=<<[a 4, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 4, su 0], [a 11, su 0], [a 18, su 0], [a 25, su 0], [a 32, su 4] >>
+ 24 Tick               phase=5  cd=17  act=<<[a 5, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 5, su 0], [a 12, su 0], [a 19, su 0], [a 26, su 0], [a 33, su 3] >>
+ 25 Tick               phase=6  cd=16  act=<<[a 6, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 6, su 0], [a 13, su 0], [a 20, su 0], [a 27, su 0], [a 34, su 2] >>
+ 26 Tick               phase=0  cd=15  act=<<[a 7, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 7, su 0], [a 14, su 0], [a 21, su 0], [a 28, su 0], [a 35, su 1] >>
+ 27 Rotate             act=<<[a 0, su 0], [a 7, su 0], [a -1, su 0]>>  vo=<< [a -1, su 0], [a 7, su 0], [a 14, su 0], [a 21, su 0], [a 28, su 0] >>  voBad=TRUE

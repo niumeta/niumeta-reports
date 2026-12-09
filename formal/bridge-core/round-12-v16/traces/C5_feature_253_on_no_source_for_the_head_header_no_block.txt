@@ -1,0 +1,36 @@
+# C5_feature_253_on_no_source_for_the_head_header_no_block  (run A16n_f253_nosrc; module CoreV16Abst.tla)
+# CoreV16Abst, F253 TRUE, Src FALSE
+# constants: N = 9 T = 7 BYZ = 2 F253 = TRUE FMIN = 1 FMAX = 3 Src = FALSE RMAX = 30 KLACK = {0, 1, 2, 3, 4, 5, 6, 7}
+# 4795 states generated, 3801 distinct states found, 119 states left on queue.
+Error: Invariant PLive is violated.
+  1 Initial predicate  fl=(2 :> -1 @@ 3 :> -1 @@ 4 :> -1 @@ 5 :> -1 @@ 6 :> -1 @@ 7 :> -1 @@ 8 :> -1)  empties=0  r=0  has={2, 6}  fin="none" 
+  2 Round              empties=1  r=1
+  3 Round              empties=2  r=2
+  4 Round              empties=3  r=3
+  5 Round              empties=4  r=4
+  6 Round              empties=5  r=5
+  7 Round              empties=6  r=6
+  8 Round              empties=7  r=7
+  9 Round              empties=8  r=8
+ 10 Round              empties=9  r=9
+ 11 Round              empties=10  r=10
+ 12 Round              empties=11  r=11
+ 13 Round              empties=12  r=12
+ 14 Round              empties=13  r=13
+ 15 Round              empties=14  r=14
+ 16 Round              empties=15  r=15
+ 17 Round              empties=16  r=16
+ 18 Round              empties=17  r=17
+ 19 Round              empties=18  r=18
+ 20 Round              empties=19  r=19
+ 21 Round              empties=20  r=20
+ 22 Round              empties=21  r=21
+ 23 Round              empties=22  r=22
+ 24 Round              empties=23  r=23
+ 25 Round              empties=24  r=24
+ 26 Round              empties=25  r=25
+ 27 Round              empties=26  r=26
+ 28 Round              empties=27  r=27
+ 29 Round              empties=28  r=28
+ 30 Round              empties=29  r=29
+ 31 Round              empties=30  r=30  fin="none"

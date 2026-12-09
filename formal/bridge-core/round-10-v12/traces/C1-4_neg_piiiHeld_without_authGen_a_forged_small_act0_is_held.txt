@@ -1,0 +1,17 @@
+# C1-4_neg_piiiHeld_without_authGen_a_forged_small_act0_is_held  (run D12n_4b_noauth_forged_held; module CoreV12D1Auth.tla)
+# Mode h12_noauth (R11-L8)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = FALSE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 RegOut = 999 SunH = 14 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final", "h12_noauth"} AW = 26 ExitMay = FALSE OthCap = FALSE Cap129 = TRUE FN = {10} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 LagX = 0 WithExit = FALSE
+# 950 states generated, 400 distinct states found, 92 states left on queue.
+Error: Invariant PHeldCommitted is violated.
+  1 Initial predicate  head=[f 0, k 0, n 10, boot 1, snap 0]  w=10  fh=[f 0, k 0, n 10, boot 1, snap 0]  act0=[f 0, k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, rec [f 0, k 0, n 0, boot 0, snap 0], a0 [f 0, k 0, n 0, boot 0, snap 0], pgc FALSE ]  slot=[ kind "none", ready 0, rec [f 0, k 0, n 0, boot 0, snap 0], a0 [f 0, k 0, n 0, boot 0, snap 0], pgc FALSE ]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[f 0, k 1, n 129, boot 1, snap 7]  w=129  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[f 0, k 1, n 129, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[f 0, k 2, n 129, boot 0, snap 14]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[f 0, k 2, n 129, boot 0, snap 14]  now=16
+ 18 Next               rslot=[ kind "rec", ready 37, rec [f 0, k 2, n 129, boot 0, snap 14], a0 [f 0, k 0, n 0, boot 0, snap 0], pgc FALSE ]
+ 19 Next               act0=[f 0, k 1, n 129, boot 1, snap 7]  rslot=[ kind "rec", ready 37, rec [f 0, k 2, n 129, boot 0, snap 14], a0 [f 0, k 0, n 0, boot 0, snap 0], agc TRUE, dd FALSE, pgc FALSE ]
+ 20 Next               act0=[f 1, k 2, n 10, boot 1, snap 16]

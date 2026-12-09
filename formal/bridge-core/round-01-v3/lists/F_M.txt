@@ -1,0 +1,9 @@
+M01_ms2_min_d1 ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+M04_ms2_M_d1 ; check ; shards=2 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M05_ms3_M_d1_text ; check ; shards=3 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M05b_ms3_M_d2_text ; check ; shards=3 adv=s1:2 d2=h,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M06_ms3_M_d1_recap14 ; check ; shards=3 adv=s1:1 d1=h,M alive3recap=14 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M06b_ms3_M_d1_recap28 ; check ; shards=3 adv=s1:1 d1=h,M alive3recap=28 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M06c_ms3_M_d1_recap54 ; check ; shards=3 adv=s1:1 d1=h,M alive3recap=54 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M09_ms3_hmM_d1_recap14 ; check ; shards=3 adv=s1:1 d1=h,m,M alive3recap=14 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+M03_ms3_min_d1 ; check ; shards=3 adv=s1:1,s2:1,s3:1 d1=h,m sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

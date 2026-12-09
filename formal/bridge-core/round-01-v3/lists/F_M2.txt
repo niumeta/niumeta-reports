@@ -1,0 +1,1 @@
+M02_ms2_min_all ; check ; shards=2 adv=s1:1,s1:2,s2:1,s2:2 d1=h,m d2=h,m sym=s1,s2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=

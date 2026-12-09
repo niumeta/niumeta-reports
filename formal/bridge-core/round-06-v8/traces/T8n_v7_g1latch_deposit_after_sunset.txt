@@ -1,0 +1,8 @@
+# run T8n_v7_g1latch; params: M = 4 K = 3 NH = 2 SUN = 6 EX = 4 NSet = {3, 9, 20, 262} HaltOK = TRUE SkipBud = 99 CountMode = "kofm" SunsetMode = "both" Mut = {} MultiShard = FALSE FastChain = FALSE RunoffMode = "v7"
+0 et=0 ht=0 nR=<<0, 262>> tier=0 runoff=FALSE gr=FALSE depv=FALSE sunDep=FALSE
+1 et=1 ht=1 nR=<<0, 262>> tier=0 runoff=FALSE gr=FALSE depv=FALSE sunDep=FALSE
+2 et=2 ht=2 nR=<<0, 262>> tier=0 runoff=FALSE gr=FALSE depv=FALSE sunDep=FALSE
+3 et=3 ht=3 nR=<<262, 262>> tier=0 runoff=FALSE gr=FALSE depv=FALSE sunDep=FALSE
+4 et=4 ht=4 nR=<<262, 262>> tier=0 runoff=FALSE gr=FALSE depv=FALSE sunDep=FALSE
+5 et=5 ht=5 nR=<<262, 20>> tier=1 runoff=FALSE gr=FALSE depv=TRUE sunDep=FALSE
+6 et=6 ht=6 nR=<<20, 262>> tier=2 runoff=FALSE gr=TRUE depv=TRUE sunDep=TRUE

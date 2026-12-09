@@ -1,0 +1,9 @@
+# WS7w_hold2_w1_startFALSE: stale void although the void window (1 tick) is shorter than the minimum false period (2 ticks)
+0 now=0 cond=TRUE cf=0 stopSet={} until=0  banned={} vSig={} staleV=FALSE
+1 now=0 cond=TRUE cf=0 stopSet={} until=0  banned={} vSig={} staleV=FALSE
+2 now=1 cond=FALSE cf=0 stopSet={} until=0  banned={} vSig={} staleV=FALSE
+3 now=1 cond=FALSE cf=0 stopSet={h1, h2} until=5  banned={} vSig={} staleV=FALSE
+4 now=2 cond=FALSE cf=1 stopSet={h1, h2} until=5  banned={} vSig={} staleV=FALSE
+5 now=2 cond=FALSE cf=1 stopSet={h1, h2} until=5  banned={} vSig={ [b |-> <<1>>, at |-> 2, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h2, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h3, i |-> 1] } staleV=FALSE
+6 now=3 cond=TRUE cf=0 stopSet={h1, h2} until=5  banned={} vSig={ [b |-> <<1>>, at |-> 2, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h2, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h3, i |-> 1] } staleV=FALSE
+7 now=3 cond=TRUE cf=0 stopSet={} until=0 banned={h1, h2} vSig={ [b |-> <<1>>, at |-> 2, m |-> h1, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h2, i |-> 1],   [b |-> <<1>>, at |-> 2, m |-> h3, i |-> 1] } staleV=TRUE

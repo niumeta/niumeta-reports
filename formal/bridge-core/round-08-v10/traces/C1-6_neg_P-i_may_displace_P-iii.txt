@@ -1,0 +1,22 @@
+# C1-6_neg_P-i_may_displace_P-iii  (run D10n_6_pi_displaces; module CoreV10D1Auth.tla)
+# negative control of C.1 #6: mutation 'P-i may displace P-iii': the permissionless P-i is re-proposed over every recovery proposal; t0 + 25 d passes (Working stays at 129).
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"pi_disp"} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 8187 states generated, 3636 distinct states found, 495 states left on queue.
+Error: Invariant InvRecoverReach is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  slot=NONE  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  now=14  t0=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 129, boot 0, snap 21]  now=21
+      ... 6 step(s) in which only time passes (now -> 27)
+ 30 ProposeAged        rslot=NONE  slot=[ kind "aged", ready 48 ]
+ 31 Tick               head=[k 4, n 129, boot 0, snap 28]  now=28
+      ... 2 step(s) in which only time passes (now -> 30)
+ 34 ProposeRec         rslot=[ kind "rec", ready 51, rec [k 4, n 129, boot 0, snap 28] ]  slot=NONE
+      ... 4 step(s) in which only time passes (now -> 34)
+ 39 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 5 step(s) in which only time passes (now -> 40)

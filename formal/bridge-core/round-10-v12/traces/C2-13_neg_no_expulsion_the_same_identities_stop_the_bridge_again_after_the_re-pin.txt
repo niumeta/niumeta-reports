@@ -1,0 +1,17 @@
+# C2-13_neg_no_expulsion_the_same_identities_stop_the_bridge_again_after_the_re-pin  (run L12n_noexpel_restop; module CoreV12Latch.tla)
+# CoreV12Latch, ExpelOn FALSE (R11-M3)
+# constants: replay of round-9 L11_R10M5a_quorum on CoreV12Latch: ConfMin="thr" ExpelOn=FALSE RepinMay=TRUE AB=99 TMAX=14 INV=TypeOK,InvConflictStopOnce
+# 4718 states generated, 1200 distinct states found, 444 states left on queue.
+Error: Invariant InvConflictStopOnce is violated.
+  1 Initial predicate  xp=0  latched=FALSE  lq=-1  advStop=FALSE  ad=0  forged=FALSE  nAtLatch=0  stopped=FALSE  forgedPostNoG=FALSE  w=0  qrun=0  pa=0  reuse=FALSE  nstop=0  forgedNoStop=FALSE  qmet=FALSE  hc=0  run=0  postBad=FALSE  leverBad=FALSE  blk=FALSE  absPre=FALSE  advStopSmall=FALSE 
+  2 Grow               ad=1  w=1
+  3 Grow               ad=2  w=2
+  4 Grow               ad=3  w=3
+  5 Grow               ad=4  w=4
+  6 Grow               ad=5  w=5
+  7 Grow               ad=6  w=6
+  8 Grow               ad=7  w=7
+  9 Grow               ad=8  w=8
+ 10 Grow               advStop=TRUE  ad=9  stopped=TRUE  w=9  pa=9  nstop=1
+ 11 Repin              stopped=FALSE
+ 12 Grow               stopped=TRUE  w=10  reuse=TRUE  nstop=2  advStopSmall=FALSE

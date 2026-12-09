@@ -1,0 +1,66 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 126 and seed -8689733719165714606 with 2 workers on 8 cores with 1820MB heap and 1024MB offheap memory [pid: 828597] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v5/CoreV5Wd.tla
+Parsing file 〈模型目录〉/v5/runs/W_REMAIN_n129_a44_hs44/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v5/runs/W_REMAIN_n129_a44_hs44/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CoreV5Wd
+Starting... (2026-11-27 21:21:42)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 21:21:43.
+Error: Invariant InvRelease is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ fd = 11
+/\ tailRem = 0
+/\ sa = 0
+/\ cond = FALSE
+/\ su = 0
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = FALSE
+/\ hin = 0
+
+State 2: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 0
+/\ tailRem = 0
+/\ sa = 1
+/\ cond = TRUE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 3: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 1
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+State 4: <Next line 86, col 12 to line 86, col 65 of module CoreV5Wd>
+/\ fd = 2
+/\ tailRem = 0
+/\ sa = 2
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 44
+/\ banned = FALSE
+/\ on = TRUE
+/\ hin = 44
+
+243 states generated, 14 distinct states found, 5 states left on queue.
+The depth of the complete state graph search is 4.
+The average outdegree of the complete state graph is 2 (minimum is 0, the maximum 6 and the 95th percentile is 6).
+Finished in 00s at (2026-11-27 21:21:43)
+exit=12 wall=1s

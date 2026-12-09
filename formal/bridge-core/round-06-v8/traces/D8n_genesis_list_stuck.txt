@@ -1,0 +1,9 @@
+# run D8n_genesis (Error: Invariant InvNoHonestReject is violated.); params: EPOCH = 7 MAXAGE = 26 TLOCK = 21 EXITD = 35 ALIVE2 = 14 SunH = 35 SunE = 35 TMAX = 84 NVals = {6, 10, 128, 129} Mode = "genesis" WithExit = FALSE
+0 now=0 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+1 now=1 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+2 now=2 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+3 now=3 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+4 now=4 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+5 now=5 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+6 now=6 w=10 mk=FALSE gBoot=1 head=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0]  act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=FALSE
+7 now=7 w=10 mk=TRUE gBoot=0 head=[n |-> 10, k |-> 1, boot |-> 0, snap |-> 7] act0=[n |-> 10, k |-> 0, boot |-> 1, snap |-> 0] rej=TRUE

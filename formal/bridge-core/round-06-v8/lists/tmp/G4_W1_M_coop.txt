@@ -1,0 +1,1 @@
+G4_W1_M_coop ; check ;  adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

@@ -1,0 +1,54 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 21 and seed 2484894556356939824 with 6 workers on 96 cores with 1437MB heap and 1024MB offheap memory [pid: 2221951] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4FQ.tla
+Parsing file 〈模型目录〉/v4/runs/F1_fq_g100_per40_neg/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/F1_fq_g100_per40_neg/jtmp/TLC.tla
+Parsing file 〈模型目录〉/v4/runs/F1_fq_g100_per40_neg/jtmp/Naturals.tla
+Parsing file 〈模型目录〉/v4/runs/F1_fq_g100_per40_neg/jtmp/Sequences.tla
+Parsing file 〈模型目录〉/v4/runs/F1_fq_g100_per40_neg/jtmp/FiniteSets.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module TLC
+Semantic processing of module CoreV4FQ
+Starting... (2026-11-27 16:12:11)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:12:11.
+<<"NEWB", 40>>
+<<"NEWB", 40>>
+<<"NEWB", 40>>
+<<"NEWB", 40>>
+Error: Invariant InvEmpty is violated.
+<<"NEWB", 80>>
+<<"NEWB", 80>>
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ maxB = 0
+/\ afterBlk = TRUE
+/\ used = FALSE
+/\ b = 0
+/\ g = 0
+/\ eth = 0
+
+State 2: <Tick line 35, col 7 to line 41, col 30 of module CoreV4FQ>
+/\ maxB = 0
+/\ afterBlk = TRUE
+/\ used = FALSE
+/\ b = 0
+/\ g = 0
+/\ eth = 1
+
+State 3: <Tick line 35, col 7 to line 41, col 30 of module CoreV4FQ>
+/\ maxB = 24
+/\ afterBlk = TRUE
+/\ used = FALSE
+/\ b = 24
+/\ g = 0
+/\ eth = 0
+
+17 states generated, 16 distinct states found, 2 states left on queue.
+The depth of the complete state graph search is 5.
+The average outdegree of the complete state graph is 2 (minimum is 2, the maximum 2 and the 95th percentile is 2).
+Finished in 00s at (2026-11-27 16:12:11)
+exit=12 wall=1s

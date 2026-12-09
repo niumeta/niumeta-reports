@@ -1,0 +1,7 @@
+# C2-9_neg_exoneration_by_the_accused_only  (run L13n_ambig_self; module CoreV13Latch.tla)
+# CoreV13Latch, Exon self
+# constants: InheritMode = "both" HMAX = 4 ReplMay = TRUE ConfMin = "thr" ShrinkMay = FALSE Exon = "self" LN = 8 RUN = 2 CapOn = TRUE AMB = 2 AMAX = 5 DVB = 0 AB = 9 ExpelOn = TRUE DIV = 16 RepinMay = TRUE F0 = 4 LatchMode = "v10" AdvE = FALSE KT = 0 PreConf = "stop" PVGate = TRUE OffMay = TRUE TMAX = 14
+# 173 states generated, 27 distinct states found, 11 states left on queue.
+Error: Invariant InvAmbigExonerated is violated.
+  1 Initial predicate  xp=0  latched=FALSE  lq=-1  advStop=FALSE  xkt=0  ad=0  forged=FALSE  nAtLatch=0  stopped=FALSE  xam=0  forgedPostNoG=FALSE  w=0  qrun=0  pa=0  ph=0  reuse=FALSE  nstop=0  forgedNoStop=FALSE  qmet=FALSE  xdv=0  hc=0  hstop=FALSE  run=0  postBad=FALSE  leverBad=FALSE  blk=FALSE  absPre=FALSE  advStopSmall=FALSE 
+  2 Grow               xam=1  w=1  advStopSmall=FALSE

@@ -1,0 +1,1 @@
+RA_A01c_m_alive_live10 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10,InvNoExit prop=ExitLatch stallmax=20

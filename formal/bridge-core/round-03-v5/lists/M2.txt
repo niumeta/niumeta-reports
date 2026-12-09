@@ -1,0 +1,8 @@
+# C.3 #17 / #18 and C.4: larger configurations (v5 rules); TMO per run set by master2.sh (45 min): unfinished = bounded result
+C17_ms2_M ; check ; shards=2 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+C17_M_coop_stall2 ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+C17_W4f_coop_duty ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE reclen=30 svcmax=3 inv=TypeOK,InvDuty,InvConfirmP prop= track=0
+C18n_M01c_vlat3 ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=TRUE vlat=3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch stallmax=20
+C18_M01c ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+C18_A02c ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+C4_S06c ; check ; simode=window adv=s1:1 d1=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch

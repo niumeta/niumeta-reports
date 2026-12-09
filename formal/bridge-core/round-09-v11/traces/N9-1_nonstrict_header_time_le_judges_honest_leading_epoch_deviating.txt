@@ -1,0 +1,23 @@
+# N9-1_nonstrict_header_time_le_judges_honest_leading_epoch_deviating  (run D11x_2_lead_ns_le_tp2; module CoreV11D1Auth.tla)
+# TS = nonstrict, CMP = le (v11 text): a honest 129 epoch that rotated at its boundary satisfies the second branch of the P-ii precondition on the day the matured state block carries the boundary time but precedes the boundary block
+# constants: RegBug = FALSE ASM = 51 D2Reuse = TRUE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 21 RegOut = 999 SunH = 21 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "latest" VLAT = 0 CMP = "le" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7, 9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 56 WithExit = FALSE
+# 1918 states generated, 503 distinct states found, 90 states left on queue.
+Error: Invariant InvNoFalseDev is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  mt=0
+      ... 2 step(s) in which only time passes (now -> 2)
+  4 Tick               now=3  mt=1
+  5 Tick               now=4  mt=2
+  6 Tick               now=5  mt=3
+  7 Tick               now=6  mt=4
+  8 Tick               head=[k 1, n 129, boot 1, snap 7]  w=129  now=7  mt=5
+  9 Tick               now=8  mt=6
+ 10 Tick               now=9  mh=[k 1, n 129, boot 1, snap 7]  mt=7
+ 11 Tick               now=10  mt=8
+ 12 Tick               now=11  mt=9
+ 13 Tick               now=12  mt=10
+ 14 Tick               now=13  mt=11
+ 15 Tick               head=[k 2, n 10, boot 1, snap 14]  w=10  now=14  mt=12
+ 16 RotateHonest       act0=[k 1, n 129, boot 1, snap 7]
+ 17 RotateHonest       act0=[k 2, n 10, boot 1, snap 14]
+ 18 Tick               now=15  mt=13
+ 19 Tick               now=16  mt=14

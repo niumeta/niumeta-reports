@@ -1,0 +1,2 @@
+# C.4 #23  G-2 / RESUME-3 closure, two shards each with one adversarial D1 chain (m epochs, cooperative rotation + alive), 42 h / S => 21 h => VLAT = 1
+G2_M01c_r ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20

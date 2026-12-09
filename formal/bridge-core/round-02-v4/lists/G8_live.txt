@@ -1,0 +1,4 @@
+# temporal liveness (FairSpec, TLC liveness checking, no symmetry) under the v4 rules
+L01_live_min_d1 ; check ; adv=s1:1 d1=h,m inv=TypeOK prop=LiveService spec=FairSpec track=0 trackrec=FALSE
+L02_live_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK prop=LiveService spec=FairSpec track=0 trackrec=FALSE
+L03_live_L21_free ; check ; adv=s1:1 d1=h,m mut=FREE_UNTIL stallcap=40 stallmax=40 inv=TypeOK prop=LiveService spec=FairSpec track=0 trackrec=FALSE

@@ -1,0 +1,2 @@
+S01w_si_forever_gate_witness107 ; check ; simode=forever alive3si=gate stallmax=107 inv=TypeOK,InvStall prop= track=0
+S02w_si_forever_window_witness72 ; check ; simode=forever alive3si=window stallmax=72 inv=TypeOK,InvStall prop= track=0

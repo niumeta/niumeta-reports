@@ -1,0 +1,34 @@
+# C1-2_neg_first_branch_only_P-ii_never_proposable  (run D11n_2_nopii2_never; module CoreV11D1Auth.tla)
+# V11 without pii2 (v10 precondition): forged k leads, P-ii not proposable for 60 days
+# constants: RegBug = FALSE ASM = 51 D2Reuse = TRUE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 RegOut = 999 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 TS = "strict" XSelf = "latest" VLAT = 0 CMP = "le" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w", "pii"} V11 = {"pgen", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = TRUE FN = {129} D2On = TRUE ELEN = {9} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 105 WithExit = FALSE
+# 246698218 states generated, 31684681 distinct states found, 1773475 states left on queue.
+Error: Invariant PNeverProp is violated.
+  1 Initial predicate  devT0=-1  act0=[k 0, n 10, boot 1, snap 0]  now=0  mh=[k 0, n 10, boot 1, snap 0]  slot=[ kind "none", ready 0, pgc FALSE ]
+      ... 10 step(s) in which only time passes (now -> 10)
+ 12 Tick               now=11  mh=[k 1, n 129, boot 1, snap 9]
+      ... 3 step(s) in which only time passes (now -> 14)
+ 16 RotateHonest       act0=[k 1, n 129, boot 1, snap 9]
+      ... 5 step(s) in which only time passes (now -> 19)
+ 22 Tick               now=20  mh=[k 2, n 10, boot 0, snap 18]
+      ... 8 step(s) in which only time passes (now -> 28)
+ 31 Tick               now=29  mh=[k 3, n 10, boot 0, snap 27]
+      ... 1 step(s) in which only time passes (now -> 30)
+ 33 RotateForged       devT0=30  act0=[k 4, n 129, f 1, boot 1, snap 30]
+      ... 7 step(s) in which only time passes (now -> 37)
+ 41 Tick               now=38  mh=[k 4, n 10, boot 0, snap 36]
+ 42 RotateForged       act0=[k 5, n 129, f 1, boot 1, snap 37]
+      ... 8 step(s) in which only time passes (now -> 46)
+ 51 Tick               now=47  mh=[k 5, n 10, boot 0, snap 45]
+ 52 RotateForged       act0=[k 6, n 129, f 1, boot 1, snap 44]
+      ... 8 step(s) in which only time passes (now -> 55)
+ 61 Tick               now=56  mh=[k 6, n 10, boot 0, snap 54]
+ 62 RotateForged       act0=[k 7, n 129, f 1, boot 1, snap 51]
+      ... 8 step(s) in which only time passes (now -> 64)
+ 71 Tick               now=65  mh=[k 7, n 10, boot 0, snap 63]
+ 72 RotateForged       act0=[k 9, n 129, f 1, boot 1, snap 65]
+      ... 8 step(s) in which only time passes (now -> 73)
+ 81 Tick               now=74  mh=[k 8, n 10, boot 0, snap 72]
+      ... 8 step(s) in which only time passes (now -> 82)
+ 90 Tick               now=83  mh=[k 9, n 10, boot 0, snap 81]
+ 91 RotateForged       act0=[k 11, n 129, f 1, boot 1, snap 83]
+      ... 7 step(s) in which only time passes (now -> 90)

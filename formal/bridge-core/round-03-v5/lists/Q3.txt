@@ -1,0 +1,9 @@
+# C.5 #22 with the "served" metric (age of the oldest request when it enters a matured state; NEWWAIT also counts runs that end in exit)
+WORKERS=6 ./lq.sh Q2s_D1_d0_nofence InvServe Delay=0 FenceN=0 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2s_D1_d2_nofence InvServe Delay=2 FenceN=0 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2s_D1_d4_nofence InvServe Delay=4 FenceN=0 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2s_D1_d0_fence InvServe Delay=0 FenceN=56 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2s_D1_d2_fence InvServe Delay=2 FenceN=56 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q2s_D1_d4_fence InvServe Delay=4 FenceN=56 GateL=FALSE Adv="\"D1\"" Flood=1
+WORKERS=6 ./lq.sh Q3s_D2_d2_nofence InvServe Delay=2 FenceN=0 GateL=FALSE Adv="\"D2\"" Flood=1
+WORKERS=6 ./lq.sh Q3s_D2_d2_fence InvServe Delay=2 FenceN=56 GateL=FALSE Adv="\"D2\"" Flood=1

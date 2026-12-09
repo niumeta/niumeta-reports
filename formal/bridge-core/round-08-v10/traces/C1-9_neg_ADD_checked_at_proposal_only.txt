@@ -1,0 +1,9 @@
+# C1-9_neg_ADD_checked_at_proposal_only  (run A10n_add_prop_only; module CoreV10Add.tla)
+# negative control of C.1 #9: the v10 precondition checked at proposal only: the window ends / the new shard's Working changes during the 21 d, the shard is added without D1 authority.
+# constants: MAXS = 3 NewN = {10, 129} EndMay = TRUE AddPre = "prop" TwoStep = TRUE FallMay = FALSE
+# 57 states generated, 36 distinct states found, 4 states left on queue.
+Error: Action property AddNewHasAuth is violated.
+  1 Initial predicate  ended=FALSE  elig=<<TRUE, FALSE, FALSE>>  reg={1}  n=<<129, 0, 0>>  pend=0 
+  2 End                ended=TRUE
+  3 Propose            pend=2 
+  4 Exec               reg={1, 2}  n=<<129, 10, 0>>  pend=0

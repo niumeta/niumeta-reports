@@ -1,0 +1,113 @@
+# Error: Invariant InvStall is violated.
+# Error: The behavior up to this point is:
+# state = values at the START of that day (ages already advanced); 110 states
+day   0 ph0 | s1.D1:h0 h7 h14 | s1.D2:h0 h7 h14 | live=0 alive=0 cold=0 streak=0 hot=e stall=0
+day   1 ph1 | s1.D1:h1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   2 ph2 | s1.D1:h2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   3 ph3 | s1.D1:h3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   4 ph4 | s1.D1:h4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   5 ph5 | s1.D1:h5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   6 ph6 | s1.D1:h6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   7 ph0 | s1.D1:h7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=1 wq cold=0 streak=0 hot=e stall=0
+day   8 ph1 | s1.D1:m1 h8 h15 | s1.D2:h1 h8 h15 | live=1 alive=2 cold=0 streak=0 hot=e stall=0
+day   9 ph2 | s1.D1:m2 h9 h16 | s1.D2:h2 h9 h16 | live=1 alive=3 cold=2 streak=0 hot=e stall=1
+day  10 ph3 | s1.D1:m3 h10 h17 | s1.D2:h3 h10 h17 | live=1 alive=4 cold=1 streak=0 hot=e stall=2
+day  11 ph4 | s1.D1:m4 h11 h18 | s1.D2:h4 h11 h18 | live=1 alive=5 cold=0 streak=0 hot=e stall=3
+day  12 ph5 | s1.D1:m5 h12 h19 | s1.D2:h5 h12 h19 | live=1 alive=6 cold=2 streak=0 hot=e stall=4
+day  13 ph6 | s1.D1:m6 h13 h20 | s1.D2:h6 h13 h20 | live=1 alive=7 cold=1 streak=0 hot=e stall=5
+day  14 ph0 | s1.D1:m7 h14 h21 | s1.D2:h7 h14 h21 | live=1 alive=8 cold=0 streak=0 hot=e stall=6
+day  15 ph1 | s1.D1:m8 h15 h22 | s1.D2:h1 h8 h15 | live=1 alive=9 cold=2 streak=0 hot=e stall=7
+day  16 ph2 | s1.D1:m9 h16 h23 | s1.D2:h2 h9 h16 | live=1 alive=10 cold=2 streak=0 hot=e stall=8
+day  17 ph3 | s1.D1:m10 h17 h24 | s1.D2:h3 h10 h17 | live=1 alive=11 cold=1 streak=0 hot=e stall=9
+day  18 ph4 | s1.D1:m11 h18 h25 | s1.D2:h4 h11 h18 | live=1 alive=12 cold=0 streak=0 hot=e stall=10
+day  19 ph5 | s1.D1:m12 h19 h26 | s1.D2:h5 h12 h19 | live=1 alive=13 cold=2 streak=0 hot=e stall=11
+day  20 ph6 | s1.D1:m13 h20 h27 | s1.D2:h6 h13 h20 | live=1 alive=14 cold=1 streak=0 hot=e stall=12
+day  21 ph0 | s1.D1:m14 h21 h28 | s1.D2:h7 h14 h21 | live=1 alive=15 cold=2 streak=0 hot=e stall=13
+day  22 ph1 | s1.D1:m15 h22 h29 | s1.D2:h1 h8 h15 | live=1 alive=16 cold=1 streak=0 hot=e stall=14
+day  23 ph2 | s1.D1:m16 h23 h30 | s1.D2:h2 h9 h16 | live=1 alive=17 cold=2 streak=0 hot=e stall=15
+day  24 ph3 | s1.D1:m17 h24 h31 | s1.D2:h3 h10 h17 | live=1 alive=18 cold=1 streak=0 hot=e stall=16
+day  25 ph4 | s1.D1:m18 h25 h31 | s1.D2:h4 h11 h18 | live=1 alive=19 cold=0 streak=0 hot=e stall=17
+day  26 ph5 | s1.D1:m19 h26 h31 | s1.D2:h5 h12 h19 | live=1 alive=20 cold=2 streak=0 hot=e stall=18
+day  27 ph6 | s1.D1:m20 h27 h31 | s1.D2:h6 h13 h20 | live=1 alive=21 cold=1 streak=0 hot=e stall=19
+day  28 ph0 | s1.D1:m21 h28 h31 | s1.D2:h7 h14 h21 | live=1 alive=22 cold=2 streak=0 hot=e stall=20
+day  29 ph1 | s1.D1:m22 h29 h31 | s1.D2:h1 h8 h15 | live=1 alive=23 cold=1 streak=0 hot=e stall=21
+day  30 ph2 | s1.D1:m23 h30 h31 | s1.D2:h2 h9 h16 | live=1 alive=24 cold=0 streak=0 hot=e stall=22
+day  31 ph3 | s1.D1:m24 h31 h31 | s1.D2:h3 h10 h17 | live=1 alive=25 cold=2 streak=0 hot=e stall=23
+day  32 ph4 | s1.D1:m25 h31 h31 | s1.D2:h4 h11 h18 | live=1 alive=26 cold=1 streak=0 hot=e stall=24
+day  33 ph5 | s1.D1:m26 h31 h31 | s1.D2:h5 h12 h19 | live=1 alive=27 cold=0 streak=0 hot=e stall=25
+day  34 ph6 | s1.D1:m27 h31 h31 | s1.D2:h6 h13 h20 | live=1 alive=28 cold=2 streak=0 hot=e stall=26
+day  35 ph0 | s1.D1:m28 h31 h31 | s1.D2:h7 h14 h21 | live=1 alive=29 cold=1 streak=0 hot=e stall=27
+day  36 ph1 | s1.D1:m29 h31 h31 | s1.D2:h1 h8 h15 | live=1 alive=30 cold=0 streak=0 hot=e stall=28
+day  37 ph2 | s1.D1:m30 h31 h31 | s1.D2:h2 h9 h16 | live=1 alive=31 cold=2 streak=0 hot=e stall=29
+day  38 ph3 | s1.D1:m31 h31 h31 | s1.D2:h3 h10 h17 | live=1 alive=32 cold=1 streak=0 hot=e stall=30
+day  39 ph4 | s1.D1:m32 h31 h31 | s1.D2:h4 h11 h18 | live=1 alive=33 cold=0 streak=0 hot=e stall=31
+day  40 ph5 | s1.D1:m33 h31 h31 | s1.D2:h5 h12 h19 | live=1 alive=34 cold=2 streak=0 hot=e stall=32
+day  41 ph6 | s1.D1:m34 h31 h31 | s1.D2:h6 h13 h20 | live=1 alive=35 cold=1 streak=0 hot=e stall=33
+day  42 ph0 | s1.D1:m35 h31 h31 | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=34
+day  43 ph1 | s1.D1:m36 h31 h31 | s1.D2:h1 h8 h15 | live=1 alive=35 cold=2 streak=0 hot=e stall=35
+day  44 ph2 | s1.D1:m37 h31 h31 | s1.D2:h2 h9 h16 | live=1 alive=35 cold=1 streak=0 hot=e stall=36
+day  45 ph3 | s1.D1:m38 h31 h31 | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=37
+day  46 ph4 | s1.D1:m39 h31 h31 | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=38
+day  47 ph5 | s1.D1:m40 h31 h31 | s1.D2:h5 h12 h19 | live=1 alive=35 cold=1 streak=0 hot=e stall=39
+day  48 ph6 | s1.D1:m41 h31 h31 | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=40
+day  49 ph0 | s1.D1:m42 h31 h31 | s1.D2:h7 h14 h21 | live=1 alive=35 cold=2 streak=0 hot=e stall=41
+day  50 ph1 | s1.D1:m43 h31 h31 | s1.D2:h1 h8 h15 | live=1 alive=35 cold=1 streak=0 hot=e stall=42
+day  51 ph2 | s1.D1:m44 h31 h31 | s1.D2:h2 h9 h16 | live=1 alive=35 cold=0 streak=0 hot=e stall=43
+day  52 ph3 | s1.D1:m45 h31 h31 | s1.D2:h3 h10 h17 | live=1 alive=35 cold=2 streak=0 hot=e stall=44
+day  53 ph4 | s1.D1:m46 h31 h31 | s1.D2:h4 h11 h18 | live=1 alive=35 cold=1 streak=0 hot=e stall=45
+day  54 ph5 | s1.D1:m47 h31 h31 | s1.D2:h5 h12 h19 | live=1 alive=35 cold=2 streak=0 hot=e stall=46
+day  55 ph6 | s1.D1:m48 h31 h31 | s1.D2:h6 h13 h20 | live=1 alive=35 cold=1 streak=0 hot=e stall=47
+day  56 ph0 | s1.D1:m7 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=48
+day  57 ph1 | s1.D1:m8 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=2 streak=0 hot=e stall=49
+day  58 ph2 | s1.D1:m9 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=1 streak=0 hot=e stall=50
+day  59 ph3 | s1.D1:m10 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=51
+day  60 ph4 | s1.D1:m11 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=52
+day  61 ph5 | s1.D1:m12 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=1 streak=0 hot=e stall=53
+day  62 ph6 | s1.D1:m13 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=2 streak=0 hot=e stall=54
+day  63 ph0 | s1.D1:m14 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=1 streak=0 hot=e stall=55
+day  64 ph1 | s1.D1:m15 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=56
+day  65 ph2 | s1.D1:m16 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=2 streak=0 hot=e stall=57
+day  66 ph3 | s1.D1:m17 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=1 streak=0 hot=e stall=58
+day  67 ph4 | s1.D1:m18 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=59
+day  68 ph5 | s1.D1:m19 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=2 streak=0 hot=e stall=60
+day  69 ph6 | s1.D1:m20 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=1 streak=0 hot=e stall=61
+day  70 ph0 | s1.D1:m21 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=62
+day  71 ph1 | s1.D1:m22 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=2 streak=0 hot=e stall=63
+day  72 ph2 | s1.D1:m23 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=1 streak=0 hot=e stall=64
+day  73 ph3 | s1.D1:m24 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=65
+day  74 ph4 | s1.D1:m25 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=66
+day  75 ph5 | s1.D1:m26 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=2 streak=0 hot=e stall=67
+day  76 ph6 | s1.D1:m27 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=1 streak=0 hot=e stall=68
+day  77 ph0 | s1.D1:m28 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=69
+day  78 ph1 | s1.D1:m29 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=2 streak=0 hot=e stall=70
+day  79 ph2 | s1.D1:m30 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=1 streak=0 hot=e stall=71
+day  80 ph3 | s1.D1:m31 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=72
+day  81 ph4 | s1.D1:m32 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=73
+day  82 ph5 | s1.D1:m33 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=1 streak=0 hot=e stall=74
+day  83 ph6 | s1.D1:m34 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=2 streak=0 hot=e stall=75
+day  84 ph0 | s1.D1:m35 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=1 streak=0 hot=e stall=76
+day  85 ph1 | s1.D1:m36 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=77
+day  86 ph2 | s1.D1:m37 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=2 streak=0 hot=e stall=78
+day  87 ph3 | s1.D1:m38 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=1 streak=0 hot=e stall=79
+day  88 ph4 | s1.D1:m39 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=80
+day  89 ph5 | s1.D1:m40 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=1 streak=0 hot=e stall=81
+day  90 ph6 | s1.D1:m41 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=0 streak=0 hot=e stall=82
+day  91 ph0 | s1.D1:m42 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=2 streak=0 hot=e stall=83
+day  92 ph1 | s1.D1:m43 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=1 streak=0 hot=e stall=84
+day  93 ph2 | s1.D1:m44 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=0 streak=0 hot=e stall=85
+day  94 ph3 | s1.D1:m45 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=2 streak=0 hot=e stall=86
+day  95 ph4 | s1.D1:m46 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=1 streak=0 hot=e stall=87
+day  96 ph5 | s1.D1:m47 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=2 streak=0 hot=e stall=88
+day  97 ph6 | s1.D1:m48 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=1 streak=0 hot=e stall=89
+day  98 ph0 | s1.D1:m7 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=0 streak=0 hot=e stall=90
+day  99 ph1 | s1.D1:m8 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=2 streak=0 hot=e stall=91
+day 100 ph2 | s1.D1:m9 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=1 streak=0 hot=e stall=92
+day 101 ph3 | s1.D1:m10 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=0 streak=0 hot=e stall=93
+day 102 ph4 | s1.D1:m11 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=2 streak=0 hot=e stall=94
+day 103 ph5 | s1.D1:m12 - - | s1.D2:h5 h12 h19 | live=1 alive=35 cold=1 streak=0 hot=e stall=95
+day 104 ph6 | s1.D1:m13 - - | s1.D2:h6 h13 h20 | live=1 alive=35 cold=2 streak=0 hot=e stall=96
+day 105 ph0 | s1.D1:m14 - - | s1.D2:h7 h14 h21 | live=1 alive=35 cold=1 streak=0 hot=e stall=97
+day 106 ph1 | s1.D1:m15 - - | s1.D2:h1 h8 h15 | live=1 alive=35 cold=0 streak=0 hot=e stall=98
+day 107 ph2 | s1.D1:m16 - - | s1.D2:h2 h9 h16 | live=1 alive=35 cold=2 streak=0 hot=e stall=99
+day 108 ph3 | s1.D1:m17 - - | s1.D2:h3 h10 h17 | live=1 alive=35 cold=1 streak=0 hot=e stall=100
+day 109 ph4 | s1.D1:m18 - - | s1.D2:h4 h11 h18 | live=1 alive=35 cold=0 streak=0 hot=e stall=101

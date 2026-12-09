@@ -1,0 +1,10 @@
+# C1-3_neg_no_deadline_check  (run D9n_nodl; module CoreV9D1Auth.tla)
+# C.1 #3 negative control: without deadline < BOOT_SUNSET_ETH a small-epoch approval reaches past the sunset (R8-M1)
+# constants: RegBug = FALSE REXEC = 25 SunE = 35 SunH = 35 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = TRUE Mode = {"nodl"} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 234 states generated, 49 distinct states found, 9 states left on queue.
+Error: Invariant InvAuthBound is violated.
+  1 Initial predicate  transEnd=FALSE  reen=FALSE  be=FALSE  smallDl=-1  now=0  w=10  wendAt=-1  rej=FALSE  badAuth=FALSE  gBoot=1  pure129=FALSE  grad=FALSE  noform=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 2 step(s) in which only time passes (now -> 9)
+ 11 Approve            smallDl=35  head=[k 1, n 10, boot 1, snap 7]

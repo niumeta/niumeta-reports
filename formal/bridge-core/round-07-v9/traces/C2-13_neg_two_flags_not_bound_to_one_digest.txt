@@ -1,0 +1,7 @@
+# C2-13_neg_two_flags_not_bound_to_one_digest  (run U9n_flags_advG; module CoreV9Dual.tla)
+# C.2 #13 negative control: witE / witG kept as two flags not bound to the same digest
+# constants: TTL = 3 RP = 2 TMAX = 10 AdvLayer = "G" GateMode = "flags" RepinMode = "both"
+# 560 states generated, 34 distinct states found, 14 states left on queue.
+Error: Invariant InvDualGate is violated.
+  1 Initial predicate  forged=FALSE  consumed=0  repinned=FALSE  w=0  stall=0  gSet=0  eSet=0  since=0 
+  2 Next               forged=TRUE  consumed=1  w=1  gSet=1  eSet=1  since=0

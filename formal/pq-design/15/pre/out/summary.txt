@@ -1,0 +1,8 @@
+M1_no_selfhold | Error: Invariant Booked is violated. | 
+M2_expert_drop | Error: Invariant NoLoss is violated. | 
+M3_overbudget | Error: Invariant Booked is violated. | 
+M4_no_fetchE | Model checking completed. No error has been found. | 57 states generated, 16 distinct states found, 0 states left on queue.
+Q1_cover | Model checking completed. No error has been found. | 921921 states generated, 57816 distinct states found, 0 states left on queue.
+Q2_reach | Error: Invariant Covered is violated. | 
+Q3_group1_gone | Model checking completed. No error has been found. | 10474 states generated, 1422 distinct states found, 0 states left on queue.
+Q4_reach_gone | Error: Invariant Covered is violated. | 

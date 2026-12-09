@@ -1,0 +1,657 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 52 and seed -2807501099383902452 with 18 workers on 96 cores with 9102MB heap and 64MB offheap memory [pid: 981145] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/runs/N07_lazy_M_confhi6/MC_N07_lazy_M_confhi6.tla
+Parsing file 〈模型目录〉/CoreV3.tla
+Parsing file /tmp/TLC.tla
+Parsing file /tmp/Integers.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/Naturals.tla
+Parsing file /tmp/Sequences.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CoreV3
+Semantic processing of module TLC
+Semantic processing of module MC_N07_lazy_M_confhi6
+Starting... (2026-11-27 13:24:22)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 13:24:23.
+<<"NEWLIVE", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWLIVE", 1>>
+<<"NEWMAX", 1>>
+<<"NEWLIVE", 2>>
+<<"NEWMAX", 1>>
+<<"NEWLIVE", 2>>
+<<"NEWMAX", 2>>
+<<"NEWLIVE", 3>>
+<<"NEWMAX", 2>>
+<<"NEWLIVE", 3>>
+<<"NEWLIVE", 1>>
+<<"NEWMAX", 2>>
+<<"NEWLIVE", 3>>
+<<"NEWMAX", 1>>
+<<"NEWLIVE", 2>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 1>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 2>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWLIVE", 3>>
+<<"NEWLIVE", 1>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 2>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 4>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 5>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 1>>
+<<"NEWLIVE", 2>>
+<<"NEWMAX", 2>>
+<<"NEWLIVE", 3>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 3>>
+<<"NEWMAX", 2>>
+<<"NEWLIVE", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 5>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 3>>
+<<"NEWLIVE", 4>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 4>>
+<<"NEWLIVE", 5>>
+<<"NEWMAX", 5>>
+<<"NEWLIVE", 6>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 6>>
+<<"NEWMAX", 6>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWLIVE", 7>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 6>>
+<<"NEWLIVE", 7>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 8>>
+Error: Invariant InvConfirm is violated.
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 8>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 7>>
+<<"NEWLIVE", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 8>>
+<<"NEWLIVE", 9>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ phase = 0
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 0
+/\ nmDead = FALSE
+/\ aliveAge = 0
+/\ liveAge = 0
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 0, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 0, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 2: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 1
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 1, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 1, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 3: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 2
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 2, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 9, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 16, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 2, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 9, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 16, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 4: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 3
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 3, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 10, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 17, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 3, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 10, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 17, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 5: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 4
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 4, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 11, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 18, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 4, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 11, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 18, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 6: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 5
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 5, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 12, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 19, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 5, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 12, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 19, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 7: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 6
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 6, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 13, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 20, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 6, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 13, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 20, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 8: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 0
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 1
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = TRUE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "h", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 21, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 21, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 9: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 1
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 2
+/\ liveAge = 1
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 0
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 1, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 1, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 10: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 2
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 1, at |-> 1, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 3
+/\ liveAge = 2
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 1
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 2, su |-> 5, sa |-> 1, ban |-> FALSE],
+         [typ |-> "h", age |-> 9, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 16, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 2, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 9, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 16, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 11: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 3
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 2, at |-> 2, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 4
+/\ liveAge = 3
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 2
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 3, su |-> 4, sa |-> 2, ban |-> FALSE],
+         [typ |-> "h", age |-> 10, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 17, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 3, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 10, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 17, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 12: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 4
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 3, at |-> 3, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 5
+/\ liveAge = 4
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 3
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 4, su |-> 3, sa |-> 3, ban |-> FALSE],
+         [typ |-> "h", age |-> 11, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 18, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 4, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 11, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 18, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 13: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 5
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 4, at |-> 4, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 6
+/\ liveAge = 5
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 4
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 5, su |-> 2, sa |-> 4, ban |-> FALSE],
+         [typ |-> "h", age |-> 12, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 19, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 5, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 12, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 19, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+State 14: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 6
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 5, at |-> 5, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 7
+/\ liveAge = 6
+/\ streakRem = 0
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 0
+/\ stall = 5
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 6, su |-> 1, sa |-> 5, ban |-> FALSE],
+         [typ |-> "h", age |-> 13, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 20, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 6, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 13, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 20, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+State 15: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 0
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> TRUE, pt |-> 6, at |-> 6, tn |-> TRUE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 8
+/\ liveAge = 7
+/\ streakRem = 7
+/\ badConf = FALSE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 3
+/\ stall = 6
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 21, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 7, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 14, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 21, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+<<"NEWMAX", 9>>
+<<"NEWLIVE", 10>>
+<<"NEWMAX", 10>>
+<<"NEWLIVE", 11>>
+<<"NEWMAX", 11>>
+<<"NEWLIVE", 12>>
+State 16: <Next line 436, col 8 to line 461, col 109 of module CoreV3>
+/\ phase = 1
+/\ tail = (<<s1, 1>> :> {} @@ <<s1, 2>> :> {})
+/\ lp = [on |-> FALSE, pt |-> 0, at |-> 0, tn |-> FALSE]
+/\ ptAge = 1
+/\ nmDead = FALSE
+/\ aliveAge = 9
+/\ liveAge = 7
+/\ streakRem = 6
+/\ badConf = TRUE
+/\ exited = FALSE
+/\ si = [age |-> 0, st |-> "H", n |-> 0, rec |-> 2]
+/\ coldRem = 2
+/\ stall = 7
+/\ hotFull = FALSE
+/\ wq = FALSE
+/\ ring = ( <<s1, 1>> :>
+      << [typ |-> "M", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 22, su |-> 0, sa |-> 0, ban |-> FALSE] >> @@
+  <<s1, 2>> :>
+      << [typ |-> "h", age |-> 1, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 8, su |-> 0, sa |-> 0, ban |-> FALSE],
+         [typ |-> "h", age |-> 15, su |-> 0, sa |-> 0, ban |-> FALSE] >> )
+/\ budget = 0
+
+2831 states generated, 651 distinct states found, 175 states left on queue.
+The depth of the complete state graph search is 21.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 6 and the 95th percentile is 4).
+Finished in 02s at (2026-11-27 13:24:24)
+exit=12 wall=3s

@@ -1,0 +1,4 @@
+export CPUSET=0-9
+TMO=480 ./batch4.sh lists/G9_tail.txt 10 3g
+FPG=2 TMO=1200 ./batch4.sh lists/P5a_tail.txt 10 4g
+FPG=2 TMO=600 ./batch4.sh lists/P5b_tail.txt 10 4g

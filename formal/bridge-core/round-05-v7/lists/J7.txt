@@ -1,0 +1,18 @@
+# C.1 #3 / #6 in the main model (CoreV7 = CoreV6 + switch V7Same).  "v6" = V7Same FALSE: must reproduce the round-4 numbers.
+R7_J1q_m_hon1_v6 ; check ; v6 adv=s1:1 d1=h,m hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20
+R7_J1q_m_hon2_v6 ; check ; v6 adv=s1:1 d1=h,m hon=2 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=30
+R7_J1q_m_hon1_nowd_v6 ; check ; v6 adv=s1:1 d1=h,m hon=1 honquick=TRUE selfwd=FALSE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=20
+J7_m_hon0 ; check ; adv=s1:1 d1=h,m hon=0 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_h_hon1 ; check ; hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_m_hon1_nowd ; check ; adv=s1:1 d1=h,m hon=1 honquick=TRUE selfwd=FALSE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_m_hon2 ; check ; adv=s1:1 d1=h,m hon=2 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_m_hon3 ; check ; adv=s1:1 d1=h,m hon=3 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+J7q_m_coop_hon1 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE hon=1 honquick=TRUE inv=TypeOK,InvStall,InvNoExit,InvHold,InvLive10 prop= stallmax=119
+J7qr_m_hon2 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE hon=2 honquick=TRUE inv=TypeOK,InvNoExit,InvHold,InvLive10 prop= stallmax=119
+J7qr_m_hon3 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE hon=3 honquick=TRUE inv=TypeOK,InvNoExit,InvHold,InvLive10 prop= stallmax=119
+J7qx_m_hon4 ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=FALSE backdate=FALSE hon=4 honquick=TRUE inv=TypeOK,InvNoExit,InvLive10 prop= stallmax=119
+# honest withdrawals that always leave the G-8 tail (HonQuick FALSE: the reason itself outlasted the grace)
+J7_m_hon1 ; check ; adv=s1:1 d1=h,m hon=1 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=119
+J7_m_hon3 ; check ; adv=s1:1 d1=h,m hon=3 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=119
+J7_ms3_m_hon1 ; check ; shards=3 adv=s1:1 d1=h,m sym=s2,s3 hon=1 inv=TypeOK,InvStall,InvNoExit,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=119

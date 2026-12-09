@@ -1,0 +1,58 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 19 and seed 795144446095757138 with 6 workers on 6 cores with 1437MB heap and 1024MB offheap memory [pid: 2431391] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/CoreV4Wd.tla
+Parsing file 〈模型目录〉/v4/runs/W0_wd_FULL_a21_hs44/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/W0_wd_FULL_a21_hs44/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module CoreV4Wd
+Starting... (2026-11-27 16:45:42)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:45:42.
+Error: Invariant InvRelease is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ cond = FALSE
+/\ su = 0
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = FALSE
+/\ falseDays = 2
+/\ stuck = FALSE
+
+State 2: <Day line 62, col 3 to line 70, col 42 of module CoreV4Wd>
+/\ cond = TRUE
+/\ su = 6
+/\ brakeLost = FALSE
+/\ aj = 0
+/\ banned = FALSE
+/\ on = TRUE
+/\ falseDays = 0
+/\ stuck = FALSE
+
+State 3: <Day line 62, col 3 to line 70, col 42 of module CoreV4Wd>
+/\ cond = FALSE
+/\ su = 5
+/\ brakeLost = FALSE
+/\ aj = 1
+/\ banned = FALSE
+/\ on = TRUE
+/\ falseDays = 1
+/\ stuck = FALSE
+
+State 4: <Day line 62, col 3 to line 70, col 42 of module CoreV4Wd>
+/\ cond = FALSE
+/\ su = 4
+/\ brakeLost = FALSE
+/\ aj = 1
+/\ banned = FALSE
+/\ on = TRUE
+/\ falseDays = 2
+/\ stuck = TRUE
+
+1059 states generated, 49 distinct states found, 39 states left on queue.
+The depth of the complete state graph search is 5.
+The average outdegree of the complete state graph is 8 (minimum is 1, the maximum 22 and the 95th percentile is 22).
+Finished in 00s at (2026-11-27 16:45:42)
+exit=12 wall=1s

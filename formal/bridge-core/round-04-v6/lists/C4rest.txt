@@ -1,0 +1,18 @@
+# C.4 #27: runs left over from rounds 2 / 3 (v6 rules = v5 rules for these; hon=0).  Per-run cap: see master; unfinished = bounded.
+G2_M04_ms2_M_d1 ; check ; shards=2 adv=s1:1 d1=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+G2_M05b_ms3_M_d2 ; check ; shards=3 adv=s1:2 d2=h,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=54
+G2_M09_ms3_hmM_d1 ; check ; shards=3 adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+P_A10_MH_halt ; check ; adv=s1:1 d1=h,M halt=s1 inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+G2_K2_ms3_M_shardexit_stop ; check ; shards=3 adv=s1:1 d1=h,M shardexit=TRUE inv=TypeOK,InvStall,InvShardStall prop=ExitLatch stallmax=55
+G2_E4_ms2_A_halt_shardexit ; check ; shards=2 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall prop=ExitLatch stallmax=55
+G2_E3b_ms4_halt_advalive ; check ; shards=4 halt=s1 advalive=s1:1 shardexit=TRUE sym=s2,s3,s4 inv=TypeOK,InvShardStall,InvStall,InvNoExit prop=ExitLatch stallmax=55
+G2_E6b_ms3_M_halt_advalive ; check ; shards=3 adv=s2:1 d1=h,M halt=s1 advalive=s1:1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall prop=ExitLatch stallmax=55
+G2_B05s4_ad4_M_b2 ; check ; shards=4 budget=2 bribeto=M sym=s1,s2,s3,s4 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55
+P_B05_ad3_M_b4 ; check ; shards=3 budget=4 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55
+G2_M05s4n_ms4_M_d1_recap0 ; check ; shards=4 adv=s1:1 d1=h,M sym=s2,s3,s4 alive3recap=0 inv=TypeOK,InvStall prop= stallmax=55
+G4_W1_M_coop ; check ; adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+G4_W4w_M_coop_duty ; check ; adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE reclen=30 svcmax=3 inv=TypeOK,InvDuty prop= track=0
+P_A11_cap_A_halt ; check ; adv=s1:1 d1=A halt=s1 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55
+G2_M05a_ms3_A_d1 ; check ; shards=3 adv=s1:1 d1=h,A inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55
+G2_E1_ms3_A_halt_shardexit ; check ; shards=3 adv=s1:1 d1=h,A halt=s1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall,InvConfirm,InvNoExit prop=ExitLatch,ShardExitLatch stallmax=55
+P_A05_maj_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m,M d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch stallmax=55

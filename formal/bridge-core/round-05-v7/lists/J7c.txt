@@ -1,0 +1,1 @@
+J7_hmM_hon1 ; check ; adv=s1:1 d1=h,m,M hon=1 inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55

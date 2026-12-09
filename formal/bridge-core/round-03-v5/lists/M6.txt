@@ -1,0 +1,11 @@
+# reduction check: with cooprot and coopalive on, an m epoch can do everything an h epoch does (README R3-2 (5)); metrics must agree
+R1_A01c_hm ; check ; adv=s1:1 d1=h,m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+R1_A01c_m ; check ; adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+# C.2 #12 under cooperating rotation: the negative control must still be caught
+C12n_M_coop_noblk ; check ; adv=s1:1 d1=h,M cooprot=TRUE coopalive=TRUE confblk=FALSE inv=TypeOK,InvConfirmP prop=
+# C.3 #18 (G-2) negative control 144 h / S (two shards => 72 h => VLAT = 3)
+C18n_M01c_vlat3 ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=TRUE vlat=3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch stallmax=20
+# C.3 #18 / C.4 with the reduction
+C18_M01c_r ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20
+C4_S06c_r ; check ; simode=window adv=s1:1 d1=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch
+C18_A02c_r ; check ; adv=s1:1,s1:2 d1=m d2=m cooprot=TRUE coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvNoExit prop=ExitLatch stallmax=20

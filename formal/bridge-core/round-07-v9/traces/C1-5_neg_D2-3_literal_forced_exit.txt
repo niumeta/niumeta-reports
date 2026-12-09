@@ -1,0 +1,55 @@
+# C1-5_neg_D2-3_literal_forced_exit  (run D9n_fix99_n10_exitday; module CoreV9D1Auth.tla)
+# C.1 #5 negative control (D2-3 literal: 99 / 129 outside the window): forced exit
+# constants: RegBug = FALSE REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = FALSE Mode = {"fix99"} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 98 WithExit = TRUE
+# 92070 states generated, 69280 distinct states found, 3393 states left on queue.
+Error: Invariant PE is violated.
+  1 Initial predicate  be=FALSE  aliveAge=0  now=0  w=10  wendAt=-1  stall=0  exitOK=FALSE  act0=[k 0, n 10, boot 1, snap 0]
+  2 Tick               aliveAge=1  now=1
+      ... 1 step(s) in which only time passes (now -> 1)
+  4 Tick               aliveAge=2  now=2
+  5 Tick               aliveAge=3  now=3
+  6 Tick               aliveAge=4  now=4
+  7 Tick               aliveAge=5  now=5
+  8 Tick               aliveAge=6  now=6
+  9 Tick               aliveAge=7  now=7
+ 10 Tick               aliveAge=8  now=8
+ 11 Tick               aliveAge=9  now=9
+ 12 Tick               aliveAge=10  now=10
+ 13 Tick               aliveAge=11  now=11
+ 14 Tick               aliveAge=12  now=12
+ 15 Tick               aliveAge=13  now=13
+ 16 Tick               aliveAge=14  now=14  wendAt=14  stall=1
+ 17 Tick               aliveAge=15  now=15  stall=2
+ 18 Tick               aliveAge=16  now=16  stall=3
+ 19 Tick               aliveAge=17  now=17  stall=4
+ 20 Tick               aliveAge=18  now=18  stall=5
+ 21 Tick               aliveAge=19  now=19  stall=6
+ 22 Tick               aliveAge=20  now=20  stall=7
+ 23 Tick               aliveAge=21  now=21  stall=8
+ 24 Tick               aliveAge=22  now=22  stall=9
+ 25 Tick               aliveAge=23  now=23  stall=10
+ 26 Tick               aliveAge=24  now=24  stall=11
+ 27 Tick               aliveAge=25  now=25  stall=12
+ 28 Tick               aliveAge=26  now=26  stall=13
+ 29 Tick               aliveAge=27  now=27  stall=14
+ 30 Tick               aliveAge=28  now=28  stall=15
+ 31 Tick               aliveAge=29  now=29  stall=16
+ 32 Tick               aliveAge=30  now=30  stall=17
+ 33 Tick               aliveAge=31  now=31  stall=18
+ 34 Tick               aliveAge=32  now=32  stall=19
+ 35 Tick               aliveAge=33  now=33  stall=20
+ 36 Tick               aliveAge=34  now=34  stall=21
+ 37 Tick               aliveAge=35  now=35  stall=22
+ 38 Tick               aliveAge=36  now=36  stall=23
+ 39 Tick               now=37  stall=24
+ 40 Tick               now=38  stall=25
+ 41 Tick               now=39  stall=26
+ 42 Tick               now=40  stall=27
+ 43 Tick               now=41  stall=28
+ 44 Tick               now=42  stall=29
+ 45 Tick               now=43  stall=30
+ 46 Tick               now=44  stall=31
+ 47 Tick               now=45  stall=32
+ 48 Tick               now=46  stall=33
+ 49 Tick               now=47  stall=34
+ 50 Tick               now=48  stall=35  exitOK=TRUE

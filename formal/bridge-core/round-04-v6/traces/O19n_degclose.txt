@@ -1,0 +1,10 @@
+0 pay=FALSE 
+1 deg=TRUE wm=TRUE pay=FALSE 
+2 cnt=1 wm=TRUE pay=FALSE 
+3 cnt=2 wm=TRUE pay=FALSE 
+4 cnt=3 wm=TRUE pay=FALSE 
+5 cnt=4 wm=TRUE pay=FALSE 
+6 cnt=5 wm=TRUE pay=FALSE 
+7 cnt=6 ready=TRUE wm=TRUE pay=FALSE 
+8 lastOK=TRUE cnt=7 open=TRUE ready=TRUE wm=TRUE pay=TRUE 
+9 deg=TRUE ready=TRUE

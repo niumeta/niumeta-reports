@@ -1,0 +1,4 @@
+# round-1 pending configurations, re-run under the v4 rules; serial queue 2
+P_A10_MH_halt ; check ; adv=s1:1 d1=h,M halt=s1 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+P_A11_cap_A_halt ; check ; adv=s1:1 d1=A halt=s1 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+P_B05_ad3_M_b4 ; check ; shards=3 budget=4 bribeto=M sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

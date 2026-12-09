@@ -1,0 +1,500 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 75 and seed 8079612251126067971 with 12 workers on 96 cores with 7282MB heap and 64MB offheap memory [pid: 912768] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/runs/V2_live_b0_CANCEL_ANY/MC_V2_live_b0_CANCEL_ANY.tla
+Parsing file 〈模型目录〉/CoreV3Veto.tla
+Parsing file /tmp/Integers.tla
+Parsing file /tmp/Sequences.tla
+Parsing file /tmp/FiniteSets.tla
+Parsing file /tmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CoreV3Veto
+Semantic processing of module MC_V2_live_b0_CANCEL_ANY
+Starting... (2026-11-27 13:18:09)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 13:18:09.
+Error: Invariant InvV1 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ t = 0
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 2: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 1
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 3: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 2
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 4: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 3
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 5: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 4
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 6: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 5
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 7: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 6
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 8: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 7
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 9: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 8
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 10: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 9
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 11: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 10
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 12: <Next line 147, col 12 to line 153, col 48 of module CoreV3Veto>
+/\ t = 11
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "cancel"
+/\ lateAct = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE],
+      [snap |-> 7, typ |-> "m", ban |-> FALSE] >> >>
+/\ vetoes = {[i |-> 4, voided |-> FALSE, since |-> 10, c |-> 1, by |-> "a"]}
+/\ budget = 0
+
+32 states generated, 32 distinct states found, 1 states left on queue.
+The depth of the complete state graph search is 20.
+The average outdegree of the complete state graph is 1 (minimum is 1, the maximum 1 and the 95th percentile is 1).
+Finished in 01s at (2026-11-27 13:18:09)
+exit=12 wall=2s

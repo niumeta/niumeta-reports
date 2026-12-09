@@ -1,0 +1,7 @@
+R01_relay_text_noexit ; check ; relay=TRUE inv=TypeOK,InvNoExit prop=
+R02_relay_fix_noexit ; check ; relay=TRUE obsoverwrite=FALSE inv=TypeOK,InvNoExit prop=
+R03_relay_fix_stall ; check ; relay=TRUE obsoverwrite=FALSE inv=TypeOK,InvStall prop=
+R04_relay_text_stall ; check ; relay=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A02f_min_d1d2_noovw ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+M01f_ms2_min_d1_noovw ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S07f_si_window_min_d1d2_noovw ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

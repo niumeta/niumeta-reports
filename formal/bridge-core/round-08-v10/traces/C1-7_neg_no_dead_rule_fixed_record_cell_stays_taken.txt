@@ -1,0 +1,25 @@
+# C1-7_neg_no_dead_rule_fixed_record_cell_stays_taken  (run D10n_7_nodead_fixedrec; module CoreV10D1Auth.tla)
+# negative control of C.1 #7: v9 fixed proposal record and no dead-proposal rule: the cell stays taken by a recovery proposal that can no longer execute; the next 129 record cannot be proposed (N7-3 variant).
+# constants: RegBug = FALSE T0Stay = TRUE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE V10 = {"sp", "ord", "disp", "d2w", "xnew"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 54804 states generated, 28605 distinct states found, 3138 states left on queue.
+Error: Invariant InvRecoverReach is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=NONE  t0=-1
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 6 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  now=14  t0=14
+      ... 2 step(s) in which only time passes (now -> 16)
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 10, boot 0, snap 21]  w=10  now=21  t0=-1
+      ... 5 step(s) in which only time passes (now -> 26)
+ 29 RotateHonest       act0=[k 3, n 10, boot 0, snap 21]
+      ... 1 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[k 4, n 129, boot 0, snap 28]  w=129  now=28  t0=28
+      ... 6 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[k 5, n 129, boot 0, snap 35]  now=35
+      ... 6 step(s) in which only time passes (now -> 41)
+ 45 Tick               head=[k 6, n 129, boot 0, snap 42]  now=42
+      ... 6 step(s) in which only time passes (now -> 48)
+ 52 Tick               head=[k 7, n 129, boot 0, snap 49]  now=49
+      ... 5 step(s) in which only time passes (now -> 54)

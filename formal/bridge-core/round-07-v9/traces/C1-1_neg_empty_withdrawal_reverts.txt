@@ -1,0 +1,11 @@
+# C1-1_neg_empty_withdrawal_reverts  (run WS9n_emptyrevert_n5; module CoreV9WdSet.tla)
+# C.1 #1 negative control: EmptyWd = revert (the v8 text): InvTolerant fails (WS8t_text_tol_n5 reproduced)
+# constants: Hon = {h1, h2, h3} Adv = {a1, a2} T_STOP = 2 MAJ = 3 TMAX = 4 TTL = 3 GRACE = 2 SignLag = FALSE VoidW = 0 WdW = 1 R5 = "wait" Ban = TRUE Hold = 0 WdMaj = TRUE HoldAll = FALSE BindVoid = "seq" Tol = TRUE Leftover = TRUE ISSUE_W = 1 MaxInst = 2 MergeRule = "v9" BindWd = "seq" CountInv = FALSE CondFalseMax = 99 TrackJoin = TRUE Atomic = TRUE KeepOld = TRUE CondHold = 1 VoidAtStart = FALSE TrackAdv = FALSE HoldMode = "line" EmptyWd = "revert"
+# 4915 states generated, 1280 distinct states found, 935 states left on queue.
+Error: Invariant InvTolerant is violated.
+  1 Initial predicate  seq=0  sSig=(h1 :> -1 @@ h2 :> -1 @@ h3 :> -1)  cond=TRUE  wSig={}  now=0  vSig={}  stopSet={}  banned={}  until=0 
+  2 HSignStop          sSig=(h1 :> 0 @@ h2 :> 0 @@ h3 :> 0)
+  3 Tick               cond=FALSE  now=1
+  4 Next               seq=1  stopSet={a1, a2}  until=3 
+  5 HSignWd            wSig={ [b <<1>>, at 1, m h1, i 1], [b <<1>>, at 1, m h2, i 1], [b <<1>>, at 1, m h3, i 1] }
+  6 HSignVoid          vSig={ [b <<1>>, at 1, m h1, i 1, pre FALSE], [b <<1>>, at 1, m h2, i 1, pre FALSE], [b <<1>>, at 1, m h3, i 1, pre FALSE] }  until=3

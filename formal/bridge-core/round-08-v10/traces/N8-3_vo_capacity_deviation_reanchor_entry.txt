@@ -1,0 +1,11 @@
+# N8-3_vo_capacity_deviation_reanchor_entry  (run C10_vo5_dev; module CoreV10VetoCap.tla)
+# v10 text: P-ii writes the matured head record, NOT required to be newer than act[0] ('only rec # act[0] and the age window').  The matured state lags the committed head by 21 d (allowed: <= 26 d).  act[2] (age 14 d) issues a stop; P-ii pushes act[0..2] into vo and writes the 21-d-old record; that epoch signs three catch-up rotations; the entry with 7 d of stop left is pushed out of vo (InvVo, note 4 / I-67 last clause).  Same mechanism as N7-4, now through P-ii.
+# constants: Slots = 9 VoSlots = 5 MaxProofLag = 26 ReanchorAt = 47 VIM = 26 AgedIss = 47 VCM = 1 WithStops = TRUE WithVetoes = FALSE RecoverOn = TRUE RecLo = 2 RecHi = 25 RecNewer = TRUE DevOn = TRUE DevNewer = FALSE
+# 3342 states generated, 2474 distinct states found, 1530 states left on queue.
+Error: Invariant InvVo is violated.
+  1 Initial predicate  phase=0  cells={}  cd=0  voMax=0  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0], [a -1, su 0] >>  voBad=FALSE 
+  2 Stop               act=<<[a 0, su 0], [a 7, su 0], [a 14, su 7]>>
+  3 Deviate            cd=21  act=<<[a 21, su 0], [a -1, su 0], [a -1, su 0]>>  vo=<< [a 0, su 0], [a 7, su 0], [a 14, su 7], [a -1, su 0], [a -1, su 0] >>
+  4 Rotate             act=<<[a 14, su 0], [a 21, su 0], [a -1, su 0]>>  vo=<< [a -1, su 0], [a 0, su 0], [a 7, su 0], [a 14, su 7], [a -1, su 0] >>
+  5 Rotate             act=<<[a 7, su 0], [a 14, su 0], [a 21, su 0]>>  vo=<< [a -1, su 0], [a -1, su 0], [a 0, su 0], [a 7, su 0], [a 14, su 7] >>
+  6 Rotate             voMax=7  act=<<[a 0, su 0], [a 7, su 0], [a 14, su 0]>>  vo=<< [a 21, su 0], [a -1, su 0], [a -1, su 0], [a 0, su 0], [a 7, su 0] >>  voBad=TRUE

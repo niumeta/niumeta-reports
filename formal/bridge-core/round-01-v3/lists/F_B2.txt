@@ -1,0 +1,4 @@
+B06_ad3_m_b3 ; check ; shards=3 budget=3 bribeto=m sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+B05_ad3_M_b2_recap14 ; check ; shards=3 budget=2 bribeto=M alive3recap=14 sym=s1,s2,s3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S09_si_window_b2_noovw ; check ; simode=window budget=2 bribeto=m obsoverwrite=FALSE inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S09t_si_window_b2_text ; check ; simode=window budget=2 bribeto=m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch

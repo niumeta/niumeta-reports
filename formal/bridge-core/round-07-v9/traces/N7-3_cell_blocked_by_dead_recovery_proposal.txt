@@ -1,0 +1,48 @@
+# N7-3_cell_blocked_by_dead_recovery_proposal  (run D9x_M1b_cell_ownrec; module CoreV9D1Auth.tla)
+# variant of R9-M1 (new): the cell is occupied by an EARLIER P-iii proposal for another record that can no longer execute; no P-i involved (premise blkA = FALSE); no adversary needed
+# constants: RegBug = FALSE REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = TRUE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 425750 states generated, 315717 distinct states found, 26663 states left on queue.
+Error: Invariant InvRecoverReachNoA is violated.
+  1 Initial predicate  mh=[k 0, n 10, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  rslot=NONE  t0=-1  fh=[k 0, n 10, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  blkR=FALSE  grad=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               mh=[k 1, n 10, boot 1, snap 7]  now=9  fh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  w=129  wendAt=14  t0=14  head=[k 2, n 129, boot 0, snap 14] 
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               mh=[k 2, n 129, boot 0, snap 14]  now=16  fh=[k 2, n 129, boot 0, snap 14]
+ 18 ProposeRec         rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], self TRUE, d2 TRUE ]
+ 19 Tick               now=17  wit=FALSE
+ 20 RotateHonest       be=TRUE  t0=-1  act0=[k 2, n 129, boot 0, snap 14]
+      ... 3 step(s) in which only time passes (now -> 20)
+ 24 Tick               now=21  w=10  head=[k 3, n 10, boot 0, snap 21] 
+      ... 1 step(s) in which only time passes (now -> 22)
+ 26 Tick               now=23  fh=[k 3, n 10, boot 0, snap 21]
+      ... 4 step(s) in which only time passes (now -> 27)
+ 31 Tick               now=28  head=[k 4, n 10, boot 0, snap 28] 
+      ... 1 step(s) in which only time passes (now -> 29)
+ 33 Tick               now=30  fh=[k 4, n 10, boot 0, snap 28]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 38 Tick               now=35  head=[k 5, n 10, boot 0, snap 35] 
+      ... 1 step(s) in which only time passes (now -> 36)
+ 40 Tick               now=37  fh=[k 5, n 10, boot 0, snap 35]
+      ... 4 step(s) in which only time passes (now -> 41)
+ 45 Tick               now=42  w=129  t0=42  head=[k 6, n 129, boot 0, snap 42] 
+      ... 1 step(s) in which only time passes (now -> 43)
+ 47 Tick               now=44  fh=[k 6, n 129, boot 0, snap 42]
+ 48 Tick               now=45  blkR=TRUE
+      ... 3 step(s) in which only time passes (now -> 48)
+ 52 Tick               now=49  w=10  head=[k 7, n 10, boot 0, snap 49] 
+      ... 1 step(s) in which only time passes (now -> 50)
+ 54 Tick               now=51  fh=[k 7, n 10, boot 0, snap 49]
+      ... 4 step(s) in which only time passes (now -> 55)
+ 59 Tick               now=56  head=[k 8, n 10, boot 0, snap 56] 
+      ... 1 step(s) in which only time passes (now -> 57)
+ 61 Tick               now=58  fh=[k 8, n 10, boot 0, snap 56]
+      ... 4 step(s) in which only time passes (now -> 62)
+ 66 Tick               now=63  w=129  head=[k 9, n 129, boot 0, snap 63] 
+      ... 1 step(s) in which only time passes (now -> 64)
+ 68 Tick               now=65  fh=[k 9, n 129, boot 0, snap 63]
+      ... 2 step(s) in which only time passes (now -> 67)
+ 71 Tick               now=68  head=[k 9, n 129, boot 0, snap 63]

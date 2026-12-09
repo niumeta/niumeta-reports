@@ -1,0 +1,6 @@
+[package]
+name = "bs2rfc"
+type = "bin"
+authors = [""]
+[dependencies]
+lib25519 = { path = "../lib25519" }

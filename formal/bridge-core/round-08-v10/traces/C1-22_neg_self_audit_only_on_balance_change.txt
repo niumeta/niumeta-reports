@@ -1,0 +1,7 @@
+# C1-22_neg_self_audit_only_on_balance_change  (run Sd10n_audit_onchange; module CoreV10Side.tla)
+# negative control of C.1 B #22 (R9-L1): self-audit triggered by a change of the owner's own balance: a redistribution that touches only the side tree passes the recheck and no owner looks.
+# constants: MoveMay = TRUE XLo = 0 AMAX = 1 KeyMode = "window" Hon = {"a", "b"} AuditMode = "onchange" DecodeChk = TRUE Tags = {"K", "U"}
+# 1112 states generated, 1112 distinct states found, 1096 states left on queue.
+Error: Invariant InvSelfAuditCatches is violated.
+  1 Initial predicate  sd=[a [K 0, U 0], b [K 0, U 1], z [K 1, U 1]]  keys1={}  keys2={}  tb=[a [K 0, U 0], b [K 0, U 1], z [K 1, U 1]]  prevtb=[a [K 0, U 0], b [K 0, U 1], z [K 1, U 1]]  signed=FALSE  alarm=FALSE  w=0  x=[K 0, U 0]  pv=[K 1, U 2] 
+  2 Window             sd=[a [K 0, U 0], b [K 0, U 0], z [K 0, U 0]]  keys1={ <<"a", "K", 1>>, <<"a", "U", 1>>, <<"b", "K", 1>>, <<"b", "U", 1>>, <<"z", "K", 1>>, <<"z", "U", 1>> }  signed=TRUE  w=1  pv=[K 0, U 0]

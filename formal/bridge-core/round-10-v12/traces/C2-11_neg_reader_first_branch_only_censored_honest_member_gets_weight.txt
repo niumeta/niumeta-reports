@@ -1,0 +1,8 @@
+# C2-11_neg_reader_first_branch_only_censored_honest_member_gets_weight  (run Pn12n_reader_v29_censored; module CoreV12Pin.tla)
+# CoreV12Pin, ReaderMode v29 (R11-L5)
+# constants: replay of round-9 Pn11_pin_base on CoreV12Pin: CensM={3} CENSW=1 TrackW=TRUE ReaderMode="v29" INV=TypeOK,InvZeroWeightCensored
+# 4433 states generated, 598 distinct states found, 556 states left on queue.
+Error: Invariant InvZeroWeightCensored is violated.
+  1 Initial predicate  exitReq={}  leftAt=0  val=0  now=0  waited=0  pick=FALSE  sh={}  shAt=<<0, 0, 0, 0>>  stake=<<1, 1, 1, 1>>  st="pending"  late=0  knewSucc=FALSE  wh={}  succ=0  wt=<<0, 0, 0, 0>>  exitDone={} 
+  2 Tick               now=1  waited=1  sh={4}  shAt=<<0, 0, 0, 1>>  wh={1, 2, 3}  wt=<<1, 1, 1, 0>>
+  3 Tick               leftAt=2  val=1  now=2  sh={1, 2, 4}  shAt=<<2, 2, 0, 1>>  st="filled"  exitDone={}

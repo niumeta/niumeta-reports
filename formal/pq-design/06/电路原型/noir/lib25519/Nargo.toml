@@ -1,0 +1,7 @@
+[package]
+name = "lib25519"
+type = "lib"
+authors = [""]
+[dependencies]
+bignum = { git = "https://github.com/noir-lang/noir-bignum", tag = "v0.10.0" }
+sha512 = { path = "../../sha512" }

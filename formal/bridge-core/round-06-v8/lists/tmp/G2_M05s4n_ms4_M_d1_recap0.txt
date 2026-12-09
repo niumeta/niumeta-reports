@@ -1,0 +1,1 @@
+G2_M05s4n_ms4_M_d1_recap0 ; check ;  shards=4 adv=s1:1 d1=h,M sym=s2,s3,s4 alive3recap=0 inv=TypeOK,InvStall prop= stallmax=55

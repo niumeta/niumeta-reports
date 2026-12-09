@@ -1,0 +1,8 @@
+# C.4 #23 negative controls on TWO shards (both chains adversarial): void latency 144 h / S = 72 h (VLAT 3) and 96 h / S = 48 h (VLAT 2)
+G2n_M01c_rr_vlat3 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE vlat=3 inv=TypeOK,InvStall,InvLive10 prop= stallmax=20
+G2n_M01c_rr_vlat2 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE vlat=2 inv=TypeOK,InvStall,InvLive10 prop= stallmax=20
+# the same closure without the paper reduction d1=m (the adversary also chooses h epochs)
+G2_M01c_hm_rr ; check ; shards=2 adv=s1:1,s2:1 d1=h,m sym=s1,s2 cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+G2_A02c_hm_rr ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m cooprot=TRUE coopalive=FALSE inv=TypeOK,InvStall,InvConfirm,InvConfirmP,InvLive10 prop=ExitLatch stallmax=20
+# C.1 #1 combined with cooperative rotation on two shards / two domains (PARTIAL; one honest stop)
+J1_M01c_rr_hon1 ; check ; shards=2 adv=s1:1,s2:1 d1=m sym=s1,s2 cooprot=TRUE coopalive=FALSE hon=1 inv=TypeOK,InvStall,InvHold,InvConfirm,InvConfirmP,InvLive20 prop=ExitLatch stallmax=20

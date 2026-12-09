@@ -1,0 +1,28 @@
+# C1-5_neg_older_final_entry_openable_two_writable_records  (run D12n_5a_oldfinal_pc1; module CoreV12D1Auth.tla)
+# Mode oldfinal + a D2 execution co-signature still inside its deadline'' (R11-L3)
+# constants: RegBug = FALSE ASM = 51 D2Reuse = FALSE T0Stay = FALSE SigKeep = TRUE Role = "D1" E5 = 1 DEVB = 24 StopOn = FALSE REXEC = 25 SunE = 14 RegOut = 999 SunH = 14 PEXP = 30 PiUrg = FALSE SelfOn = TRUE NoDispPi = FALSE TLOCK = 21 TP = 2 TS = "nonstrict" XSelf = "any" ESEQ = 0 VLAT = 0 CMP = "lt" EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE PLAT = 0 NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V12 = {"hold12", "pgenrole"} V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} V11 = {"pgen", "pii2", "xhead", "d2x", "hold", "apx"} ALIVE2 = 14 CapTo = 999 CosOn = FALSE MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {"d2_final", "oldfinal"} AW = 26 ExitMay = FALSE OthCap = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 LagX = 0 WithExit = FALSE
+# 93862 states generated, 31316 distinct states found, 5671 states left on queue.
+Error: Invariant PC1 is violated.
+  1 Initial predicate  head=[k 0, n 10, boot 1, snap 0]  w=10  prev=[k 0, n 10, boot 1, snap 0]  fh=[k 0, n 10, boot 1, snap 0]  act0=[k 0, n 10, boot 1, snap 0]  now=0  rslot=[ kind "none", ready 0, pgc FALSE ]  osdl=-1  osig=[k 0, n 0, boot 0, snap 0]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[k 1, n 10, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[k 1, n 10, boot 1, snap 7]  now=9
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               head=[k 2, n 129, boot 0, snap 14]  w=129  prev=[k 1, n 10, boot 1, snap 7]  now=14
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               fh=[k 2, n 129, boot 0, snap 14]  now=16
+ 18 Next               rslot=[ kind "rec", ready 37, rec [k 2, n 129, boot 0, snap 14], pgc FALSE ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 23 Tick               head=[k 3, n 129, boot 0, snap 21]  prev=[k 2, n 129, boot 0, snap 14]  now=21
+      ... 1 step(s) in which only time passes (now -> 22)
+ 25 Tick               fh=[k 3, n 129, boot 0, snap 21]  now=23
+      ... 4 step(s) in which only time passes (now -> 27)
+ 30 Tick               head=[k 4, n 129, boot 0, snap 28]  prev=[k 3, n 129, boot 0, snap 21]  now=28
+      ... 1 step(s) in which only time passes (now -> 29)
+ 32 Tick               fh=[k 4, n 129, boot 0, snap 28]  now=30
+      ... 4 step(s) in which only time passes (now -> 34)
+ 37 Tick               head=[k 5, n 129, boot 0, snap 35]  prev=[k 4, n 129, boot 0, snap 28]  now=35
+      ... 1 step(s) in which only time passes (now -> 36)
+ 39 D2PreSign          osdl=37  osig=[k 4, n 129, boot 0, snap 28]
+ 40 Tick               fh=[k 5, n 129, boot 0, snap 35]  now=37

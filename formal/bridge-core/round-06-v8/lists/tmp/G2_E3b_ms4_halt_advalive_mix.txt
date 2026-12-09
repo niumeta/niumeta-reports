@@ -1,0 +1,1 @@
+G2_E3b_ms4_halt_advalive_mix ; check ;  shards=4 halt=s1 advalive=s1:1 shardexit=TRUE sym=s2,s3,s4 inv=TypeOK,InvShardStall,InvStall,InvNoExit prop=ExitLatch stallmax=55 mixend=TRUE

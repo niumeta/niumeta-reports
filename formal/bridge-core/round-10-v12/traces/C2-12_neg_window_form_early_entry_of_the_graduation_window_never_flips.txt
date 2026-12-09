@@ -1,0 +1,10 @@
+# C2-12_neg_window_form_early_entry_of_the_graduation_window_never_flips  (run Gr12n_vec_early_window; module CoreV12Grad.tla)
+# CoreV12Grad, IiiMode window, EarlyOn (R11-L4, second vector)
+# constants: replay of round-9 Gr11_cross_segment_s on CoreV12Grad: IiiMode="window" WgConv="last" EarlyOn=TRUE WgLow=FALSE INV=TypeOK,InvNoStuck
+# 14764 states generated, 1309 distinct states found, 1077 states left on queue.
+Error: Invariant InvNoStuck is violated.
+  1 Initial predicate  lzH=-1  lz=-1  gradAt=-1  nR=<<0, 0>>  badGrad=FALSE  stuck=FALSE  ghs=-1  depBad=FALSE  clockGrad=FALSE  segFlip=FALSE  bs=FALSE  weakFlip=FALSE  zbW={}  lagDep=FALSE  lateDep=FALSE  weak11=FALSE  lastBad=-1  rI=<<0, 0, 0, 0>>  fR=<<0, 0>>  badW={}  et=0  hist=<<0, 0, 0, 0>>  bSeen=FALSE  pgb=-1  bad11=FALSE  flipMiss=FALSE  ht=0  restart=FALSE  tier=0  run=0  bsDep=FALSE  grad=FALSE  badFlip10=FALSE  gSeen=FALSE  payBad=FALSE  badFlip=FALSE 
+  2 Next               et=1  hist=<<0, 0, 0, 1>>  ht=1  run=1
+  3 Next               lz=2  nR=<<0, 262>>  rI=<<0, 0, 0, 2>>  et=2  hist=<<0, 0, 1, 1>>  ht=2  run=2
+  4 Next               lz=3  nR=<<262, 262>>  rI=<<0, 0, 2, 2>>  et=3  hist=<<0, 1, 1, 1>>  ht=3  run=3
+  5 Next               lz=4  gradAt=4  stuck=TRUE  ghs=4  rI=<<0, 2, 2, 2>>  et=4  hist=<<1, 1, 1, 1>>  ht=4  run=4  grad=TRUE  gSeen=TRUE  badFlip=FALSE

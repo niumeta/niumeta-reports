@@ -1,0 +1,22 @@
+A00_none ; check ; inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A01_min_d1 ; check ; adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A02_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A03_maj_d1 ; check ; adv=s1:1 d1=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A04_maj_d2 ; check ; adv=s1:2 d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A06_ops2_min_d1 ; check ; adv=s1:1 d1=h,m opsfail=s1:2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A07_nmdeath ; check ; nmdeath=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A07b_nmdeath_min_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m nmdeath=TRUE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A08_min_d1_vlat2 ; check ; adv=s1:1 d1=h,m vlat=2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A08b_min_d1d2_vlat2 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m vlat=2 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A09_maj_d1_noreanchor ; check ; adv=s1:1 d1=h,m,M reanchor=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A09b_M_d1_noreanchor_ms3 ; check ; shards=3 adv=s1:1 d1=h,M reanchor=FALSE inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+A12_min_d1d2_weekoff3 ; check ; adv=s1:1,s1:2 d1=h,m d2=h,m weekoff=3 inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A13_maj_d1_weekoff3 ; check ; adv=s1:1 d1=h,m,M weekoff=3 inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S01_si_forever_gate ; check ; simode=forever alive3si=gate inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S02_si_forever_window ; check ; simode=forever alive3si=window inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S03_si_forever_gate_min_d1 ; check ; simode=forever alive3si=gate adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S04_si_forever_window_min_d1 ; check ; simode=forever alive3si=window adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm prop=ExitLatch
+S05_si_window_none ; check ; simode=window inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S06_si_window_min_d1 ; check ; simode=window adv=s1:1 d1=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+S07_si_window_min_d1d2 ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m inv=TypeOK,InvStall,InvConfirm,InvNoExit prop=ExitLatch
+A05_maj_d1d2 ; check ; adv=s1:1,s1:2 d1=h,m,M d2=h,m,M inv=TypeOK,InvStall,InvConfirm prop=ExitLatch

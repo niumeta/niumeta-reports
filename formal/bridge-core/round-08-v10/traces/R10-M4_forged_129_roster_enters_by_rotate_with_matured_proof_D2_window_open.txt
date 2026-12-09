@@ -1,0 +1,11 @@
+# R10-M4_forged_129_roster_enters_by_rotate_with_matured_proof_D2_window_open  (run D10x_R10M4_rotate_d2open; module CoreV10D1Auth.tla)
+# v10 text, D2 window OPEN (P-iii unusable by rule), D2 = foundation co-signs checkpoints.  A captured small Working finalises a block with a forged 129 roster (committed record, f = 2); it matures (the balance witnesses check balances, not the roster); the small act[0] rotates to it with the matured proof (path i).  The D2-window precondition of note 22 guards only P-iii.
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10} D2On = TRUE ELEN = {7} RForge = "d2cap" Coop = FALSE D2Cap = TRUE RPROP = 3 TMAX = 70 WithExit = FALSE
+# 148 states generated, 59 distinct states found, 10 states left on queue.
+Error: Invariant PCF is violated.
+  1 Initial predicate  head=[f 0, k 0, n 10, boot 1, snap 0]  w=10  fh=[f 0, k 0, n 10, boot 1, snap 0]  act0=[f 0, k 0, n 10, boot 1, snap 0]  now=0  mh=[f 0, k 0, n 10, boot 1, snap 0]
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[f 2, k 1, n 129, boot 1, snap 7]  now=7
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               fh=[f 2, k 1, n 129, boot 1, snap 7]  now=9  mh=[f 2, k 1, n 129, boot 1, snap 7]
+ 11 RotateHonest       act0=[f 2, k 1, n 129, boot 1, snap 7]

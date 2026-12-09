@@ -1,0 +1,4 @@
+0 hfd=2 fd=11 ve=0 
+1 cond=TRUE on=TRUE sa=1 su=6 hin=44
+2 hbn=1 ain=44 bl=1 on=TRUE qf=TRUE hfd=1 fd=1 sa=2 su=6 nst=1 hin=43 uf=1 ve=0 
+3 hbn=44 cond=TRUE hfd=2 brakeWeak=TRUE abn=44

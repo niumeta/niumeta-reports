@@ -1,0 +1,22 @@
+# R10-M1_P-iii_executor_writes_the_oldest_candidate  (run D10x_R10M1_pick_oldest; module CoreV10D1Auth.tla)
+# v10 text, Working stays at 129.  At readyAt the proposal record is 21..24 d old and newer final 129 records exist; the executor (anybody) writes the proposal record itself (its self-proof is reusable): remaining epoch age 26 - age <= 5 d (measured maximum age at write: 25 d with one voided veto, D10x_R10M1_left_measure), although a record of age <= 9 d was available.  D10x_R10M1_four_candidates: four different admissible records at one execution.
+# constants: RegBug = FALSE T0Stay = FALSE DEVB = 24 REXEC = 25 SunE = 14 SunH = 14 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 XSelf = "latest" VLAT = 0 EXITD = 35 VK = 0 GradMay = FALSE D2Closed = TRUE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE V10 = {"sp", "ord", "disp", "dead", "xsel", "d2w"} ALIVE2 = 14 MAXAGE = 26 WithRepl = FALSE EPOCH = 7 SmallCap = FALSE Mode = {} AW = 26 ExitMay = FALSE Cap129 = FALSE FN = {10, 129} D2On = TRUE ELEN = {7} RForge = "none" Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 3610 states generated, 1504 distinct states found, 97 states left on queue.
+Error: Invariant PM1 is violated.
+  1 Initial predicate  head=[snap 0, k 0, n 10, boot 1]  act0=[snap 0, k 0, n 10, boot 1]  now=0  minLeft=99  rslot=[ kind "none", ready 0, rec [snap 0, k 0, n 0, boot 0], a0 [snap 0, k 0, n 0, boot 0] ]  c129={}
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               head=[snap 7, k 1, n 10, boot 1]  now=7
+      ... 5 step(s) in which only time passes (now -> 12)
+ 14 RotateHonest       act0=[snap 7, k 1, n 10, boot 1]
+      ... 1 step(s) in which only time passes (now -> 13)
+ 16 Tick               head=[snap 14, k 2, n 129, boot 0]  now=14  c129={[snap 14, k 2, n 129, boot 0]}
+      ... 2 step(s) in which only time passes (now -> 16)
+ 19 ProposeRec         rslot=[ kind "rec", ready 37, rec [snap 14, k 2, n 129, boot 0], a0 [snap 0, k 0, n 0, boot 0] ]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 24 Tick               head=[snap 21, k 3, n 129, boot 0]  now=21  c129={ [snap 14, k 2, n 129, boot 0], [snap 21, k 3, n 129, boot 0] }
+      ... 6 step(s) in which only time passes (now -> 27)
+ 31 Tick               head=[snap 28, k 4, n 129, boot 0]  now=28  c129={ [snap 14, k 2, n 129, boot 0], [snap 21, k 3, n 129, boot 0], [snap 28, k 4, n 129, boot 0] }
+      ... 6 step(s) in which only time passes (now -> 34)
+ 38 Tick               head=[snap 35, k 5, n 129, boot 0]  now=35  c129={ [snap 14, k 2, n 129, boot 0], [snap 21, k 3, n 129, boot 0], [snap 28, k 4, n 129, boot 0], [snap 35, k 5, n 129, boot 0] }
+      ... 2 step(s) in which only time passes (now -> 37)
+ 41 ExecRec            act0=[snap 14, k 2, n 129, boot 0]  minLeft=3  rslot=[ kind "none", ready 0, rec [snap 0, k 0, n 0, boot 0], a0 [snap 0, k 0, n 0, boot 0] ]

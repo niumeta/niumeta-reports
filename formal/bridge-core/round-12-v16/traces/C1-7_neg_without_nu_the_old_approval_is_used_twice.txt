@@ -1,0 +1,14 @@
+# C1-7_neg_without_nu_the_old_approval_is_used_twice  (run N16n_a_stale_nonu; module CoreV16Nu.tla)
+# CoreV16Nu, Mode nonu: after the veto cancelled the proposal the adversary re-proposes with the same approval
+# constants: RS = 1 E5 = 1 PRE = 2 PEXP = 30 AdvOp = TRUE TLOCK = 21 VLAT = 1 VK = 0 VG = 3 Aged = FALSE Mode = {"nonu"} AW = 26 NearOp = FALSE NMAX = 12 FL = 1 HK = 2 TMAX = 120 AdvPi = FALSE
+# 154 states generated, 147 distinct states found, 8 states left on queue.
+Error: Invariant InvNoStaleApproval is violated.
+  1 Initial predicate  done=FALSE  bumpEp=0  gst="none"  chg=0  happ=[v -9, dl -1]  piVeto=FALSE  nu=0  now=0  reuse=0  gready=-1  rev=0  bumpTot=0  gv=-1  nuF=0  stale=0  doneAt=-1  gbad=FALSE  aapp=[v 0, dl 26]  hx=[v -9, dl -1]  vleft=0  vetoes={}  bumpMax=0  cellF=[k 0, v 0, ready 0, own "n"]  badExec=FALSE  cell=[k 0, v 0, ready 0, own "n"] 
+      ... 1 step(s) in which only time passes (now -> 1)
+  3 AProp              chg=1  nu=1  reuse=1  cell=[k 2, v 0, ready 22, own "a"] 
+  4 HVeto              vetoes={[k 2, v 0, void -1, since 1, by "h"]}
+  5 Tick               now=2  nuF=1  cellF=[k 2, v 0, ready 22, own "a"]
+  6 HSign              happ=[v 1, dl 28]
+      ... 2 step(s) in which only time passes (now -> 4)
+  9 Cancel             cell=[k 0, v 0, ready 0, own "n"] 
+ 10 AProp              chg=4  nu=2  reuse=2  cell=[k 2, v 0, ready 25, own "a"]

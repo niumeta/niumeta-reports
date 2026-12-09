@@ -1,0 +1,27 @@
+# R9-H2a_forged_129_record_keeps_authority_after_BOOT_SUNSET_ETH  (run D9x_H2a_forged129_sunset; module CoreV9D1Auth.tla)
+# R9-H2 (a) on v9 text: an in-window small epoch rotates by signature alone to a forged n = 129 record; approve is accepted at / after BOOT_SUNSET_ETH
+# constants: RegBug = FALSE REXEC = 25 SunE = 35 SunH = 35 PEXP = 30 SelfOn = TRUE TLOCK = 21 TP = 2 EXITD = 35 GradMay = FALSE NVals = {10, 129} OtherStall = FALSE WitBreak = FALSE ALIVE2 = 14 MAXAGE = 26 EPOCH = 7 SmallCap = TRUE Mode = {} AW = 26 ExitMay = FALSE FN = {10, 129} D2On = TRUE Coop = FALSE D2Cap = FALSE RPROP = 3 TMAX = 84 WithExit = FALSE
+# 277442 states generated, 42011 distinct states found, 3777 states left on queue.
+Error: Invariant InvAuthHardCap is violated.
+  1 Initial predicate  mh=[k 0, n 10, boot 1, snap 0]  be=FALSE  now=0  w=10  slot=NONE  wit=TRUE  wendAt=-1  lateForged=FALSE  rslot=NONE  t0=-1  fh=[k 0, n 10, boot 1, snap 0]  exited=FALSE  blkA=FALSE  blkK=FALSE  ovhF=0  blkR=FALSE  grad=FALSE  act0=[k 0, n 10, boot 1, snap 0]  head=[k 0, n 10, boot 1, snap 0] 
+      ... 6 step(s) in which only time passes (now -> 6)
+  8 Tick               now=7  head=[k 1, n 10, boot 1, snap 7] 
+      ... 1 step(s) in which only time passes (now -> 8)
+ 10 Tick               mh=[k 1, n 10, boot 1, snap 7]  now=9  fh=[k 1, n 10, boot 1, snap 7]
+      ... 4 step(s) in which only time passes (now -> 13)
+ 15 Tick               now=14  head=[k 2, n 10, boot 1, snap 14] 
+      ... 1 step(s) in which only time passes (now -> 15)
+ 17 Tick               mh=[k 2, n 10, boot 1, snap 14]  now=16  fh=[k 2, n 10, boot 1, snap 14]
+      ... 4 step(s) in which only time passes (now -> 20)
+ 22 Tick               now=21  head=[k 3, n 10, boot 1, snap 21] 
+      ... 1 step(s) in which only time passes (now -> 22)
+ 24 Tick               mh=[k 3, n 10, boot 1, snap 21]  now=23  fh=[k 3, n 10, boot 1, snap 21]
+      ... 3 step(s) in which only time passes (now -> 26)
+ 28 RotateForged       act0=[k 3, n 129, f TRUE, boot 1, snap 21]
+      ... 1 step(s) in which only time passes (now -> 27)
+ 30 Tick               now=28  head=[k 4, n 10, boot 1, snap 28] 
+      ... 1 step(s) in which only time passes (now -> 29)
+ 32 Tick               mh=[k 4, n 10, boot 1, snap 28]  now=30  fh=[k 4, n 10, boot 1, snap 28]
+      ... 4 step(s) in which only time passes (now -> 34)
+ 37 Tick               now=35  wendAt=35  head=[k 5, n 10, boot 0, snap 35] 
+ 38 Approve            lateForged=TRUE  head=[k 5, n 10, boot 0, snap 35]

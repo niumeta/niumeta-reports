@@ -1,0 +1,8 @@
+# R9-M3_ADD_shard_without_trust_window  (run A9x_M3_add_after_end; module CoreV9Add.tla)
+# R9-M3 on v9 text: after the first graduation / the backstop a shard whose D1 act[0] is a small epoch (no trust window, no authority) is added; shardCount = 2, okCount <= 1: authorized is false for every action
+# constants: MAXS = 2 NewN = {10, 129} EndMay = TRUE
+# 7 states generated, 7 distinct states found, 0 states left on queue.
+Error: Action property AddKeepsGov is violated.
+  1 Initial predicate  ended=FALSE  elig=<<TRUE, FALSE>>  reg={1}  n=<<129, 0>> 
+  2 End                ended=TRUE
+  3 Add                reg={1, 2}  n=<<129, 10>>

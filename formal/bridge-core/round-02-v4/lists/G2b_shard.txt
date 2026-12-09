@@ -1,0 +1,6 @@
+# M-1 per-shard exit with "the captured domain keeps signing alive" (AdvAlive: alive signature of the chain is the adversary's, no stop powers)
+G2_E1b_ms3_halt_advalive ; check ; shards=3 halt=s1 advalive=s1:1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall,InvConfirm,InvNoExit prop=ExitLatch,ShardExitLatch
+G2_E1bx_ms3_halt_advalive_reach ; check ; shards=3 halt=s1 advalive=s1:1 shardexit=TRUE inv=TypeOK,InvNoShardExit prop=
+G2_E1bn_ms3_halt_advalive_alive2global ; check ; shards=3 halt=s1 advalive=s1:1 shardexit=TRUE alive2=global inv=TypeOK,InvShardStall prop=
+G2_E1bd_ms3_halt_advalive2 ; check ; shards=3 halt=s1 advalive=s1:1,s1:2 shardexit=TRUE inv=TypeOK,InvShardStall prop=
+G2_E4b_ms2_halt_advalive ; check ; shards=2 halt=s1 advalive=s1:1 shardexit=TRUE inv=TypeOK,InvShardStall,InvStall,InvNoExit prop=ExitLatch

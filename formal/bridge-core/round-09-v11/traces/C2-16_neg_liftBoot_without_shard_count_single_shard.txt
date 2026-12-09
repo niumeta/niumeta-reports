@@ -1,0 +1,10 @@
+# C2-16_neg_liftBoot_without_shard_count_single_shard  (run Q11n_lift_nocount_cap; module CoreV11Quota.tla)
+# LiftMode = nocount, ForgePV, one shard: ceiling lifted, vault above TVL_CAP_INITIAL
+# constants: RegLie = FALSE LiftMode = "nocount" PerShard = TRUE NSet = {3, 10, 262} ForgePV = TRUE G2Mode = "v11" M = 3 K = 2 EligMode = "v11" G = 3 SUNE = 10 BACK = 9 AMAX = 2 Act2Hi = 99 NH = 2 ExitMay = FALSE TightMode = "v11" Act2Lo = 99 HaltOK = FALSE Fast = FALSE TMAX = 8
+# 7972 states generated, 1831 distinct states found, 1278 states left on queue.
+Error: Invariant InvCapBound is violated.
+  1 Initial predicate  bal=0  lifted=FALSE  liftCnt=0  et=0  cap=5  tier=<<0, 0>>
+  2 Next               et=1
+  3 Next               et=2  tier=<<3, 0>>
+  4 Lift               lifted=TRUE  liftCnt=1
+  5 RaiseCap           cap=10

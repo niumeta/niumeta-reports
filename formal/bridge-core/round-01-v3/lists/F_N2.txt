@@ -1,0 +1,6 @@
+N05f_si_norecw_min_d1_noovw ; check ; simode=window adv=s1:1 d1=h,m obsoverwrite=FALSE mut=NO_RECOVER_W inv=TypeOK,InvNoExit prop=
+N06f_si_nogate_min_d1_noovw ; check ; simode=window adv=s1:1 d1=h,m obsoverwrite=FALSE mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06bf_si_nogate_min_d1d2_noovw ; check ; simode=window adv=s1:1,s1:2 d1=h,m d2=h,m obsoverwrite=FALSE mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06cf_si_nogate_min_d1_vlat2_noovw ; check ; simode=window adv=s1:1 d1=h,m vlat=2 obsoverwrite=FALSE mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=
+N06df_si_v3_min_d1_vlat2_noovw ; check ; simode=window adv=s1:1 d1=h,m vlat=2 obsoverwrite=FALSE inv=TypeOK,InvNoExit prop=
+N06r_si_nogate_min_d1_recoverresets ; check ; simode=window adv=s1:1 d1=h,m recoverresets=TRUE mut=NO_SI_GATE inv=TypeOK,InvNoExit prop=

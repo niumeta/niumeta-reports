@@ -1,0 +1,6 @@
+# C.4 #24 / #25 with the reduction "maxalive" (alivemax=TRUE: every chain whose alive signature is the adversary's choice signs; this is the
+# exit-latest strategy, and the non-alive variables do not read the alive clock, so InvStall / InvDuty / InvConfirm(P) under it imply the same under any strategy)
+RM_C12_M_coop1w_alivemax ; check ; adv=s1:1 d1=h,M coopalive=TRUE alivemax=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+RM_C12_M_coop1w ; check ; adv=s1:1 d1=h,M coopalive=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+G4_M_coop_stall_am ; check ; adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE alivemax=TRUE inv=TypeOK,InvStall,InvConfirm,InvConfirmP prop=ExitLatch stallmax=55
+G4_M_coop_duty_am ; check ; adv=s1:1 d1=M cooprot=TRUE coopalive=TRUE alivemax=TRUE reclen=30 svcmax=3 inv=TypeOK,InvDuty,InvConfirmP prop= track=0

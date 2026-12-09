@@ -1,0 +1,6 @@
+LQ(){ n=$1; inv=$2; shift 2; ./gen.sh CoreV4LQ "$n" "$inv,TrackWait,TrackLive" "" "$@" >/dev/null; }
+K(){ echo "GateL = $1" "Anchor = $2" "GateQ = $3" "D49b = $4" "Adv = \"$5\"" "Flood = $6" "OutMax = $7" "EthOutMax = $8" "AllowServe = $9" "Sparse = TRUE" "ModeSet = ${MS:-{\}}" "LAbs = ${LA:-FALSE}"; }
+for o in 85 86 87 88 89 90 91; do LQ Q6_hon_ethout${o}_flood1 InvNoExit $(K TRUE TRUE TRUE TRUE none 1 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+for o in 96 100 104 108 110 111 112 113 114 116; do LQ Q6_hon_ethout${o}_flood0 InvNoExit $(K TRUE TRUE TRUE TRUE none 0 0 $o FALSE) "WaitMax = 160" "RealMin = 0" "WCAP = 161"; done
+./batch4.sh lists/G2b_shard.txt 6 1500m
+TMO=600 ./batch4.sh lists/G9_tail.txt 8 1500m

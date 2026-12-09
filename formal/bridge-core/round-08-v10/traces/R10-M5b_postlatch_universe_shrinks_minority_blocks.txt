@@ -1,0 +1,12 @@
+# R10-M5b_postlatch_universe_shrinks_minority_blocks  (run L10x_R10M5b_postlatch_small_block; module CoreV10Latch.tla)
+# v10 text.  The latch is set with n >= LN; honest community guardians leave (Draining); with the universe below LN a few abstaining identities (ad < n / 3 + 1) block every payout; the latch cannot be cleared.
+# constants: InheritMode = "both" HMAX = 6 ReplMay = TRUE ShrinkMay = TRUE LN = 8 RUN = 2 CapOn = TRUE AMAX = 3 DIV = 16 F0 = 4 LatchMode = "v10" AdvE = FALSE PreConf = "stop" OffMay = TRUE TMAX = 10
+# 7710 states generated, 218 distinct states found, 119 states left on queue.
+Error: Invariant ProbeNoPostLatchBlockSmall is violated.
+  1 Initial predicate  latched=FALSE  lq=-1  advStop=FALSE  ad=0  forged=FALSE  nAtLatch=0  stopped=FALSE  forgedPostNoG=FALSE  w=0  qrun=0  qmet=FALSE  hc=0  run=0  postBad=FALSE  blk=FALSE  absPre=FALSE 
+  2 Grow               w=1  hc=1
+  3 Grow               w=2  hc=2
+  4 Grow               w=3  hc=3
+  5 Grow               w=4  qrun=1  hc=4  run=1
+  6 Grow               latched=TRUE  lq=2  nAtLatch=8  w=5  qrun=2  qmet=TRUE  run=2
+  7 Grow               ad=2  w=6  hc=0  blk=TRUE  absPre=FALSE

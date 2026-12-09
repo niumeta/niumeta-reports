@@ -1,0 +1,10 @@
+# N8-7_forged_graduation_bit_flips_with_bad_window_in_last_G  (run Gr10o_v10_forged_cleanG; module CoreV10Grad.tla)
+# observation: with the v10 cross-check a FORGED graduation bit (PV wholly compromised) flips the tier although an unqualified window was installed within the last G windows - the forger also chooses grad_height (W_g) so that lastBadW falls outside [W_g - (G - 1), W_g].  The v9 form (lastBad + G <= current window) did not allow this.
+# constants: NSet = {3, 9, 262} GradMode = "run" ForgePV = TRUE TrackBad = TRUE M = 4 K = 3 G = 4 SUNE = 11 BACK = 9 NH = 2 GateMut = "none" Elig = TRUE CrossMode = "v10" HaltOK = TRUE TMAX = 14
+# 817002 states generated, 8605 distinct states found, 7080 states left on queue.
+Error: Invariant InvForgedFlipCleanG is violated.
+  1 Initial predicate  gradAt=-1  nR=<<0, 0>>  badGrad=FALSE  depBad=FALSE  clockGrad=FALSE  bs=FALSE  weakFlip=FALSE  lagDep=FALSE  lateDep=FALSE  lastBad=-1  rI=<<0, 0, 0, 0>>  fR=<<0, 0>>  badW={}  et=0  hist=<<0, 0, 0, 0>>  bSeen=FALSE  flipMiss=FALSE  ht=0  restart=FALSE  tier=0  run=0  bsDep=FALSE  grad=FALSE  badFlip10=FALSE  gSeen=FALSE  payBad=FALSE  badFlip=FALSE 
+  2 Next               nR=<<0, 9>>  lastBad=1  badW={1}  et=1  ht=1
+  3 Next               nR=<<9, 262>>  rI=<<0, 0, 0, 2>>  et=2  hist=<<0, 0, 0, 1>>  ht=2  run=1
+  4 Next               nR=<<262, 262>>  rI=<<0, 0, 2, 2>>  et=3  hist=<<0, 0, 1, 1>>  ht=3  run=2
+  5 Next               weakFlip=TRUE  rI=<<0, 2, 2, 2>>  et=4  hist=<<0, 1, 1, 1>>  ht=4  tier=2  run=3  badFlip10=TRUE  gSeen=TRUE  badFlip=TRUE

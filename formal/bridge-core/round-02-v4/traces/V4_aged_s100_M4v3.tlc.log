@@ -1,0 +1,224 @@
+TLC2 Version 2.19 of 08 August 2024 (rev: 5a47802)
+Running breadth-first search Model-Checking with fp 46 and seed 7148460612338110065 with 6 workers on 96 cores with 1437MB heap and 1024MB offheap memory [pid: 2220307] (Linux 6.17.0-35-generic amd64, Ubuntu 17.0.21.1 x86_64, OffHeapDiskFPSet, DiskStateQueue).
+Parsing file 〈模型目录〉/v4/runs/V4_aged_s100_M4v3/MC_V4_aged_s100_M4v3.tla
+Parsing file 〈模型目录〉/v4/CoreV4Veto.tla
+Parsing file 〈模型目录〉/v4/runs/V4_aged_s100_M4v3/jtmp/Integers.tla
+Parsing file 〈模型目录〉/v4/runs/V4_aged_s100_M4v3/jtmp/Sequences.tla
+Parsing file 〈模型目录〉/v4/runs/V4_aged_s100_M4v3/jtmp/FiniteSets.tla
+Parsing file 〈模型目录〉/v4/runs/V4_aged_s100_M4v3/jtmp/Naturals.tla
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module CoreV4Veto
+Semantic processing of module MC_V4_aged_s100_M4v3
+Starting... (2026-11-27 16:11:57)
+Computing initial states...
+Finished computing initial states: 1 distinct state generated at 2026-11-27 16:11:57.
+Error: Invariant InvV1 is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+/\ t = 0
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ narrow = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -114, typ |-> "h", ban |-> FALSE],
+      [snap |-> -107, typ |-> "h", ban |-> FALSE],
+      [snap |-> -100, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {}
+/\ budget = 0
+
+State 2: <Next line 180, col 12 to line 186, col 48 of module CoreV4Veto>
+/\ t = 1
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ narrow = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -114, typ |-> "h", ban |-> FALSE],
+      [snap |-> -107, typ |-> "h", ban |-> FALSE],
+      [snap |-> -100, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {[i |-> 3, voided |-> FALSE, since |-> 0, c |-> 1, by |-> "o", cd |-> 0]}
+/\ budget = 0
+
+State 3: <Next line 180, col 12 to line 186, col 48 of module CoreV4Veto>
+/\ t = 2
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ narrow = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -114, typ |-> "h", ban |-> FALSE],
+      [snap |-> -107, typ |-> "h", ban |-> FALSE],
+      [snap |-> -100, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {[i |-> 3, voided |-> FALSE, since |-> 0, c |-> 1, by |-> "o", cd |-> 0]}
+/\ budget = 0
+
+State 4: <Next line 180, col 12 to line 186, col 48 of module CoreV4Veto>
+/\ t = 3
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "pend"
+/\ lateAct = FALSE
+/\ narrow = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -114, typ |-> "h", ban |-> FALSE],
+      [snap |-> -107, typ |-> "h", ban |-> FALSE],
+      [snap |-> -100, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {[i |-> 3, voided |-> FALSE, since |-> 0, c |-> 1, by |-> "o", cd |-> 0]}
+/\ budget = 0
+
+State 5: <Next line 180, col 12 to line 186, col 48 of module CoreV4Veto>
+/\ t = 4
+/\ lastVoid = -1000
+/\ stopAt = << << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >>,
+   << -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000,
+      -1000 >> >>
+/\ st = "cancel"
+/\ lateAct = FALSE
+/\ narrow = FALSE
+/\ voidedE = {}
+/\ eps = << << [snap |-> -114, typ |-> "h", ban |-> FALSE],
+      [snap |-> -107, typ |-> "h", ban |-> FALSE],
+      [snap |-> -100, typ |-> "h", ban |-> FALSE] >>,
+   << [snap |-> -14, typ |-> "h", ban |-> FALSE],
+      [snap |-> -7, typ |-> "h", ban |-> FALSE],
+      [snap |-> 0, typ |-> "h", ban |-> FALSE] >> >>
+/\ vetoes = {[i |-> 3, voided |-> FALSE, since |-> 0, c |-> 1, by |-> "o", cd |-> 1]}
+/\ budget = 0
+
+58 states generated, 48 distinct states found, 16 states left on queue.
+The depth of the complete state graph search is 10.
+The average outdegree of the complete state graph is 2 (minimum is 1, the maximum 5 and the 95th percentile is 3).
+Finished in 00s at (2026-11-27 16:11:57)
+exit=12 wall=2s

@@ -1,0 +1,15 @@
+# R10-M5a_prelatch_adversary_identities_reach_threshold_and_stop_the_bridge  (run L10x_R10M5a_prelatch_conflict_stop; module CoreV10Latch.tla)
+# v10 text (conflict evidence sets the evidence-type stop also before the latch).  Scaled: 4 foundation seats; the adversary registers 9 identities at the net-increase cap (1 per window): n = 13, T = 9; they sign a recheck of a different digest than the honest expert layer; reportCrossConflict => stop.  Real numbers: 49 identities beside the 24 (n = 73, T* = 49), 16 windows + 7 key age (stats10.out).
+# constants: InheritMode = "both" HMAX = 0 ReplMay = TRUE ShrinkMay = FALSE LN = 8 RUN = 2 CapOn = TRUE AMAX = 9 DIV = 16 F0 = 4 LatchMode = "v10" AdvE = FALSE PreConf = "stop" OffMay = TRUE TMAX = 10
+# 1845 states generated, 491 distinct states found, 135 states left on queue.
+Error: Invariant ProbeNoAdvStopPreLatch is violated.
+  1 Initial predicate  latched=FALSE  lq=-1  advStop=FALSE  ad=0  forged=FALSE  nAtLatch=0  stopped=FALSE  forgedPostNoG=FALSE  w=0  qrun=0  qmet=FALSE  hc=0  run=0  postBad=FALSE  blk=FALSE  absPre=FALSE 
+  2 Grow               ad=1  w=1
+  3 Grow               ad=2  w=2
+  4 Grow               ad=3  w=3
+  5 Grow               ad=4  w=4
+  6 Grow               ad=5  w=5
+  7 Grow               ad=6  w=6
+  8 Grow               ad=7  w=7
+  9 Grow               ad=8  w=8
+ 10 Grow               advStop=TRUE  ad=9  stopped=TRUE  w=9  absPre=FALSE
