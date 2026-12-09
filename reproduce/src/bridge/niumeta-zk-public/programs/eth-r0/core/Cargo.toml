@@ -1,0 +1,9 @@
+[package]
+name = "niumeta-eth-r0-core"
+version = "0.1.0"
+edition = "2021"
+description = "Witness parser, rule set and public-value encoders (P3-A §10.11), BLS supplied by caller"
+
+[dependencies]
+blake3 = { version = "=1.8.5", default-features = false }
+sha3 = { version = "=0.10.9", default-features = false }

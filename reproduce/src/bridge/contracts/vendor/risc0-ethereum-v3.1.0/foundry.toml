@@ -1,0 +1,17 @@
+# Build profile for vendored risc0/risc0-ethereum tag v3.1.0 (commit ff30da77…) contracts.
+# Mirrors upstream contracts/foundry.toml compiler options exactly (P3-C, 2026-11-09): solc 0.8.26,
+# via_ir, cancun, optimizer_runs 10000, bytecode_hash = "none" (CBOR keeps only the solc version).
+# Runtime code of RiscZeroGroth16Verifier built here is byte-identical (immutables masked; full
+# equality after deploying with the ControlID constructor args) to the official Ethereum mainnet
+# deployment 0x8c915b5071206C6E328BC18529586c513408aB3b (3.1.0, selector 0xe71e6620) — see VENDOR.md.
+[profile.default]
+src = "src"
+out = "out"
+libs = ["../../lib"]
+remappings = ["openzeppelin/=../../lib/openzeppelin-contracts/"]
+solc = "0.8.26"
+via_ir = true
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 10000
+bytecode_hash = "none"

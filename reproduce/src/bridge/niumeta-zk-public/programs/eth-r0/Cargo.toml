@@ -1,0 +1,9 @@
+# Independent RISC Zero 3.1.0 (GHSA-g6qg-9j8p-7j87 fix; was 3.0.6) implementation of the NiuMeta -> Ethereum withdrawal-batch (0xE1)
+# and keep-alive / shard-activation (0xE2) guests. Implemented from P3-A §10 / §10.11 only.
+[workspace]
+resolver = "2"
+members = ["core", "host", "methods"]
+exclude = ["methods/guest"]
+
+[profile.release]
+opt-level = 3

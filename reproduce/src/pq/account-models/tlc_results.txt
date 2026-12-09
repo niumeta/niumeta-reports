@@ -1,0 +1,84 @@
+d01_phone_lost | 336 distinct states found | Model checking completed. No error has been found.
+d02_phone_lost_thief_K | 608 distinct states found | Model checking completed. No error has been found.
+d03_lost_all_guard | 179 distinct states found | Model checking completed. No error has been found.
+d04_ind_phone_lost | 200 distinct states found | Model checking completed. No error has been found.
+d05_ind_lost_all_guard | 812 distinct states found | Model checking completed. No error has been found.
+d06_mnemonic_noguard | 1052 distinct states found | Model checking completed. No error has been found.
+d07_mnemonic_guard | 862 distinct states found | Model checking completed. No error has been found.
+d08_m_captured | 2295 distinct states found | Model checking completed. No error has been found.
+d09_stolenK_remote | 576 distinct states found | Model checking completed. No error has been found.
+d10_stolenK_asleep | 190376 distinct states found | Model checking completed. No error has been found.
+d11_mnemonic_asleep | 313578 distinct states found | Model checking completed. No error has been found.
+d12_devonly_thief_K | 1282 distinct states found | Model checking completed. No error has been found.
+d13_ind_backup_stolen | 184 distinct states found | Model checking completed. No error has been found.
+d14_ind_mnemonic | 192 distinct states found | Model checking completed. No error has been found.
+d15_phone_stolen_unlocked_guard | 1377 distinct states found | Model checking completed. No error has been found.
+d16_phone_stolen_nodev_guard | 740 distinct states found | Model checking completed. No error has been found.
+d17_phone_stolen_to_indep | 1377 distinct states found | Model checking completed. No error has been found.
+dx1_K_resets | 2104 distinct states found | Error: Invariant DevLate is violated.
+dx2_short_reset | 1378 distinct states found | Error: Action property DevWaited is violated.
+dx3_no_cancel | 1824 distinct states found | Error: Invariant NeverDev is violated.
+dx4_old_key_suspended | 2 distinct states found | Error: Invariant KeepDev is violated.
+dx5_no_digest | 464 distinct states found | Error: Invariant NeverDev is violated.
+dx6_guardian_cannot_reset | 363 distinct states found | Error: Temporal property Recovers was violated.
+dx7_rereg_with_record | 27 distinct states found | Error: Invariant NeverDev is violated.
+dx8_indep_keeps_backup | 1701 distinct states found | Error: Temporal property Recovers was violated.
+dy1_mnemonic_asleep_gets_dev | 3810 distinct states found | Error: Invariant NeverDev is violated.
+dy2_stolenK_asleep_gets_dev | 2723 distinct states found | Error: Invariant NeverDev is violated.
+dy3_never_registered | 45 distinct states found | Error: Invariant NeverDev is violated.
+dy4_phone_lost_K_only | 40 distinct states found | Error: Temporal property Recovers was violated.
+dy5_phone_stolen_noguard | 26716 distinct states found | Error: Temporal property Recovers was violated.
+dy6_phone_stolen_exact_m | 38262 distinct states found | Error: Temporal property Recovers was violated.
+dy7_phone_lost_noguard | 7 distinct states found | Error: Temporal property Recovers was violated.
+dy8_phone_lost_m_captured | 30503 distinct states found | Error: Temporal property Recovers was violated.
+g01_gate | 238520 distinct states found | Model checking completed. No error has been found.
+g02_gate_long | 568604 distinct states found | Model checking completed. No error has been found.
+gx1_digest_only | 365 distinct states found | Error: Invariant PureEqualsEager is violated.
+gx2_one_bit | 151 distinct states found | Error: Invariant PureEqualsEager is violated.
+gx3_late_void | 828 distinct states found | Error: Invariant PureEqualsEager is violated.
+gx4_keep_on_cancel | 511 distinct states found | Error: Invariant PureEqualsEager is violated.
+latch_drop_wait | 644 distinct states found | Error: Invariant PureEqualsEager is violated.
+latch_off0 | 202 distinct states found | Error: Invariant PureEqualsEager is violated.
+latch_off1 | 73285 distinct states found | Model checking completed. No error has been found.
+latch_off2 | 242 distinct states found | Error: Invariant PureEqualsEager is violated.
+latch_void_cools | 3723 distinct states found | Error: Invariant PureEqualsEager is violated.
+L_d02_phone_lost_thief_K | 928 distinct states found | Model checking completed. No error has been found.
+L_d03_lost_all_guard | 235 distinct states found | Model checking completed. No error has been found.
+L_d07_mnemonic_guard | 1182 distinct states found | Model checking completed. No error has been found.
+L_d15_phone_stolen_unlocked_guard | 1793 distinct states found | Model checking completed. No error has been found.
+L_s04_mnemonic_guard | 2322 distinct states found | Model checking completed. No error has been found.
+L_s05_m_captured | 3519 distinct states found | Model checking completed. No error has been found.
+L_s06_K_gone_m_captured | 7643 distinct states found | Model checking completed. No error has been found.
+L_s14_forge_noguard | 904 distinct states found | Model checking completed. No error has been found.
+L_s16_ind_forge | 1287 distinct states found | Model checking completed. No error has been found.
+L_s21_lost_all_alarm | 1228 distinct states found | Model checking completed. No error has been found.
+L_s22_ind_K_gone_alarm | 1228 distinct states found | Model checking completed. No error has been found.
+s01_stolenK | 1130 distinct states found | Model checking completed. No error has been found.
+s02_K_gone | 860 distinct states found | Model checking completed. No error has been found.
+s04_mnemonic_guard | 1682 distinct states found | Model checking completed. No error has been found.
+s05_m_captured | 2295 distinct states found | Model checking completed. No error has been found.
+s06_K_gone_m_captured | 4995 distinct states found | Model checking completed. No error has been found.
+s09_ind_mnemonic | 349 distinct states found | Model checking completed. No error has been found.
+s10_ind_K_gone | 378 distinct states found | Model checking completed. No error has been found.
+s11_ind_backup | 69 distinct states found | Model checking completed. No error has been found.
+s12_ind_m2_seed | 308 distinct states found | Model checking completed. No error has been found.
+s14_forge_noguard | 584 distinct states found | Model checking completed. No error has been found.
+s16_ind_forge | 827 distinct states found | Model checking completed. No error has been found.
+s17_ind_backup_alarm | 184 distinct states found | Model checking completed. No error has been found.
+s18_stalemate_not_locked | 387 distinct states found | Model checking completed. No error has been found.
+s21_lost_all_alarm | 812 distinct states found | Model checking completed. No error has been found.
+s22_ind_K_gone_alarm | 812 distinct states found | Model checking completed. No error has been found.
+x01_m2_captured | 23923 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x02_exact_m_available | 3752 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x03_forge_guard | 25086 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x04_short_cooldown | 4699 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x06_stalemate_mnemonic_only | 387 distinct states found | Error: Temporal property Recovers was violated.
+x07_fee_from_owner | 18138 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x09_fee_from_owner_stolenK | 16630 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x10_precool_lost_all_alarm | 23331 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x11_precool_ind_K_gone_alarm | 7828 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x12_mnemonic_m_captured | 3621 distinct states found | Error: Temporal property Recovers was violated.
+x13_ind_both_stolen | 156 distinct states found | Error: Temporal property Recovers was violated.
+x14_ind_both_stolen_K_gone | 16969 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x15_ind_m2_captured_no_B | 8068 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.
+x16_ind_m2_captured_K_gone | 4008 distinct states found | Error: Temporal properties Recovers and NeverLocked were violated.

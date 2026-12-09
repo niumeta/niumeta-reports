@@ -1,0 +1,65 @@
+# NiuMeta engineering reports
+
+Test records, failures and reproducible material from the development of NiuMeta, a permissioned, sharded ledger network
+whose validator nodes run in AMD SEV-SNP confidential VMs.
+
+**Status: pre-launch.** There is no public network yet. Everything measured here ran on a small internal test bed operated
+by the project itself. The node source code is still private; the parts in [`reproduce/`](reproduce/README.md) are public now.
+
+[简体中文](README.zh-CN.md) · [Known limitations](LIMITATIONS.md)
+
+## Latest numbers
+
+<!-- generated:begin -->
+
+**Latest daily record: [2026-12-08 (UTC)](data/2026/2026-12-08.json)**
+
+| Item | Value |
+|---|---|
+| Source commit (private repository) | `bad4c6cb5af5` |
+| Release gates defined | 441 |
+| Latest result was on this commit: pass / fail / warn | 0 / 0 / 0 |
+| Latest result was on an older commit: pass / fail / warn | 146 / 44 / 6 |
+| No recorded execution | 245 |
+| Last broad gate run | 2026-11-11, `f7db30fd5870`: pass 74, fail 18, warn 4, blocked 41, not applicable 34, skipped 1, not evaluated 0, truncated 0 |
+| Internal test bed | v37: 19 expert + 24 guardian seats, running since 2026-12-08T02:10:47Z |
+| Blocks that day | 0 → 13092; mean interval 6.0 s, longest 8.107 s |
+| Transactions applied that day (light load, not a capacity test) | 38354 |
+| Monitoring samples: total / with failure / with warning | 1309 / 6 / 1309 |
+
+<!-- generated:end -->
+
+A gate result only counts for the commit it ran on. The code base is in the middle of a post-quantum signature migration, so
+older results are listed separately and gates will fail, be rewritten or be retired along the way. Field definitions:
+[`data/README.md`](data/README.md).
+
+## What you can check yourself
+
+| Material | What it shows | Time |
+|---|---|---|
+| [Ethereum bridge contracts and tests](reproduce/README.md#1-bridge-contracts) | Contract behaviour on a local EVM, including real BLS12-381 precompiles | about 20 minutes, mostly compilation |
+| [Zero-knowledge guest programs](reproduce/README.md#2-zero-knowledge-guest-programs) | Two separately written implementations (SP1 and RISC Zero) of each statement | not re-timed here |
+| [Cross-shard protocol model](reproduce/README.md#3-cross-shard-model) | Three safety invariants, exhaustively checked on a very small model | seconds |
+| [Post-quantum account models](reproduce/README.md#4-post-quantum-account-models) | 46 configurations that must hold and 38 that must fail | about 3 minutes |
+| [Post-quantum signature cross-check](reproduce/README.md#5-post-quantum-signature-cross-check) | Our reference vectors against independent Rust libraries | about 1 minute |
+
+## Reports
+
+| Test date | Report | Outcome |
+|---|---|---|
+| 2026-11-23 | [Load step at 60 tx/s with production parameters](reports/2026/2026-11-23-load-60tps-failed.md) | **Failed** |
+| 2026-09-05 | [3,280 tx/s for 6 hours, 11 validator seats](reports/2026/2026-09-05-soak-3280tps-6h.md) | Passed on the fourth attempt |
+
+The September figure is not the current capacity. The later test, with production parameters, is the more relevant one.
+The current version has not yet had a dedicated throughput optimisation phase; neither figure is a forecast.
+
+## How this repository is kept honest
+
+- Numbers in `data/` and in the table above are computed by a script from raw records. Nobody edits them by hand.
+- Published daily files are never changed. Mistakes are corrected by a new entry in [`corrections/`](corrections/README.md).
+- Failed tests are published too. Names of gates that currently fail are withheld until fixed; their count is not.
+- Pass criteria for major tests are to be published in [`plans/`](plans/README.md) before the test starts. The two reports above
+  predate this repository, so that was not done for them.
+- Each daily file carries a digest of the private source tree, so that the code can be matched against these records once it
+  is opened.
+- Report text is drafted by an AI model from internal records. This is self-reported material, not an independent audit.

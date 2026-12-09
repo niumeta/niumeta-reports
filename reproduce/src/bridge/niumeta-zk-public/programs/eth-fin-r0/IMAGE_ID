@@ -1,0 +1,4 @@
+# eth-fin-r0 reproducible image id (repro-build.sh; P3-C §3.2). Pin value for the 434 B PV guest (P3-B V1.2.2, REIMB-R2-R0).
+# Out-of-tree pins (params/genesis/eth_finality_update_dual_zk.toml, client-expert verifiers, eth-zk-verify fixtures) are
+# switched by REIMB-R2-SWITCH, not here. Provenance: fixtures/real-proof-2026-11-23/JOB.txt
+0x0d3c753179cd7d81524016340e67eed87f956bebfc25d93df518c8eee377e363

@@ -1,0 +1,12 @@
+# Independent RISC Zero 3.1.0 (GHSA-g6qg-9j8p-7j87 fix; was 3.0.6) implementation of the NiuMeta inbound Ethereum finality guest (P3-B, E tier).
+# D-23 / O-6: written from P3-B + M0e §1 (A v2) only; shares no guest crate with the SP1 implementation.
+[workspace]
+resolver = "2"
+members = ["core", "host", "methods"]
+exclude = ["methods/guest"]
+
+[profile.release]
+opt-level = 3
+
+[profile.dev]
+opt-level = 2

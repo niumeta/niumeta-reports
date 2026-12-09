@@ -1,0 +1,19 @@
+[package]
+name = "niumeta-zk-crypto-sp1v10"
+version = "0.1.0"
+edition = "2021"
+description = "niumeta-zk-crypto sources compiled against SP1 6.10.0 (same files via #[path]; no copy)"
+license = "Apache-2.0"
+publish = false
+
+[features]
+sp1-bls-precompile = ["dep:sp1_bls12_381", "dep:group", "dep:sha2"]
+
+[dependencies]
+sp1-zkvm = { workspace = true, features = ["lib"] }
+blake3 = { workspace = true }
+blst = { workspace = true }
+niumeta-zk-types = { workspace = true }
+sp1_bls12_381 = { workspace = true, optional = true }
+group = { workspace = true, optional = true }
+sha2 = { workspace = true, optional = true }

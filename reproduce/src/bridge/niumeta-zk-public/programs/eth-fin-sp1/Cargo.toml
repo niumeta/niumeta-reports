@@ -1,0 +1,30 @@
+# P3-B M1: SP1 version of the inbound Ethereum finality incremental guest (D-23 implementation A).
+#
+# INDEPENDENT workspace pinned to SP1 **6.10.0** (P3-B §6 gate 7: >= 6.8.1, GHSA-p7v2-jjv3-8p8f).
+# D-23 independence: this workspace shares NO guest dependency crate with the RISC Zero implementation
+# (P3-B §4.1); the PV encoder here is this implementation's own copy.
+#
+#   core/     eth-fin-sp1-core  — all verification logic (no_std + alloc), runs in the guest and natively
+#   program/  eth-fin-sp1-program — thin SP1 guest: read_vec → core::verify → commit_slice(434 B)
+#   host/     eth-fin-sp1-host  — UNTRUSTED witness builder from raw beacon data, native runner, executor
+[workspace]
+members = ["core", "program", "host"]
+resolver = "2"
+
+[workspace.dependencies]
+sp1-zkvm = { version = "=6.10.0" }
+sp1-lib = { version = "=6.10.0" }
+sp1-sdk = { version = "=6.10.0", default-features = false, features = ["blocking", "profiling"] }
+sp1_bls12_381 = { version = "=0.8.0-sp1-6.10.0", default-features = false, features = ["groups", "pairings", "alloc", "experimental"] }
+sha2 = { version = "=0.10.9", default-features = false }
+eth-fin-sp1-core = { path = "core" }
+
+[patch.crates-io]
+# SP1-accelerated sha2 (used by hash_to_curve's expand_message_xmd inside the guest).
+sha2 = { git = "https://github.com/sp1-patches/RustCrypto-hashes", tag = "patch-sha2-0.10.9-sp1-6.10.0" }
+
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"
+codegen-units = 1

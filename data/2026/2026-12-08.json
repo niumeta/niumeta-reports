@@ -1,0 +1,172 @@
+{
+ "schema": 1,
+ "date_utc": "2026-12-08",
+ "generated_at": "2026-12-09T00:53:58Z",
+ "source": {
+  "commit": "bad4c6cb5af56784553d9ab38562410260b8e166",
+  "digest": {
+   "algorithm": "source-digest-v1",
+   "files": 14235,
+   "sha256": "d16ce5bc07408dda35c9bc316a98cb0e43f89668a351903bd26183ade8a389de"
+  }
+ },
+ "release_gates": {
+  "defined": 441,
+  "severity": {
+   "AUDIT": 68,
+   "BLOCK": 367,
+   "WARN": 6
+  },
+  "latest_result_per_gate": {
+   "on_this_commit": {
+    "PASS": 0,
+    "FAIL": 0,
+    "WARN": 0
+   },
+   "on_an_older_commit_only": {
+    "PASS": 146,
+    "FAIL": 44,
+    "WARN": 6
+   },
+   "no_recorded_execution": 245
+  },
+  "runs_today": [],
+  "last_broad_run": {
+   "started": "2026-11-11T20:05:06Z",
+   "finished": "2026-11-11T22:29:39Z",
+   "profile": "production-build",
+   "commit": "f7db30fd5870fa0de685e1d32db5dfd3f66d8981",
+   "exit_code": 1,
+   "counts": {
+    "PASS": 74,
+    "FAIL": 18,
+    "WARN": 4,
+    "BLOCKED": 41,
+    "SKIPPED": 1,
+    "NOT_APPLICABLE": 34,
+    "NOT_EVALUATED": 0,
+    "TRUNCATED": 0
+   },
+   "passed_gates": [
+    "G-CARRY-ABSENT",
+    "G-CHAIN-DENOMINATOR-GATE",
+    "G-CONSENSUS-CATALOG-FROZEN",
+    "G-CONST-REPRO-01",
+    "G-CREDENTIAL-REGISTRY",
+    "G-DEAD-FIELD-01",
+    "G-EBMR-ADR",
+    "G-EBMR-PRIM",
+    "G-EBUS-01",
+    "G-ECON-RETAIL-PACING",
+    "G-FRAUD-04",
+    "G-G2-P0",
+    "G-GATE-REACHABILITY",
+    "G-GPA-01-02",
+    "G-GPA-27-38",
+    "G-HCR-PENDING-01",
+    "G-HDC-INT",
+    "G-HDC-P0-1",
+    "G-INGRESS-DEDUP-01",
+    "G-MANIFEST-DRIFT",
+    "G-MIDBLOCK-SLED-WRITERS",
+    "G-MON-01",
+    "G-MUTE-GATE-01",
+    "G-NO-LAB-ADMIT-BRIDGE",
+    "G-NOSTD-FEATURE-FWD",
+    "G-ORG-DEREGISTER",
+    "G-ORG-PERSIST",
+    "G-ORG-REGISTER-MOBILE",
+    "G-PACK-FAIR-01",
+    "G-PACK-STUFF-01",
+    "G-PARAM-COMMIT",
+    "G-PARAM-REGISTRY",
+    "G-PEER-DEDUP-HOST-BUDGET-01",
+    "G-POISON-SHIELD-ISOLATION",
+    "G-PRINCIPAL-PK",
+    "G-PRO-RC2",
+    "G-PRO-STAKE-01",
+    "G-RELEASE-CAPABILITY-BOUNDARY",
+    "G-REP-SINGLE-WS",
+    "G-REV-TRACK-STATIC",
+    "G-RING07-CLOSURE",
+    "G-ROUT-01",
+    "G-SCORE-VERIFY-OPEN03",
+    "G-SCORE-W1B-01",
+    "G-SEAT-MEAS-LINK",
+    "G-SHARD-LIFECYCLE",
+    "G-SIGNKEY-SECRET",
+    "G-SLOW-PATH-E2-01",
+    "G-SP1-623-NO-NATIVE-VERIFY",
+    "G-STORAGE-CLOSURE",
+    "G-SUCC",
+    "G-SYS-PAUSE",
+    "G-TEE-ATTEST-STRICT",
+    "G-TEE-SIM-ABSENT",
+    "G-TICK-NO-BLOCKING",
+    "G-TRUST-MULTISIG-WRITE",
+    "G-TRUST-PERF",
+    "G-U2-INGEST-BACKPRESSURE-01",
+    "G-UBI-TEMPLATE-REFRESH-ENTRY",
+    "G-WD-36",
+    "G-WD-MASSFATAL",
+    "G-WD-W0",
+    "G-WG-OBS-01",
+    "G-WP8-PHASE0",
+    "G-WRITE-HEIGHT-SOURCE",
+    "G-XERA-P0-CLOSED",
+    "G-ZK-VERIFIER-VENDOR-PIN",
+    "G1-CONSTITUTION-FREEZE",
+    "G3-STEP1",
+    "G3-STEP2",
+    "G3-STEP4",
+    "G3-STEP7",
+    "G4-18-EXIT",
+    "IE-PHASE0-HARD-GATES"
+   ]
+  }
+ },
+ "testbed": {
+  "run": "v37",
+  "started": "2026-12-08T02:10:47Z",
+  "observed_today": true,
+  "build_commit": "312ba1fda4b9f65941839d96d862229780547dbb",
+  "build_source_digest": {
+   "algorithm": "source-digest-v1",
+   "files": 14183,
+   "sha256": "f4779f31c0acf7c1b92891526d560fe89014547588bff977b13f2bb6e7c9ab82"
+  },
+  "binary_sha256": {
+   "expert-node": "416980eed5e611d7c9219a8d2246fa10c51b41501bed6701fab00952299e23c3",
+   "guardian-node": "d449ad5853b4a3f1115f2f93b6ff133a09ecf5eb4b2a3a56a68b3a60f5028518"
+  },
+  "expert_seats": 19,
+  "guardian_seats": 24,
+  "min_seats_reachable": {
+   "expert": 19,
+   "guardian": 24
+  },
+  "sev_snp_attestation_at_deploy": {
+   "passed": 4,
+   "total": 4
+  },
+  "window": {
+   "from": "2026-12-08T02:10:47Z",
+   "to": "2026-12-08T23:59:54Z"
+  },
+  "height": {
+   "first": 0,
+   "last": 13092
+  },
+  "block_interval_s": {
+   "mean": 6.0,
+   "max": 8.107
+  },
+  "transactions_applied": 38354,
+  "view_changes": 0,
+  "monitor_samples": {
+   "total": 1309,
+   "with_failure": 6,
+   "with_warning": 1309
+  }
+ }
+}

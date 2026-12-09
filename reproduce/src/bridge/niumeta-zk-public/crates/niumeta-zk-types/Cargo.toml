@@ -1,0 +1,10 @@
+[package]
+name = "niumeta-zk-types"
+version = "0.1.0"
+edition = "2021"
+description = "Minimal cross-chain data structure definitions for NiuMeta ZK verifier circuits"
+license = "Apache-2.0"
+
+# This crate has ZERO external dependencies.
+# All definitions are pure-Rust primitives suitable for no_std / SP1 zkVM guest programs.
+[dependencies]

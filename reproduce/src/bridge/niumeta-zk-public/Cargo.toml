@@ -1,0 +1,31 @@
+[workspace]
+members = [
+    "crates/niumeta-zk-types",
+    "crates/niumeta-zk-crypto",
+]
+# The Ethereum bridge guests (programs/eth-v10, eth-fin-sp1, eth-fin-r0, eth-r0) are separate
+# workspaces with their own Cargo.lock and SP1 / RISC Zero versions; they are not members here.
+resolver = "2"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Workspace-level shared dependencies
+#
+# All dependencies resolve to public crates.io packages only.
+# There are NO local-path or private-registry references.
+# Auditors may verify via `cargo metadata --no-deps`.
+# ─────────────────────────────────────────────────────────────────────────────
+[workspace.dependencies]
+# Blake3 — NiuMeta global hashing standard (committee_root, block-header hash, Merkle nodes)
+# Pinned to 1.8.5 — matches niumeta monorepo workspace Cargo.lock (blake3 1.8.5).
+blake3 = { version = "=1.8.5", default-features = false }
+
+# BLST — BLS12-381 aggregate signature verification (widely audited)
+blst = { version = "0.3", default-features = false }
+
+
+# Internal workspace crates
+niumeta-zk-types  = { path = "crates/niumeta-zk-types" }
+niumeta-zk-crypto = { path = "crates/niumeta-zk-crypto" }
+
+[workspace.lints.rust]
+unsafe_code = "forbid"

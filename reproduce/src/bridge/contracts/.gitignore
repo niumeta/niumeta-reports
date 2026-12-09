@@ -1,0 +1,31 @@
+# Foundry build artifacts
+out/
+cache/
+out-*/
+cache-*/
+
+# Foundry deploy broadcast logs (generated; do not commit)
+broadcast/
+
+# Editor / stray backup files
+*.bak
+
+# Environment variables (never commit real secrets)
+.env
+.local-sepolia/
+
+# Dependencies
+lib/
+
+# Coverage reports
+lcov.info
+coverage/
+
+# Local forge / agent debug dumps
+debug/
+.debug-*.ndjson
+.audit-ndjson.log
+.audit-*.ndjson
+.audit-*.ndjson.log
+cache/agent-debug-*.log
+cache/debug-*.log

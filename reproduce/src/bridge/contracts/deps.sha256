@@ -1,0 +1,3 @@
+# Forge 依赖内容树摘要（provision_deps.sh 计算口径；与 foundry.lock 一一对应）。改钉须同批改 foundry.lock 与本文件。
+7c10de0eeb13d82da72d113955226bed2f77df34e451fc1f52b2cab429d5abb0  lib/forge-std  https://github.com/foundry-rs/forge-std
+1a669066c545a82b0a40b81bac971950e85426a5355bbca3b3700638d824ad5a  lib/openzeppelin-contracts  https://github.com/OpenZeppelin/openzeppelin-contracts

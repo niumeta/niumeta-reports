@@ -1,0 +1,4 @@
+# Host / build driver toolchain for this standalone workspace (overrides the repo-root nightly pin).
+# Guest ELFs are compiled by risc0-build with the rzup `risc0` rustc regardless of this file.
+[toolchain]
+channel = "stable"

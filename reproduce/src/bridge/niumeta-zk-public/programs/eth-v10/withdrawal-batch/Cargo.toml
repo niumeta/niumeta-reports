@@ -1,0 +1,13 @@
+[package]
+name = "niumeta-withdrawal-batch-program"
+version = "0.1.0"
+edition = "2021"
+description = "NiuMeta → Ethereum withdrawal batch SP1 guest (P3-A; NiuMetaBatchAtm.submitBatch)"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+sp1-zkvm = { workspace = true }
+niumeta-zk-types = { workspace = true }
+niumeta-zk-crypto-sp1v10 = { workspace = true, features = ["sp1-bls-precompile"] }
+niumeta-zk-eth-batch = { workspace = true, features = ["guest"] }

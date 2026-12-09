@@ -1,0 +1,20 @@
+[package]
+name = "niumeta-zk-eth-batch"
+version = "0.1.0"
+edition = "2021"
+description = "Shared logic for the Ethereum-mainnet withdrawal-batch / keepalive SP1 guests (P3-A)"
+license = "Apache-2.0"
+publish = false
+
+[features]
+# `guest`: SP1 stdin readers + BLS (SP1 precompile) verification of the committee hand-off chain.
+# Without it only the pure ABI / leaf / hand-off encoding is compiled (host-testable).
+guest = ["dep:niumeta-zk-crypto-sp1v10", "dep:sp1-zkvm", "dep:sp1_bls12_381", "niumeta-zk-crypto-sp1v10/sp1-bls-precompile"]
+
+[dependencies]
+blake3 = { workspace = true }
+tiny-keccak = { workspace = true }
+niumeta-zk-types = { workspace = true }
+niumeta-zk-crypto-sp1v10 = { workspace = true, optional = true }
+sp1-zkvm = { workspace = true, optional = true }
+sp1_bls12_381 = { workspace = true, optional = true }

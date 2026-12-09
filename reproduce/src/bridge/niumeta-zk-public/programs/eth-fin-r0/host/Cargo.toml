@@ -1,0 +1,24 @@
+[package]
+name = "niumeta-eth-fin-r0-host"
+version = "0.1.0"
+edition = "2021"
+description = "Untrusted witness builder (raw beacon SSZ / JSON), native runner, zkVM executor, tests"
+
+[[bin]]
+name = "eth-fin-r0-host"
+path = "src/main.rs"
+
+[dependencies]
+niumeta-eth-fin-r0-core = { path = "../core" }
+niumeta-eth-fin-r0-methods = { path = "../methods" }
+risc0-zkvm = { version = "=3.1.0", default-features = false, features = ["prove", "std"] }
+sha2 = "=0.10.9"
+serde_json = "=1.0.149"
+hex = "=0.4.3"
+# supranational blst: host-side decompression and independent BLS cross-check (P3-B §4.2)
+blst = "=0.3.16"
+bincode = "=1.3.3"
+
+[features]
+# GPU proving (P3-M2 B6.3). Off by default; affects the host only (image id is fixed by the guest).
+cuda = ["risc0-zkvm/cuda"]

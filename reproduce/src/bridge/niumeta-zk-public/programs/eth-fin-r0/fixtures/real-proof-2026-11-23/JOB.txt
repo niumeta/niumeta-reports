@@ -1,0 +1,26 @@
+REIMB-R2-R0 real succinct proof fixture (P3-B V1.2.2: PV 434 B = 402 B statement output || 32 B reimb_recipient).
+
+guest        programs/eth-fin-r0, source = commit add1de8c4 tree (methods tree a62d912a60f6d7acedde80a25531ea925dea7884)
+zkvm         risc0-zkvm 3.1.0 (risc0-build 3.0.7), guest builder risczero/risc0-guest-builder@sha256:7ae0a27fa72b10fb5c1066005bd949ae43dc4ead8a284f2d6572b99c82ab4468
+image id     0x0d3c753179cd7d81524016340e67eed87f956bebfc25d93df518c8eee377e363  (image_id.hex)
+             two independent repro-build.sh runs (fresh buildx builders r2r0-repro / r2r0-repro-b): identical
+guest ELF    sha256 51ac6eb1df2979a6d01b683aea3ec2730e92dc5e3c158bce082bd182a1a6ca7d (bare docker ELF)
+             host version line elf_sha256 600bd7622bf7e3bd03912643f22103cefeb74f0547785dad22023aac05d01814 (embedded ProgramBinary)
+previous     0x3d6561e6044a802e1b419aa2e276aacfca0781b622c8ab35c45544364d12032c (402 B PV, ZKFIX 3.1.0)
+
+job          Ethereum mainnet, table mode: V_init 488068, C0 488070, C1 488072, 2 links (488070->488072->488073), L_max 64, T 8500
+             eth-fin-r0-host prove-raw --raw r0 --vinit 488068 --c0 488070 --c1 488072                --reimb-recipient a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebf --out OUT --gpu 0
+             recipient = public test pattern (not a real account)
+files        proof.bin   bincode-1 SuccinctReceipt<ReceiptClaim>, 223616 B, sha256 a11998dc72a4ec7990de56f38bc316a510debbb1ecba03678cfce0b7394e418f
+             pv.hex      journal hex (868 chars), sha256 85708149b00b96a7273b62b284801497f9de53682f43c5840803848ff16a40a6
+             pv434.bin   same journal, raw 434 B
+             reimb_recipient.hex  prove-raw manifest of the recipient bound at PV 402..434
+checks       PV[0..402] == pre-change 402 B PV of the same job (2026-11-10, == SP1 PV then), byte for byte
+             PV[402..434] == recipient; eth-fin-r0-host verify (in-block verifier context) OK, 21 ms;
+             flip PV byte 433 / byte 100 / zero the recipient / flip a proof byte: all rejected
+prover       Vast.ai RTX 4090 (California, 32 vCPU, 108 GB), contract 62099211, nvcc 12.4, --features cuda --locked;
+             proof wall clock 1 h 43 m 03 s, host RSS 3.0 GB, VRAM peak 13.4 GB; first try, rc 0
+cost         instance 05:04:38Z-07:01:19Z (1.94 h, $0.43/h incl. 80 GB disk); credit 21.7129 -> 20.7573 = $0.96
+             (setup/build incl. one failed build without protoc ~0.2 h; proving 1.72 h); destroyed, show instances = 0
+upload       only: this guest source (git archive), bare guest ELF, docker shim, setup/run scripts, Ethereum mainnet public
+             beacon data (states 488068/488072, blocks, committees, bootstraps); no secrets/certs/env/keys/genesis/config

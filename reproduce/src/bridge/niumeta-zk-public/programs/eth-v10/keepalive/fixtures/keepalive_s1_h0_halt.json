@@ -1,0 +1,39 @@
+{
+  "atm": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+  "chainId": 1,
+  "entries": [
+    {
+      "committeeUnchanged": true,
+      "end": {
+        "committeeRoot": "0x5d6e5c8f368f9697ca5659bddc178ff3cecaa4eae6ad1234a01ee729d6f54f42",
+        "epoch": 113,
+        "pkRoot": "0x1c5f84a8dae7867b90aab28386de5acf763938a7e503cca8e6253e496988606f",
+        "startHeight": 1000000,
+        "startTime": 1790000000
+      },
+      "endAnchor": "0xad5232d701c143be8e1392797cf0c58521403aba712efc6306bedf43f1d18585",
+      "prev": {
+        "committeeRoot": "0x5d6e5c8f368f9697ca5659bddc178ff3cecaa4eae6ad1234a01ee729d6f54f42",
+        "epoch": 113,
+        "pkRoot": "0x1c5f84a8dae7867b90aab28386de5acf763938a7e503cca8e6253e496988606f",
+        "startHeight": 1000000,
+        "startTime": 1790000000
+      },
+      "prevAnchor": "0xad5232d701c143be8e1392797cf0c58521403aba712efc6306bedf43f1d18585",
+      "shard": 3,
+      "status": {
+        "flags": 1,
+        "height": 1000019,
+        "sealedTotal": "987654321000",
+        "time": 1790000120
+      }
+    }
+  ],
+  "genesisHash": "0x4242424242424242424242424242424242424242424242424242424242424242",
+  "hops": 0,
+  "kind": "keepalive",
+  "networkId": "0x01d5f4e83991c1c3990ae4b81d5bed01c5f1c9e47cf5aa2bb255349b4bd66b89",
+  "pvVersion": 3,
+  "sameRoot": false,
+  "sp1": "6.10.0"
+}

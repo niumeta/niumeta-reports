@@ -1,0 +1,37 @@
+# NiuMeta → Ethereum mainnet bridge guests (P3-A): withdrawal-batch + keepalive.
+#
+# INDEPENDENT workspace pinned to SP1 **6.10.0** (coordinator 2026-11-08: SP1 6.0.0–6.8.0
+# GHSA-p7v2-jjv3-8p8f). The parent `niumeta-zk-public` workspace (and the monorepo root) stay on
+# =6.2.3 — that is the live Arbitrum path / v19 image baseline and is NOT touched here.
+#
+# Cargo cannot hold sp1-zkvm =6.2.3 and =6.10.0 in one graph, so `niumeta-zk-crypto` (which pins
+# 6.2.3 through its workspace) cannot be a dependency. `crypto-v10` instead compiles the SAME
+# source files of `../../crates/niumeta-zk-crypto/src/{hash,io,merkle,bls,bls_sp1_precompile}.rs`
+# via `#[path]` (single source of truth, no copy) against SP1 6.10.0.
+[workspace]
+members = [
+    "crypto-v10",
+    "eth-batch-core",
+    "withdrawal-batch",
+    "keepalive",
+    "host",
+]
+resolver = "2"
+
+[workspace.dependencies]
+sp1-zkvm = { version = "=6.10.0", features = ["verify"] }
+sp1-sdk = { version = "=6.10.0", default-features = false, features = ["blocking"] }
+blake3 = { version = "=1.8.5", default-features = false }
+blst = { version = "0.3", default-features = false }
+sp1_bls12_381 = { version = "=0.8.0-sp1-6.10.0", default-features = false, features = ["groups", "pairings", "alloc", "experimental"] }
+group = { version = "0.13", default-features = false }
+sha2 = { version = "0.10", default-features = false }
+tiny-keccak = { version = "=2.0.2", features = ["keccak"] }
+niumeta-zk-types = { path = "../../crates/niumeta-zk-types" }
+niumeta-zk-crypto-sp1v10 = { path = "crypto-v10" }
+niumeta-zk-eth-batch = { path = "eth-batch-core" }
+
+[profile.release]
+opt-level = 3
+lto = true
+panic = "abort"

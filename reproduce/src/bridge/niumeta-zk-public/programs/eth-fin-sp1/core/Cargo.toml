@@ -1,0 +1,19 @@
+[package]
+name = "eth-fin-sp1-core"
+version = "0.1.0"
+edition = "2021"
+description = "P3-B inbound Ethereum finality incremental guest logic (SP1 implementation A, E tier)"
+license = "Apache-2.0"
+publish = false
+
+[features]
+default = []
+# emit SP1 cycle-tracker markers (guest only; no effect natively)
+cycle-trackers = []
+
+[dependencies]
+sp1_bls12_381 = { workspace = true }
+sha2 = { workspace = true }
+
+[target.'cfg(target_os = "zkvm")'.dependencies]
+sp1-lib = { workspace = true }

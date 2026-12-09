@@ -1,0 +1,14 @@
+[package]
+name = "eth-fin-sp1-program"
+version = "0.1.0"
+edition = "2021"
+description = "P3-B inbound Ethereum finality SP1 guest (E tier)"
+license = "Apache-2.0"
+publish = false
+
+[features]
+cycle-trackers = ["eth-fin-sp1-core/cycle-trackers"]
+
+[dependencies]
+sp1-zkvm = { workspace = true }
+eth-fin-sp1-core = { workspace = true }

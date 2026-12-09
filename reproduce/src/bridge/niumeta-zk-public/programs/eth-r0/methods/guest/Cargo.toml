@@ -1,0 +1,29 @@
+[package]
+name = "niumeta-eth-r0-guests"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "withdrawal-batch"
+path = "src/bin/withdrawal-batch.rs"
+
+[[bin]]
+name = "keepalive"
+path = "src/bin/keepalive.rs"
+
+[dependencies]
+risc0-zkvm = { version = "=3.1.0", default-features = false, features = ["std", "unstable"] }
+niumeta-eth-r0-core = { path = "../../core" }
+bls12_381 = { version = "0.8.0", default-features = false, features = ["experimental", "alloc", "pairings", "groups"] }
+# bls12_381 0.8 hash_to_curve is generic over digest 0.9; sha2 0.9.9 provides it.
+sha2_09 = { package = "sha2", version = "=0.9.9", default-features = false }
+
+[patch.crates-io]
+bls12_381 = { git = "https://github.com/risc0/zkcrypto-bls12_381", tag = "bls12_381/v0.8.0-risczero.1" }
+sha2 = { git = "https://github.com/risc0/RustCrypto-hashes", tag = "sha2-v0.10.9-risczero.0" }
+
+[workspace]
+
+[profile.release]
+opt-level = 3
+lto = "thin"

@@ -1,0 +1,7 @@
+title: NiuMeta engineering reports
+description: Test records, failures and reproducible material from the development of NiuMeta (pre-launch).
+url: https://reports.niumeta.com
+theme: jekyll-theme-primer
+plugins: [jekyll-readme-index, jekyll-relative-links, jekyll-optional-front-matter, jekyll-titles-from-headings, jekyll-sitemap]
+exclude: [reproduce/src]
+baseurl: ""

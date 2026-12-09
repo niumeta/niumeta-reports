@@ -1,0 +1,21 @@
+[package]
+name = "niumeta-zk-crypto"
+version = "0.1.0"
+edition = "2021"
+description = "Standard cryptographic primitives for NiuMeta ZK verifier circuits (no_std)"
+license = "Apache-2.0"
+
+# No zkVM dependency (2026-11-17, ZKFIX): the SP1 =6.2.3 pin (GHSA-p7v2-jjv3-8p8f) and the
+# `sp1-bls-precompile` feature (sp1_bls12_381 =0.8.0-sp1-6.0.0) were only needed by the retired
+# Arbitrum guests. `src/io.rs` and `src/bls_sp1_precompile.rs` stay in this directory, unchanged,
+# because the Ethereum withdrawal-batch guest compiles them against SP1 6.10.0 through
+# `programs/eth-v10/crypto-v10` (`#[path]` includes; moving or editing them changes that ELF / vkey).
+# They are not modules of this crate.
+
+[dependencies]
+blake3        = { workspace = true }
+blst          = { workspace = true }
+niumeta-zk-types = { workspace = true }
+
+[dev-dependencies]
+blst = { workspace = true }

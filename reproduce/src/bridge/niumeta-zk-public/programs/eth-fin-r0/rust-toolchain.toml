@@ -1,0 +1,3 @@
+# Host / build driver toolchain (overrides the repo-root nightly pin). Guest ELF is built by risc0-build with the rzup rustc.
+[toolchain]
+channel = "stable"

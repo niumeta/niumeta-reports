@@ -1,0 +1,21 @@
+[package]
+name = "eth-fin-sp1-host"
+version = "0.1.0"
+edition = "2021"
+description = "UNTRUSTED witness builder / native runner / SP1 executor for the P3-B SP1 guest"
+license = "Apache-2.0"
+publish = false
+
+[features]
+default = []
+sp1 = ["dep:sp1-sdk", "dep:bincode"]
+cuda = ["sp1", "sp1-sdk/cuda"]
+
+[dependencies]
+eth-fin-sp1-core = { workspace = true }
+sp1_bls12_381 = { workspace = true }
+sp1-sdk = { workspace = true, optional = true }
+bincode = { version = "=1.3.3", optional = true }
+serde_json = "1"
+hex = "0.4"
+sha2 = { workspace = true }

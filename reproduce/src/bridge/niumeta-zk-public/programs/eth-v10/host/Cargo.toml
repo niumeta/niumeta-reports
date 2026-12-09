@@ -1,0 +1,17 @@
+[package]
+name = "niumeta-eth-batch-host"
+version = "0.1.0"
+edition = "2021"
+description = "P3-A host: deterministic fixtures, golden vectors, cycle measurement and proving for the withdrawal-batch / keepalive guests"
+license = "Apache-2.0"
+publish = false
+
+[dependencies]
+sp1-sdk = { workspace = true }
+blst = { workspace = true }
+blake3 = { workspace = true, features = ["std"] }
+hex = "0.4"
+serde_json = "1"
+niumeta-zk-types = { workspace = true }
+niumeta-zk-crypto-sp1v10 = { workspace = true }
+niumeta-zk-eth-batch = { workspace = true }

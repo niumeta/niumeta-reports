@@ -1,0 +1,5 @@
+# Guest build outputs
+target/
+
+# Python bytecode cache (eth-fin-diff)
+__pycache__/

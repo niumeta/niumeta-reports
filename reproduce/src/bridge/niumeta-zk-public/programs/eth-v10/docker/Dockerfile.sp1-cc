@@ -1,0 +1,21 @@
+# P3-C: SP1 6.10.0 reproducible-build image + the RISC-V C toolchain.
+#
+# The official ghcr.io/succinctlabs/sp1:v6.10.0 image has the `succinct` rustc but no
+# riscv64-unknown-elf-gcc, so `cargo prove build --docker` fails for guests with C dependencies
+# (our guests link `blst` through niumeta-zk-crypto/src/bls.rs: cc-rs falls back to the host `cc`,
+# which rejects `-mabi=lp64`). This image adds exactly the toolchain `sp1up` installs for local
+# builds (succinctlabs/riscv-gnu-toolchain 2026.02.13, gcc 15.2.0), both pinned by sha256, and points
+# cc-rs at it. Nothing else changes; the Rust toolchain and build flags are the official ones.
+#
+# Build:  docker build -f Dockerfile.sp1-cc -t niumeta/sp1-cc:v6.10.0-rv64gcc-2026.02.13 .
+# Use:    SP1_DOCKER_IMAGE=niumeta/sp1-cc:v6.10.0-rv64gcc-2026.02.13 cargo prove build --docker --tag v6.10.0 …
+#         (sp1-cli 6.10.0 honours SP1_DOCKER_IMAGE; --tag is then only cosmetic)
+FROM ghcr.io/succinctlabs/sp1:v6.10.0@sha256:9363a70004271de441e863612c7aefbbc5c36f371f111cd8abb1672fa5ea99f1
+ADD --checksum=sha256:7294ee279f52a75b0ad669fff60277d52e520b2b5fd7065c8264ac1ad93c1334 \
+    https://github.com/succinctlabs/riscv-gnu-toolchain/releases/download/2026.02.13/riscv64im-linux-amd64.tar.gz \
+    /tmp/riscv64im-linux-amd64.tar.gz
+RUN mkdir -p /root/.sp1/riscv \
+ && tar -xzf /tmp/riscv64im-linux-amd64.tar.gz -C /root/.sp1/riscv \
+ && rm /tmp/riscv64im-linux-amd64.tar.gz \
+ && /root/.sp1/riscv/bin/riscv64-unknown-elf-gcc --version | head -1
+ENV CC_riscv64im_succinct_zkvm_elf=/root/.sp1/riscv/bin/riscv64-unknown-elf-gcc
