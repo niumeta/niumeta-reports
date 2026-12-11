@@ -1,0 +1,187 @@
+{
+ "schema": 1,
+ "date_utc": "2026-12-10",
+ "generated_at": "2026-12-11T00:30:24Z",
+ "source": {
+  "commit": "3b146fc3ce6a3649ac72949a4774ef1000ace14b",
+  "digest": {
+   "algorithm": "source-digest-v1",
+   "files": 14135,
+   "sha256": "13f8c20ae692f656df1753267db7d34328c3fe6105013bc3738a56d0e4085656"
+  }
+ },
+ "release_gates": {
+  "defined": 441,
+  "severity": {
+   "AUDIT": 68,
+   "BLOCK": 367,
+   "WARN": 6
+  },
+  "latest_result_per_gate": {
+   "on_this_commit": {
+    "PASS": 0,
+    "FAIL": 0,
+    "WARN": 0
+   },
+   "on_an_older_commit_only": {
+    "PASS": 155,
+    "FAIL": 38,
+    "WARN": 8
+   },
+   "no_recorded_execution": 240
+  },
+  "runs_today": [],
+  "last_broad_run": {
+   "started": "2026-12-09T12:07:10Z",
+   "finished": "2026-12-09T17:08:23Z",
+   "profile": "fast-static",
+   "commit": "552520447ac6bb9520b5d7912437f5d8c0ed6b2e",
+   "exit_code": 1,
+   "counts": {
+    "PASS": 89,
+    "FAIL": 4,
+    "WARN": 6,
+    "BLOCKED": 0,
+    "SKIPPED": 1,
+    "NOT_APPLICABLE": 22,
+    "NOT_EVALUATED": 0,
+    "TRUNCATED": 0
+   },
+   "passed_gates": [
+    "G-ANDROID-RELEASE-GENESIS-UNSET",
+    "G-ANDROID-RELEASE-NO-BLOCK-SIG",
+    "G-BENCH-EXEMPT-NOT-IN-GENESIS",
+    "G-BLIND-ER",
+    "G-BRIDGE-NO-RPC-TRUST",
+    "G-CAP-REFORM-GENESIS",
+    "G-CAP-REFORM-LEGACY-CALLGRAPH",
+    "G-CHAIN-DENOMINATOR-GATE",
+    "G-CONSENSUS-CATALOG-FROZEN",
+    "G-CONST-REPRO-01",
+    "G-DEAD-FIELD-01",
+    "G-EBMR-ADR",
+    "G-EBMR-PRIM",
+    "G-EBUS-01",
+    "G-ECON-RC1",
+    "G-ENVELOPE-CHAIN-ID-SINGLE-SOURCE",
+    "G-EXEC-DET",
+    "G-EXEC-DET-SELFTEST",
+    "G-FRAUD-04",
+    "G-GATE-REACHABILITY",
+    "G-GPA-01-02",
+    "G-HDC-INT",
+    "G-HDC-P0-1",
+    "G-INDEXER-NOT-CONSENSUS-INPUT",
+    "G-INGRESS-DEDUP-01",
+    "G-L3-VERIFY-REGISTRY",
+    "G-LAB-PARAMS-NO-FORK",
+    "G-MANIFEST-DRIFT",
+    "G-MIDBLOCK-SLED-WRITERS",
+    "G-MON-01",
+    "G-MUTE-GATE-01",
+    "G-NO-LAB-ADMIT-BRIDGE",
+    "G-NODE-FRAME-REGISTRY",
+    "G-ORG-D0",
+    "G-ORG-DEREGISTER",
+    "G-ORG-GUARANTOR-WITHDRAW",
+    "G-ORG-PERSIST",
+    "G-ORG-REGISTER-MOBILE",
+    "G-PACK-STUFF-01",
+    "G-PARAM-COMMIT",
+    "G-PARAM-OVERLAY-RANGE",
+    "G-PEER-DEDUP-HOST-BUDGET-01",
+    "G-PEPPER-CUSTODY-GENESIS-PROD",
+    "G-POISON-SHIELD-ISOLATION",
+    "G-PRINCIPAL-PK",
+    "G-PRO-RC2",
+    "G-PRO-STAKE-01",
+    "G-QUEUE-DEPTH-PROBE-DISABLED",
+    "G-RA-GATE-IOS-ORDER",
+    "G-RELEASE-CAPABILITY-BOUNDARY",
+    "G-RELEASE-STORE-NOT-0x70",
+    "G-REV-TRACK-STATIC",
+    "G-RING07-CLOSURE",
+    "G-SBCHV-NO-CACHE-IN-BLOCK",
+    "G-SBCHV-PROOF-SENDER",
+    "G-SCORE-VERIFY-OPEN03",
+    "G-SCRIPTS-SECURITY",
+    "G-SEAT-MEAS-LINK",
+    "G-SHADOW-HORIZONTAL-RATCHET",
+    "G-SHARD-RING-COMMITTED",
+    "G-SLOT-ECONOMIC-IDENTITY-ROOT",
+    "G-SLOW-PATH-E2-01",
+    "G-SP1-623-NO-NATIVE-VERIFY",
+    "G-SPV-COMMITTEE-CHAIN",
+    "G-SPV-LAB-PIN-NOT-IN-MAINNET",
+    "G-SPV-SINGLE-MEMBERS-ROOT",
+    "G-SPV-STAMP-NOT-CONST",
+    "G-STATE-ROOT-SMT-ONLY",
+    "G-STEWARD-ROSTER-GENESIS-VALID",
+    "G-STORAGE-CLOSURE",
+    "G-SUCC",
+    "G-SYS-PAUSE",
+    "G-TEE-ATTEST-STRICT",
+    "G-TEE-SIM-ABSENT",
+    "G-TLS-RESTRICTED-PROVIDER-RATCHET",
+    "G-TOOLING",
+    "G-TRUST-PERF",
+    "G-U2-INGEST-BACKPRESSURE-01",
+    "G-WD-36",
+    "G-WD-MASSFATAL",
+    "G-WG-OBS-01",
+    "G-WRITE-HEIGHT-SOURCE",
+    "G-XERA-EXEC-DET",
+    "G-XERA-P0-CLOSED",
+    "G-ZK-VERIFIER-VENDOR-PIN",
+    "G1-CONSTITUTION-FREEZE",
+    "G3-STEP4",
+    "G3-STEP7",
+    "G4-18-EXIT"
+   ]
+  }
+ },
+ "testbed": {
+  "run": "v37",
+  "started": "2026-12-08T02:10:47Z",
+  "observed_today": true,
+  "build_commit": "312ba1fda4b9f65941839d96d862229780547dbb",
+  "build_source_digest": {
+   "algorithm": "source-digest-v1",
+   "files": 14183,
+   "sha256": "f4779f31c0acf7c1b92891526d560fe89014547588bff977b13f2bb6e7c9ab82"
+  },
+  "binary_sha256": {
+   "expert-node": "416980eed5e611d7c9219a8d2246fa10c51b41501bed6701fab00952299e23c3",
+   "guardian-node": "d449ad5853b4a3f1115f2f93b6ff133a09ecf5eb4b2a3a56a68b3a60f5028518"
+  },
+  "expert_seats": 19,
+  "guardian_seats": 24,
+  "min_seats_reachable": {
+   "expert": 19,
+   "guardian": 24
+  },
+  "sev_snp_attestation_at_deploy": {
+   "passed": 4,
+   "total": 4
+  },
+  "window": {
+   "from": "2026-12-10T00:00:02Z",
+   "to": "2026-12-10T23:59:55Z"
+  },
+  "height": {
+   "first": 27493,
+   "last": 41892
+  },
+  "block_interval_s": {
+   "mean": 6.0,
+   "max": 8.124
+  },
+  "transactions_applied": 44254,
+  "view_changes": 0,
+  "monitor_samples": {
+   "total": 1440,
+   "with_failure": 589,
+   "with_warning": 1440
+  }
+ }
+}
