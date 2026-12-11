@@ -9,11 +9,11 @@ The bed has 19 validator and 24 storage seats on machines operated by the projec
 
 <!-- generated:begin -->
 
-31 runs, 480,838 blocks, 811 hours of observation.
+31 runs, 495,238 blocks, 835 hours of observation.
 
 | Run | Started (UTC) | Hours | Blocks | Longest pause | Pauses > 12 s | What we did | Ended |
 |---|---|---:|---:|---:|---:|---|---|
-| v37 | 2026-12-08 02:10 | 46.3 | 27,802 | 8 s | 0 | no external load | running |
+| v37 | 2026-12-08 02:10 | 70.3 | 42,202 | 8 s | 0 | no external load | running |
 | v36 | 2026-12-07 15:48 | 9.6 | 5,778 | 8 s | 0 | no external load | replaced |
 | v35 | 2026-12-07 12:26 | 2.1 | 1,289 | 8 s | 0 | no external load | replaced |
 | v34 | 2026-12-07 07:10 | 4.4 | 2,661 | 8 s | 0 | no external load | replaced |
