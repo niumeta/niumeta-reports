@@ -13,6 +13,7 @@
 - [How to reproduce the public parts](https://reports.niumeta.com/reproduce/)
 - [Daily data format](https://reports.niumeta.com/data/)
 - [Longest run: 148 hours, silent failure after about 104 hours](https://reports.niumeta.com/reports/2026/2026-11-23-six-day-run-silent-failure.html)
+- [Current run v37: pass criteria for hours 84 to 120, one criterion expected to fail](https://reports.niumeta.com/plans/2026-12-11-v37-past-five-days.html)
 - [Failed load test, 2026-11-23](https://reports.niumeta.com/reports/2026/2026-11-23-load-60tps-failed.html)
 - [Six-hour load test, 2026-09-05](https://reports.niumeta.com/reports/2026/2026-09-05-soak-3280tps-6h.html)
 

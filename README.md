@@ -40,9 +40,14 @@ by the project itself. The node source code is still private; the parts in [`rep
 
 <!-- generated:end -->
 
+A failed monitoring sample means that one of the [monitoring rules](data/README.md#monitoring-rules) fired, not that the chain stopped. On 2026-12-10 all 589 came from
+our own 60-hour limit for builds without the storage fix.
+
 A gate result only counts for the commit it ran on. The code base is in the middle of a post-quantum signature migration, so
 older results are listed separately and gates will fail, be rewritten or be retired along the way. Field definitions:
 [`data/README.md`](data/README.md).
+
+**Running now:** run v37 is heading for five days. [Pass criteria for hours 84 to 120](plans/2026-12-11-v37-past-five-days.md), including the one we expect to miss.
 
 ## What you can check yourself
 
