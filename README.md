@@ -23,20 +23,22 @@ by the project itself. The node source code is still private; the parts in [`rep
 
 <!-- generated:begin -->
 
-**Latest daily record: [2026-12-10 (UTC)](data/2026/2026-12-10.json)**
+**Latest daily record: [2026-12-11 (UTC)](data/2026/2026-12-11.json)**
 
 | Item | Value |
 |---|---|
-| Source commit (private repository) | `3b146fc3ce6a` |
+| Source commit (private repository) | `03b754e5a688` |
 | Release gates defined | 441 |
 | Latest result was on this commit: pass / fail / warn | 0 / 0 / 0 |
-| Latest result was on an older commit: pass / fail / warn | 155 / 38 / 8 |
+| Latest result was on an older commit: pass / fail / warn | 153 / 40 / 8 |
 | No recorded execution | 240 |
+| Static gates run that day | `1fccabcae9e1`: pass 60, fail 6, warn 3 |
 | Last broad gate run | 2026-12-09, `552520447ac6`: pass 89, fail 4, warn 6, blocked 0, not applicable 22, skipped 1, not evaluated 0, truncated 0 |
 | Internal test bed | v37: 19 expert + 24 guardian seats, running since 2026-12-08T02:10:47Z |
-| Blocks that day | 27493 → 41892; mean interval 6.0 s, longest 8.124 s |
-| Transactions applied that day (light load, not a capacity test) | 44254 |
-| Monitoring samples: total / with failure / with warning | 1440 / 589 / 1440 |
+| Blocks that day | 41893 → 56291; mean interval 6.001 s, longest 12.743 s |
+| Transactions applied that day (light load, not a capacity test) | 44415 |
+| Monitoring samples: total / with failure / with warning | 1440 / 1440 / 1440 |
+| Failing samples by monitoring rule | [F17](data/README.md#monitoring-rules): 1440, [F18b](data/README.md#monitoring-rules): 13, [F5](data/README.md#monitoring-rules): 1175 |
 
 <!-- generated:end -->
 
