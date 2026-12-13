@@ -35,3 +35,5 @@ The run passes only if all four hold. A loss of seats, a halt or a replacement b
 Nothing about throughput, more seats, several chains, outside operators or post-quantum signatures.
 
 The outcome will be added to the [reports](../README.md#reports), whatever it is.
+
+Result (added 2026-12-13): [Run v37 reached five days, but only two of four criteria held](../reports/2026/2026-12-08-v37-hours-84-to-120.md).

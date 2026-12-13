@@ -49,7 +49,7 @@ A gate result only counts for the commit it ran on. The code base is in the midd
 older results are listed separately and gates will fail, be rewritten or be retired along the way. Field definitions:
 [`data/README.md`](data/README.md).
 
-**Running now:** run v37 is heading for five days. [Pass criteria for hours 84 to 120](plans/2026-12-11-v37-past-five-days.md), including the one we expect to miss.
+**Latest result:** run v37 reached five days without a halt, but [failed two of the four criteria](reports/2026/2026-12-08-v37-hours-84-to-120.md) published for hours 84 to 120. It keeps running.
 
 ## What you can check yourself
 
@@ -65,6 +65,7 @@ older results are listed separately and gates will fail, be rewritten or be reti
 
 | Test date | Report | Outcome |
 |---|---|---|
+| 2026-12-08 | [Run v37, hours 84 to 120: no halt, committee kept rotating](reports/2026/2026-12-08-v37-hours-84-to-120.md) | **Failed** two of four criteria |
 | 2026-11-23 | [Six days without a stop, but not without a failure](reports/2026/2026-11-23-six-day-run-silent-failure.md) | **Silent failure after about 104 hours** |
 | 2026-11-23 | [Load step at 60 tx/s with production parameters](reports/2026/2026-11-23-load-60tps-failed.md) | **Failed** |
 | 2026-09-05 | [3,280 tx/s for 6 hours, 11 validator seats](reports/2026/2026-09-05-soak-3280tps-6h.md) | Passed on the fourth attempt |

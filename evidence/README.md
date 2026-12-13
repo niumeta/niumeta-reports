@@ -8,6 +8,7 @@ metrics, images and binaries, is not published: it contains internal network det
 | File | Contents |
 |---|---|
 | [`blocks/`](https://github.com/niumeta/niumeta-reports/tree/main/evidence/blocks) | One file per finished run: every block height and when our monitor first saw it (Unix time, seconds). The history table can be recomputed from these |
+| [`windows/`](https://github.com/niumeta/niumeta-reports/tree/main/evidence/windows) | Evaluation windows named in a [plan](../plans/README.md): block times inside the window, monitoring samples since the start of the run (numbers and rule names only), and a `check.py` that recomputes the verdict |
 | [`restart-drills.csv`](restart-drills.csv) | Results of the scripted restart drills: S1 restarts single validators, S4 restarts the whole network |
 | [`storage-node-memory.csv`](storage-node-memory.csv) | Memory of the storage nodes per monitoring sample: mean and maximum over all nodes that answered |
 | [`raw-digests.json`](raw-digests.json) | A fingerprint of the raw evidence of each run, see below |

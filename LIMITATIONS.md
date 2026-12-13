@@ -18,7 +18,7 @@ Last reviewed: 2026-12-11. [简体中文](LIMITATIONS.zh-CN.md)
 - Post-quantum signatures are much larger than the current ones. Throughput with them has not been measured.
 
 **Stability**
-- The longest run, 148 hours, failed silently after about 104 hours. The fix has not yet been confirmed beyond that hour, see the [report](reports/2026/2026-11-23-six-day-run-silent-failure.md) and the [criteria for the current run](plans/2026-12-11-v37-past-five-days.md).
+- The longest run, 148 hours, failed silently after about 104 hours. In run v37 the committee kept rotating and seat transactions kept being included up to hour 120, the end of the judged window; v37 still failed two other criteria. See the [report](reports/2026/2026-11-23-six-day-run-silent-failure.md) and the [v37 result](reports/2026/2026-12-08-v37-hours-84-to-120.md).
 - Deleted records stay in the state, so it keeps growing. After about four days the fast-sync snapshot passes its size limit, and a validator that falls behind can then no longer catch up that way. Not fixed yet.
 - Fault drills were last run in mid-November 2026, on v26. The current version has not been through them.
 - Memory of storage nodes still grows over time, see the [incident archive](INCIDENTS.md).

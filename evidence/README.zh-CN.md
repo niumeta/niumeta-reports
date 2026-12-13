@@ -7,6 +7,7 @@
 | 文件 | 内容 |
 |---|---|
 | [`blocks/`](https://github.com/niumeta/niumeta-reports/tree/main/evidence/blocks) | 每轮已结束的运行一个文件：每个区块的高度，以及监控第一次看到它的时间（Unix 时间，秒）。运行史那张表可以据此重算 |
+| [`windows/`](https://github.com/niumeta/niumeta-reports/tree/main/evidence/windows) | [计划](../plans/README.md)里定的评估窗口：窗口内的逐块时间、开跑以来的监控采样（只有数字和规则编号），以及重算判定的 `check.py` |
 | [`restart-drills.csv`](restart-drills.csv) | 脚本化重启演练的结果：S1 重启单个验证节点，S4 重启全网 |
 | [`storage-node-memory.csv`](storage-node-memory.csv) | 每次监控采样时存储节点的内存：所有应答节点的平均值和最大值 |
 | [`raw-digests.json`](raw-digests.json) | 每轮原始证据的指纹，见下文 |
