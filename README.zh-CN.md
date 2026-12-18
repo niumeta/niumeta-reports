@@ -21,22 +21,22 @@
 
 <!-- generated:begin -->
 
-**最新每日记录: [2026-12-16 (UTC)](data/2026/2026-12-16.json)**
+**最新每日记录: [2026-12-17 (UTC)](data/2026/2026-12-17.json)**
 
 | 项目 | 数值 |
 |---|---|
-| 源码提交（私有仓库） | `9e9cb4c00806` |
+| 源码提交（私有仓库） | `d464f5c5bbae` |
 | 已定义的发布门禁 | 443 |
 | 最近结果出自本提交：通过 / 失败 / 警告 | 58 / 8 / 2 |
 | 最近结果出自更早提交：通过 / 失败 / 警告 | 93 / 34 / 5 |
 | 没有执行记录 | 243 |
-| 当日静态门禁 | `9e9cb4c00806`: 通过 58，失败 8，警告 2 |
+| 当日静态门禁 | `d464f5c5bbae`: 通过 58，失败 8，警告 2 |
 | 最近一次大范围门禁运行 | 2026-12-09, `552520447ac6`: 通过 89，失败 4，警告 6，受阻 0，不适用 22，跳过 1，未评估 0，中断 0 |
 | 内部台架 | v37：19 个专家席 + 24 个守卫者席，自 2026-12-08T02:10:47Z 运行 |
-| 当日区块 | 113720 → 127941; 平均间隔 6.075 秒，最长 18.183 秒 |
-| 当日入账交易（轻载，不是容量测试） | 40900 |
+| 当日区块 | 127942 → 135155; 平均间隔 6.108 秒，最长 17.798 秒 |
+| 当日入账交易（轻载，不是容量测试） | 20238 |
 | 监控采样：总数 / 有失败 / 有警告 | 1440 / 1440 / 1440 |
-| 失败采样按规则分列 | [F17](data/README.md#monitoring-rules): 1440, [F18b](data/README.md#monitoring-rules): 1431, [F5](data/README.md#monitoring-rules): 1440 |
+| 失败采样按规则分列 | [F1](data/README.md#monitoring-rules): 1, [F17](data/README.md#monitoring-rules): 1440, [F18](data/README.md#monitoring-rules): 698, [F18b](data/README.md#monitoring-rules): 1440, [F2](data/README.md#monitoring-rules): 6, [F4](data/README.md#monitoring-rules): 699, [F5](data/README.md#monitoring-rules): 1440, [F7](data/README.md#monitoring-rules): 17 |
 
 <!-- generated:end -->
 
