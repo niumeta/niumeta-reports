@@ -45,7 +45,7 @@ A gate result only counts for the commit it ran on. The code base is in the midd
 older results are listed separately and gates will fail, be rewritten or be retired along the way. Field definitions:
 [`data/README.md`](data/README.md).
 
-**Latest result:** run v37 reached five days without a halt, but [failed two of the four criteria](reports/2026/2026-12-08-v37-hours-84-to-120.md) published for hours 84 to 120. It keeps running.
+**Latest result:** run v37 reached five days without a halt, but [failed two of the four criteria](reports/2026/2026-12-08-v37-hours-84-to-120.md) published for hours 84 to 120. The chain halted on 2026-12-17 at 12:14 UTC, at block 135,155, after 226 hours.
 
 ## What you can check yourself
 
