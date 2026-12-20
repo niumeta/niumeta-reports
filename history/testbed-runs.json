@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T00:30:34Z",
+ "generated_at": "2026-12-20T04:27:43Z",
  "runs": [
   {
    "run": "v14",
@@ -372,7 +372,7 @@
    "longest_pause_s": 24,
    "pauses_over_12_s": 233,
    "activity": "",
-   "ended": "running"
+   "ended": "halted"
   }
  ]
 }
