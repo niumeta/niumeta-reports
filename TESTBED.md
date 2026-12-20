@@ -5,7 +5,7 @@
 Every rebuild of the internal test bed since block-by-block records began on 2026-10-30, including the ones that failed. Each run starts a new chain.
 The bed has 19 validator and 24 storage seats on machines operated by the project: one chain, one bucket.
 
-**Seven runs ended in a halted chain.** The causes are in the [incident archive](INCIDENTS.md); the entry for v37 is still being prepared.
+**Seven runs ended in a halted chain.** The causes are in the [incident archive](INCIDENTS.md).
 
 <!-- generated:begin -->
 
