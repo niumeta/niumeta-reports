@@ -23,16 +23,16 @@ by the project itself. The node source code is still private; the parts in [`rep
 
 <!-- generated:begin -->
 
-**Latest daily record: [2026-12-23 (UTC)](data/2026/2026-12-23.json)**
+**Latest daily record: [2026-12-24 (UTC)](data/2026/2026-12-24.json)**
 
 | Item | Value |
 |---|---|
-| Source commit (private repository) | `54a74bc10969` |
-| Release gates defined | 444 |
-| Latest result was on this commit: pass / fail / warn | 57 / 9 / 2 |
+| Source commit (private repository) | `36b30217a58e` |
+| Release gates defined | 443 |
+| Latest result was on this commit: pass / fail / warn | 56 / 10 / 2 |
 | Latest result was on an older commit: pass / fail / warn | 92 / 34 / 5 |
-| No recorded execution | 245 |
-| Static gates run that day | `54a74bc10969`: pass 57, fail 9, warn 2 |
+| No recorded execution | 244 |
+| Static gates run that day | `36b30217a58e`: pass 56, fail 10, warn 2 |
 | Last broad gate run | 2026-12-09, `552520447ac6`: pass 89, fail 4, warn 6, blocked 0, not applicable 22, skipped 1, not evaluated 0, truncated 0 |
 | Internal test bed | no observation |
 
