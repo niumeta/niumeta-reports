@@ -23,7 +23,7 @@ by the project itself. The node source code is still private; the parts in [`rep
 
 <!-- generated:begin -->
 
-**Latest daily record: [2026-12-30 (UTC)](data/2026/2026-12-30.json)**
+**Latest daily record: [2026-12-31 (UTC)](data/2026/2026-12-31.json)**
 
 | Item | Value |
 |---|---|
